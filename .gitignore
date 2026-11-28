@@ -1,6 +1,8 @@
-# Keep working data private unless a file is explicitly approved for publication.
-/*
-!/.gitignore
-!/AGENTS.md
-!/MEMORY.md
-!/README.md
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key

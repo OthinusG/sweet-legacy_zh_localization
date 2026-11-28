@@ -1,0 +1,101 @@
+{
+  "format": "sweet-legacy-response-cache-v2",
+  "accepted": {
+    "SCRIPT07:001:000D12": "「是吗？太好了。要加油哦。",
+    "SCRIPT07:001:000D3A": "不动同学……不用问也没问题吧？」",
+    "SCRIPT07:001:000DB8": "「那是当然。作为一年级代表，我定会",
+    "SCRIPT07:001:000DE6": "奉献一场问心无愧的对决」",
+    "SCRIPT07:001:000E52": "「真令人放心。那么你们两个都要加",
+    "SCRIPT07:001:000E80": "油哦」",
+    "SCRIPT07:001:000EE2": "「好！！」",
+    "SCRIPT07:001:000F66": "「哎呀，卫，你怎么穿成这样？」",
+    "SCRIPT07:001:000FB8": "「彩香小姐才是……」",
+    "SCRIPT07:001:00101A": "「这是西点师大赛专用的啦。",
+    "SCRIPT07:001:001044": "倒是卫……你还带了这种衣服吗？」",
+    "SCRIPT07:001:001092": "「……是在行李里找到的。我想大概是",
+    "SCRIPT07:001:0010C0": "爸爸帮我放进去的」",
+    "SCRIPT07:001:00112C": "「这样啊……挺适合你的，卫！！」",
+    "SCRIPT07:001:00117A": "「……唔……我该为此高兴吗？",
+    "SCRIPT07:001:0011A4": "总之，谢谢你，彩香小姐。",
+    "SCRIPT07:001:0011CE": "彩香小姐也很适合，非常适合」",
+    "SCRIPT07:001:001218": "「哈哈，谢谢啦」",
+    "SCRIPT07:001:00127C": "「卫……时间差不多了。",
+    "SCRIPT07:001:00129A": "我们彼此都要全力以赴哦！」",
+    "SCRIPT07:001:0012E8": "「好！！」",
+    "SCRIPT07:001:000CBC": "的！」"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "requested_ids": [
+        "SCRIPT07:001:000CBC",
+        "SCRIPT07:001:000D12",
+        "SCRIPT07:001:000D3A",
+        "SCRIPT07:001:000DB8",
+        "SCRIPT07:001:000DE6",
+        "SCRIPT07:001:000E52",
+        "SCRIPT07:001:000E80",
+        "SCRIPT07:001:000EE2",
+        "SCRIPT07:001:000F66",
+        "SCRIPT07:001:000FB8",
+        "SCRIPT07:001:00101A",
+        "SCRIPT07:001:001044",
+        "SCRIPT07:001:001092",
+        "SCRIPT07:001:0010C0",
+        "SCRIPT07:001:00112C",
+        "SCRIPT07:001:00117A",
+        "SCRIPT07:001:0011A4",
+        "SCRIPT07:001:0011CE",
+        "SCRIPT07:001:001218",
+        "SCRIPT07:001:00127C",
+        "SCRIPT07:001:00129A",
+        "SCRIPT07:001:0012E8"
+      ],
+      "elapsed_seconds": 30.23,
+      "error": "HTTP 429"
+    },
+    {
+      "attempt": 2,
+      "requested_ids": [
+        "SCRIPT07:001:000CBC",
+        "SCRIPT07:001:000D12",
+        "SCRIPT07:001:000D3A",
+        "SCRIPT07:001:000DB8",
+        "SCRIPT07:001:000DE6",
+        "SCRIPT07:001:000E52",
+        "SCRIPT07:001:000E80",
+        "SCRIPT07:001:000EE2",
+        "SCRIPT07:001:000F66",
+        "SCRIPT07:001:000FB8",
+        "SCRIPT07:001:00101A",
+        "SCRIPT07:001:001044",
+        "SCRIPT07:001:001092",
+        "SCRIPT07:001:0010C0",
+        "SCRIPT07:001:00112C",
+        "SCRIPT07:001:00117A",
+        "SCRIPT07:001:0011A4",
+        "SCRIPT07:001:0011CE",
+        "SCRIPT07:001:001218",
+        "SCRIPT07:001:00127C",
+        "SCRIPT07:001:00129A",
+        "SCRIPT07:001:0012E8"
+      ],
+      "elapsed_seconds": 88.05,
+      "accepted_this_attempt": 21,
+      "errors": {
+        "SCRIPT07:001:000CBC": "SCRIPT07:001:000CBC: shorten to <= 4 full-width characters (9 bytes); current 10 bytes"
+      },
+      "response": "```json\n{\"translations\": [{\"id\": \"SCRIPT07:001:000CBC\", \"target\": \"努力的！」\"}, {\"id\": \"SCRIPT07:001:000D12\", \"target\": \"「是吗？太好了。要加油哦。\"}, {\"id\": \"SCRIPT07:001:000D3A\", \"target\": \"不动同学……不用问也没问题吧？」\"}, {\"id\": \"SCRIPT07:001:000DB8\", \"target\": \"「那是当然。作为一年级代表，我定会\"}, {\"id\": \"SCRIPT07:001:000DE6\", \"target\": \"奉献一场问心无愧的对决」\"}, {\"id\": \"SCRIPT07:001:000E52\", \"target\": \"「真令人放心。那么你们两个都要加\"}, {\"id\": \"SCRIPT07:001:000E80\", \"target\": \"油哦」\"}, {\"id\": \"SCRIPT07:001:000EE2\", \"target\": \"「好！！」\"}, {\"id\": \"SCRIPT07:001:000F66\", \"target\": \"「哎呀，卫，你怎么穿成这样？」\"}, {\"id\": \"SCRIPT07:001:000FB8\", \"target\": \"「彩香小姐才是……」\"}, {\"id\": \"SCRIPT07:001:00101A\", \"target\": \"「这是西点师大赛专用的啦。\"}, {\"id\": \"SCRIPT07:001:001044\", \"target\": \"倒是卫……你还带了这种衣服吗？」\"}, {\"id\": \"SCRIPT07:001:001092\", \"target\": \"「……是在行李里找到的。我想大概是\"}, {\"id\": \"SCRIPT07:001:0010C0\", \"target\": \"爸爸帮我放进去的」\"}, {\"id\": \"SCRIPT07:001:00112C\", \"target\": \"「这样啊……挺适合你的，卫！！」\"}, {\"id\": \"SCRIPT07:001:00117A\", \"target\": \"「……唔……我该为此高兴吗？\"}, {\"id\": \"SCRIPT07:001:0011A4\", \"target\": \"总之，谢谢你，彩香小姐。\"}, {\"id\": \"SCRIPT07:001:0011CE\", \"target\": \"彩香小姐也很适合，非常适合」\"}, {\"id\": \"SCRIPT07:001:001218\", \"target\": \"「哈哈，谢谢啦」\"}, {\"id\": \"SCRIPT07:001:00127C\", \"target\": \"「卫……时间差不多了。\"}, {\"id\": \"SCRIPT07:001:00129A\", \"target\": \"我们彼此都要全力以赴哦！」\"}, {\"id\": \"SCRIPT07:001:0012E8\", \"target\": \"「好！！」\"}]}\n```"
+    },
+    {
+      "attempt": 3,
+      "requested_ids": [
+        "SCRIPT07:001:000CBC"
+      ],
+      "elapsed_seconds": 12.78,
+      "accepted_this_attempt": 1,
+      "errors": {},
+      "response": "{\"translations\":[{\"id\":\"SCRIPT07:001:000CBC\",\"target\":\"的！」\"}]}"
+    }
+  ]
+}

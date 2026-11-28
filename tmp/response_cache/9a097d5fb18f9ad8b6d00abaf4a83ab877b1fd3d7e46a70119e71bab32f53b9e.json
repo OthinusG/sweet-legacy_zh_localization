@@ -1,0 +1,53 @@
+{
+  "format": "sweet-legacy-response-cache-v2",
+  "accepted": {},
+  "attempts": [
+    {
+      "attempt": 1,
+      "requested_ids": [
+        "SCRIPT19:001:001682",
+        "SCRIPT19:001:0016A0",
+        "SCRIPT19:001:0016E4",
+        "SCRIPT19:001:001708",
+        "SCRIPT19:001:00175C",
+        "SCRIPT19:001:001786",
+        "SCRIPT19:001:0017B6",
+        "SCRIPT19:001:0017EC",
+        "SCRIPT19:001:00182A",
+        "SCRIPT19:001:00184E",
+        "SCRIPT19:001:001892",
+        "SCRIPT19:001:0018B4",
+        "SCRIPT19:001:0018E2",
+        "SCRIPT19:001:001932",
+        "SCRIPT19:001:00197E",
+        "SCRIPT19:001:0019AC",
+        "SCRIPT19:001:001A00",
+        "SCRIPT19:001:001A46",
+        "SCRIPT19:001:001A74",
+        "SCRIPT19:001:001AA2",
+        "SCRIPT19:001:001AD0",
+        "SCRIPT19:001:001B18",
+        "SCRIPT19:001:001B46",
+        "SCRIPT19:001:001B98",
+        "SCRIPT19:001:001BB0",
+        "SCRIPT19:001:001BDA",
+        "SCRIPT19:001:001C38",
+        "SCRIPT19:001:001CA6",
+        "SCRIPT19:001:001CD4",
+        "SCRIPT19:001:001D44",
+        "SCRIPT19:001:001DBE",
+        "SCRIPT19:001:001DEA",
+        "SCRIPT19:001:001E18",
+        "SCRIPT19:001:001E60",
+        "SCRIPT19:001:001E8A",
+        "SCRIPT19:001:001EB8",
+        "SCRIPT19:001:001F0C",
+        "SCRIPT19:001:001F3A",
+        "SCRIPT19:001:001F80",
+        "SCRIPT19:001:001FAE"
+      ],
+      "elapsed_seconds": 30.22,
+      "error": "HTTP 429"
+    }
+  ]
+}

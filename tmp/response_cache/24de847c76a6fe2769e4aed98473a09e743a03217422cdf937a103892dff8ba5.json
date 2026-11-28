@@ -1,0 +1,48 @@
+{
+  "format": "sweet-legacy-response-cache-v2",
+  "accepted": {},
+  "attempts": [
+    {
+      "attempt": 1,
+      "requested_ids": [
+        "SCRIPT16:008:000688",
+        "SCRIPT16:008:0006C0",
+        "SCRIPT16:008:0006F0",
+        "SCRIPT16:008:000722",
+        "SCRIPT16:008:000750",
+        "SCRIPT16:008:00077E",
+        "SCRIPT16:008:0007C6",
+        "SCRIPT16:008:00082C",
+        "SCRIPT16:009:0004C0",
+        "SCRIPT16:009:0004EE",
+        "SCRIPT16:009:00051C",
+        "SCRIPT16:009:000558",
+        "SCRIPT16:009:000586",
+        "SCRIPT16:009:0005BE",
+        "SCRIPT16:009:0005EC",
+        "SCRIPT16:009:00062A",
+        "SCRIPT16:009:00067C",
+        "SCRIPT16:009:0006B4",
+        "SCRIPT16:009:0006EC",
+        "SCRIPT16:009:00071A",
+        "SCRIPT16:009:000766",
+        "SCRIPT16:009:000794",
+        "SCRIPT16:009:0007F0",
+        "SCRIPT16:010:0004C8",
+        "SCRIPT16:010:00051A",
+        "SCRIPT16:010:000548",
+        "SCRIPT16:010:000576",
+        "SCRIPT16:010:0005D2",
+        "SCRIPT16:010:000600",
+        "SCRIPT16:011:0004B6",
+        "SCRIPT16:011:0004E4",
+        "SCRIPT16:011:000526",
+        "SCRIPT16:011:000552",
+        "SCRIPT16:011:000574",
+        "SCRIPT16:011:0005A8"
+      ],
+      "elapsed_seconds": 30.16,
+      "error": "HTTP 429"
+    }
+  ]
+}

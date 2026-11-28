@@ -1,0 +1,569 @@
+{
+  "format": "sweet-legacy-glossary-v1",
+  "rules": [
+    "中文名只采用本项目约定写法；假名名的中文汉字是项目拟译，不称为原作官方汉字。",
+    "按实体和最长词匹配；衛、環、司等单字必须看人名语境，勿误伤衛生、環境、司会。",
+    "剧本分行可能拆开姓、名和注音，匹配与翻译需要相邻行上下文。不得仅凭本行未出现完整人名而丢失对齐。",
+    "さん、ちゃん、君、先生、選手等属于称呼，必须保留亲疏、敬意或语境差异；特别彩香要求直呼名字、芳乃要求称ちゃん的对话不能全删除后缀。",
+    "お兄ちゃん/お姉ちゃん的性别称呼照原场景，主角女装误认是剧情；不得按人物档案统一成哥哥。",
+    "みつき=美月（姐姐），むつき=睦月（妹妹）。用这组固定区分，不能互换。",
+    "术语推荐不等于字符级替换；シュー、クリーム、初期化、パートナー等按备注限制语境。",
+    "一律简体中文，不残留日文假名；假名注音按情境改为中文解释或自然称呼，不能整段保留假名。",
+    "称呼按语境：小卫、卫同学、卫姐姐；人物姓名本体必须保持一致，不把卫改成守。",
+    "严格保持每条源句含义，不把某行的名词移动到另一行；可以结合上下文还原省略主语。"
+  ],
+  "entries": [
+    {
+      "source": "佐藤衛",
+      "target": "佐藤卫",
+      "category": "character",
+      "notes": "主角。衛直接简化为卫，不按常见中文译名擅改为守。正文呼喊まもる支持名的读音，但未找到全名注音。"
+    },
+    {
+      "source": "不動彩香",
+      "target": "不动彩香",
+      "category": "character",
+      "notes": "姓名汉字有明确注音；不动尤莉亚的女儿。"
+    },
+    {
+      "source": "吉野屋よしの",
+      "target": "吉野屋芳乃",
+      "category": "character",
+      "notes": "芳乃为项目拟译，原文名字只有假名；姓确为吉野屋，不是吉野家。"
+    },
+    {
+      "source": "竜崎ミチル",
+      "target": "龙崎美智留",
+      "category": "character",
+      "notes": "美智留为项目拟译；原文为片假名ミチル。未找到竜崎的假名注音，勿宣称已证实姓氏读音。二年级，别称沈黙の竜。"
+    },
+    {
+      "source": "藤ノ宮環",
+      "target": "藤之宫环",
+      "category": "character",
+      "notes": "ノ统一译之；環简化为环。お姉ちゃん为称呼，不据此认定有血缘关系。"
+    },
+    {
+      "source": "鬼ヶ島桃子",
+      "target": "鬼岛桃子",
+      "category": "character",
+      "notes": "读音跨两条文本记录，已连读核对。鬼岛为中文姓氏用字方案，不逐字把ヶ写作之。"
+    },
+    {
+      "source": "会澤蜜柑",
+      "target": "会泽蜜柑",
+      "category": "character",
+      "notes": "姓原字为会澤，勿改相泽；蜜柑是人名时不译成橘子。会泽司的妹妹。"
+    },
+    {
+      "source": "佐倉みつき",
+      "target": "佐仓美月",
+      "category": "character",
+      "notes": "姐姐。美月是项目拟译，原文不含该汉字写法；只确认名为みつき，未找到姓的注音。"
+    },
+    {
+      "source": "佐倉むつき",
+      "target": "佐仓睦月",
+      "category": "character",
+      "notes": "妹妹。睦月是项目拟译，原文不含该汉字写法；不要与みつき互换。别称ガラスのパティシエ。"
+    },
+    {
+      "source": "不動ユリア",
+      "target": "不动尤莉亚",
+      "category": "character",
+      "notes": "尤莉亚为项目拟译，原文为ユリア；校长、彩香母亲。姓氏读音可由同家族彩香的注音佐证，但未找到此全名注音。"
+    },
+    {
+      "source": "会澤司",
+      "target": "会泽司",
+      "category": "character",
+      "notes": "主持、解说人员。单字司也出现在普通词司会中，不能做无条件字符替换。"
+    },
+    {
+      "source": "高木由美子",
+      "target": "高木由美子",
+      "category": "character",
+      "notes": "班主任，曾是高级酒店西点主厨；未找到全名注音。"
+    },
+    {
+      "source": "暁碧",
+      "target": "晓碧",
+      "category": "character",
+      "notes": "学校特聘讲师、赛事评委。姓暁、名碧，中文仍保持晓碧，不把名字按读音改成绿。"
+    },
+    {
+      "source": "大蔵萬斎",
+      "target": "大藏万斋",
+      "category": "character",
+      "notes": "注音跨两条记录；艺术家、美食家和赛事评委。"
+    },
+    {
+      "source": "志摩子",
+      "target": "志摩子",
+      "category": "character",
+      "notes": "番长的本名。本文未提供姓氏，不要补造全名。"
+    },
+    {
+      "source": "高倉エリザ",
+      "target": "高仓艾莉莎",
+      "category": "character",
+      "notes": "犬的名字；艾莉莎为项目拟译，不得误登记成主要女性角色。"
+    },
+    {
+      "source": "衛",
+      "target": "卫",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "佐藤",
+      "target": "佐藤",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "まもる",
+      "target": "卫",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "彩香",
+      "target": "彩香",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "不動",
+      "target": "不动",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "よしの",
+      "target": "芳乃",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "ミチル",
+      "target": "美智留",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "竜崎",
+      "target": "龙崎",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "環",
+      "target": "环",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "藤ノ宮",
+      "target": "藤之宫",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "桃子",
+      "target": "桃子",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "鬼ヶ島",
+      "target": "鬼岛",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "蜜柑",
+      "target": "蜜柑",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "会澤",
+      "target": "会泽",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "みつき",
+      "target": "美月",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "むつき",
+      "target": "睦月",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "佐倉",
+      "target": "佐仓",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "ユリア",
+      "target": "尤莉亚",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "司",
+      "target": "司",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "由美子",
+      "target": "由美子",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "萬斎",
+      "target": "万斋",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "碧",
+      "target": "碧",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "環お姉ちゃん",
+      "target": "环姐姐",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "衛お兄ちゃん",
+      "target": "卫哥哥",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "衛お姉さん",
+      "target": "卫姐姐",
+      "category": "name_alias",
+      "notes": "仅人名语境，不能误改普通词"
+    },
+    {
+      "source": "不動洋菓子学校",
+      "target": "不动西点学校",
+      "category": "organization",
+      "notes": "学校正式名称，勿漂移为不动学园。"
+    },
+    {
+      "source": "パティシエファイト全国大会",
+      "target": "全国西点师大赛",
+      "category": "event",
+      "notes": "优先于较短赛事名匹配。"
+    },
+    {
+      "source": "パティシエファイト",
+      "target": "西点师大赛",
+      "category": "event",
+      "notes": "全篇统一赛事名称；比赛中的呼喊ファイト按语境处理。"
+    },
+    {
+      "source": "パティシエスクール",
+      "target": "西点学校",
+      "category": "organization",
+      "notes": "泛指西点师培训学校。"
+    },
+    {
+      "source": "シェフパティシエ",
+      "target": "西点主厨",
+      "category": "profession",
+      "notes": "不要与普通パティシエ混为同一职级。"
+    },
+    {
+      "source": "パティシエ",
+      "target": "西点师",
+      "category": "profession",
+      "notes": "全篇统一；不要在糕点师、甜点师、西点师之间切换。"
+    },
+    {
+      "source": "沈黙の竜",
+      "target": "沉默之龙",
+      "category": "epithet",
+      "notes": "龙崎美智留的称号。"
+    },
+    {
+      "source": "ガラスのパティシエ",
+      "target": "玻璃西点师",
+      "category": "epithet",
+      "notes": "佐仓睦月的称号，指体弱易倒；并非玻璃工艺师。"
+    },
+    {
+      "source": "ブラック彩香",
+      "target": "黑暗彩香",
+      "category": "epithet",
+      "notes": "同一个不动彩香的别称，不是新角色。"
+    },
+    {
+      "source": "ももろん",
+      "target": "桃桃",
+      "category": "nickname",
+      "notes": "桃子的戏谑昵称，中文拟译；不要当成人名姓氏。"
+    },
+    {
+      "source": "佐倉姉妹",
+      "target": "佐仓姐妹",
+      "category": "group",
+      "notes": "双胞胎姐姐美月、妹妹睦月。"
+    },
+    {
+      "source": "名もないケーキ",
+      "target": "无名蛋糕",
+      "category": "named_dessert",
+      "notes": "剧情中作品名称，固定用词。"
+    },
+    {
+      "source": "全国大会",
+      "target": "全国大赛",
+      "category": "event",
+      "notes": "日本全国赛事，不要译作国际大赛。"
+    },
+    {
+      "source": "タッグ戦",
+      "target": "双人组队赛",
+      "category": "event",
+      "notes": "文中明确为二人一组。"
+    },
+    {
+      "source": "パートナー",
+      "target": "搭档",
+      "category": "event",
+      "notes": "赛事语境。恋爱语境可以是伴侣，勿机械替换。"
+    },
+    {
+      "source": "審査員",
+      "target": "评委",
+      "category": "event",
+      "notes": "与実況/解説的角色区分。"
+    },
+    {
+      "source": "実況",
+      "target": "现场解说",
+      "category": "event",
+      "notes": "会泽司的主持/解说工作。"
+    },
+    {
+      "source": "校長",
+      "target": "校长",
+      "category": "title",
+      "notes": "不动尤莉亚的职务。"
+    },
+    {
+      "source": "番長",
+      "target": "大姐头",
+      "category": "title",
+      "notes": "角色称号拟译，后来明确本名志摩子；不可混同桃子。"
+    },
+    {
+      "source": "シュークリーム",
+      "target": "奶油泡芙",
+      "category": "dessert",
+      "notes": "核心点心，绝不能按字面译成鞋油。可在重复语境简称泡芙。"
+    },
+    {
+      "source": "シュー",
+      "target": "泡芙皮",
+      "category": "dessert_component",
+      "notes": "仅指烘烤外壳时用泡芙皮，泛指点心时可用泡芙。"
+    },
+    {
+      "source": "カスタードクリーム",
+      "target": "卡仕达酱",
+      "category": "dessert_component",
+      "notes": "与鲜奶油区分，亦见简称カスタード。"
+    },
+    {
+      "source": "カスタード",
+      "target": "卡仕达酱",
+      "category": "dessert_component",
+      "notes": "优先匹配较长カスタードクリーム，统一译法。"
+    },
+    {
+      "source": "生クリーム",
+      "target": "鲜奶油",
+      "category": "dessert_component",
+      "notes": "不要与バター黄油混淆。"
+    },
+    {
+      "source": "クリーム",
+      "target": "奶油",
+      "category": "dessert_component",
+      "notes": "具体作为馅料时按上下文译奶油馅；卡仕达酱须优先识别。"
+    },
+    {
+      "source": "バター",
+      "target": "黄油",
+      "category": "ingredient",
+      "notes": "不要与クリーム奶油互换。"
+    },
+    {
+      "source": "グラニュー糖",
+      "target": "细砂糖",
+      "category": "ingredient",
+      "notes": "按烘焙语境。"
+    },
+    {
+      "source": "薄力粉",
+      "target": "低筋面粉",
+      "category": "ingredient",
+      "notes": "不要逐字译作薄力粉。"
+    },
+    {
+      "source": "ケーキ",
+      "target": "蛋糕",
+      "category": "dessert",
+      "notes": "泛称。"
+    },
+    {
+      "source": "ショートケーキ",
+      "target": "奶油水果蛋糕",
+      "category": "dessert",
+      "notes": "日式shortcake语境，不译作酥饼。苺ショート可译草莓奶油蛋糕。"
+    },
+    {
+      "source": "プリン",
+      "target": "布丁",
+      "category": "dessert",
+      "notes": "统一用字。"
+    },
+    {
+      "source": "タルト",
+      "target": "挞",
+      "category": "dessert",
+      "notes": "如さくらんぼのタルト=樱桃挞。"
+    },
+    {
+      "source": "クレープ",
+      "target": "可丽饼",
+      "category": "dessert",
+      "notes": "与ミルクレープ千层可丽饼蛋糕区分。"
+    },
+    {
+      "source": "ミルクレープ",
+      "target": "千层可丽饼蛋糕",
+      "category": "dessert",
+      "notes": "不是ミルフィーユ千层酥。"
+    },
+    {
+      "source": "ミルフィーユ",
+      "target": "千层酥",
+      "category": "dessert",
+      "notes": "不是千层可丽饼蛋糕。"
+    },
+    {
+      "source": "スフレ",
+      "target": "舒芙蕾",
+      "category": "dessert",
+      "notes": "统一音译。"
+    },
+    {
+      "source": "カヌレ",
+      "target": "可露丽",
+      "category": "dessert",
+      "notes": "统一音译。"
+    },
+    {
+      "source": "エクレア",
+      "target": "闪电泡芙",
+      "category": "dessert",
+      "notes": "长条泡芙。"
+    },
+    {
+      "source": "サブレ",
+      "target": "沙布列酥饼",
+      "category": "dessert",
+      "notes": "统一音译并保留点心类别。"
+    },
+    {
+      "source": "ムース",
+      "target": "慕斯",
+      "category": "dessert",
+      "notes": "统一音译。"
+    },
+    {
+      "source": "スポンジ",
+      "target": "海绵蛋糕体",
+      "category": "dessert_component",
+      "notes": "烘焙语境，不是清洁海绵。"
+    },
+    {
+      "source": "リキュール",
+      "target": "利口酒",
+      "category": "ingredient",
+      "notes": "统一音译。"
+    },
+    {
+      "source": "レシピ",
+      "target": "配方",
+      "category": "cooking",
+      "notes": "烘焙配比语境。"
+    },
+    {
+      "source": "タイヤキ",
+      "target": "鲷鱼烧",
+      "category": "dessert",
+      "notes": "点心，不是真鱼。"
+    },
+    {
+      "source": "メモリーカード",
+      "target": "记忆卡",
+      "category": "system",
+      "notes": "PS2系统术语，不与存储卡来回切换。"
+    },
+    {
+      "source": "メモリーカードスロット",
+      "target": "记忆卡插槽",
+      "category": "system",
+      "notes": "保留原文本格式占位符。"
+    },
+    {
+      "source": "システムデータ",
+      "target": "系统数据",
+      "category": "system",
+      "notes": "区别单独的游戏存档。"
+    },
+    {
+      "source": "セーブ",
+      "target": "保存",
+      "category": "system",
+      "notes": "存档操作；作为名词时可用存档。"
+    },
+    {
+      "source": "ロード",
+      "target": "读取",
+      "category": "system",
+      "notes": "仅系统读档语境；ロードワーク是路跑训练，不得译成读取。"
+    },
+    {
+      "source": "初期化",
+      "target": "格式化",
+      "category": "system",
+      "notes": "仅记忆卡上下文。其他对象的初始化按语境翻译。"
+    },
+    {
+      "source": "メッセージ履歴",
+      "target": "对话记录",
+      "category": "system",
+      "notes": "回看文字记录。"
+    }
+  ]
+}

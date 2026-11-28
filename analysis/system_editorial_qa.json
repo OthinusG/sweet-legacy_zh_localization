@@ -1,0 +1,120 @@
+{
+  "catalog": "D:\\pspppp\\09\\translation\\zh\\system_text.json",
+  "summary": {
+    "total_entries": 82,
+    "translated_entries": 82,
+    "untranslated_entries": 0,
+    "errors": 0,
+    "review_items": 0,
+    "by_code": {}
+  },
+  "issues": [],
+  "term_usage": [
+    {
+      "source": "メモリーカードスロット",
+      "expected": "记忆卡插槽",
+      "occurrences": 7,
+      "matched": 7,
+      "mismatch_ids": []
+    },
+    {
+      "source": "メモリーカード",
+      "expected": "记忆卡",
+      "occurrences": 27,
+      "matched": 27,
+      "mismatch_ids": []
+    },
+    {
+      "source": "初期化",
+      "expected": "格式化",
+      "occurrences": 9,
+      "matched": 9,
+      "mismatch_ids": []
+    },
+    {
+      "source": "セーブ",
+      "expected": "保存",
+      "occurrences": 10,
+      "matched": 10,
+      "mismatch_ids": []
+    },
+    {
+      "source": "システムデータ",
+      "expected": "系统数据",
+      "occurrences": 10,
+      "matched": 10,
+      "mismatch_ids": []
+    },
+    {
+      "source": "ロード",
+      "expected": "读取",
+      "occurrences": 3,
+      "matched": 3,
+      "mismatch_ids": []
+    },
+    {
+      "source": "メッセージ履歴",
+      "expected": "对话记录",
+      "occurrences": 1,
+      "matched": 1,
+      "mismatch_ids": []
+    },
+    {
+      "source": "彩香",
+      "expected": "彩香",
+      "occurrences": 2,
+      "matched": 2,
+      "mismatch_ids": []
+    },
+    {
+      "source": "よしの",
+      "expected": "芳乃",
+      "occurrences": 2,
+      "matched": 2,
+      "mismatch_ids": []
+    },
+    {
+      "source": "ミチル",
+      "expected": "美智留",
+      "occurrences": 2,
+      "matched": 2,
+      "mismatch_ids": []
+    },
+    {
+      "source": "環お姉ちゃん",
+      "expected": "环姐姐",
+      "occurrences": 2,
+      "matched": 2,
+      "mismatch_ids": []
+    },
+    {
+      "source": "桃子",
+      "expected": "桃子",
+      "occurrences": 2,
+      "matched": 2,
+      "mismatch_ids": []
+    },
+    {
+      "source": "蜜柑",
+      "expected": "蜜柑",
+      "occurrences": 2,
+      "matched": 2,
+      "mismatch_ids": []
+    },
+    {
+      "source": "みつき",
+      "expected": "美月",
+      "occurrences": 2,
+      "matched": 2,
+      "mismatch_ids": []
+    },
+    {
+      "source": "むつき",
+      "expected": "睦月",
+      "occurrences": 2,
+      "matched": 2,
+      "mismatch_ids": []
+    }
+  ],
+  "t2s_changes": []
+}

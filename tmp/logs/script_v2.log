@@ -1,0 +1,827 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "tools/sl_translate_v2.py", line 19, in <module>
+    import sl_translate as v1
+ModuleNotFoundError: No module named 'sl_translate'
+Queued 35266 entries in 893 batches; concurrency 12.
+[request] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:000:000F5E..SCRIPT00:000:00183E: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:000:00186C..SCRIPT00:000:002156: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:000:002184..SCRIPT00:000:002BE2: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:000:004E24..SCRIPT00:000:00589E: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:000:0058CC..SCRIPT00:001:000766: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:001:0007CA..SCRIPT00:001:001344: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:001:00136E..SCRIPT00:001:001EA0: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:001:001EC4..SCRIPT00:001:002844: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:001:002872..SCRIPT00:001:003596: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:001:0035C0..SCRIPT00:001:004032: attempt 1/5, pending 40, accepted 0
+[response] SCRIPT00:000:004E24..SCRIPT00:000:00589E: accepted 38, remaining 2, 84.94s
+[retry] SCRIPT00:000:00563C: SCRIPT00:000:00563C: shorten to <= 8 full-width characters (17 bytes); current 18 bytes
+[retry] SCRIPT00:000:005858: SCRIPT00:000:005858: shorten to <= 8 full-width characters (17 bytes); current 18 bytes
+[response] SCRIPT00:000:00186C..SCRIPT00:000:002156: accepted 39, remaining 1, 86.42s
+[retry] SCRIPT00:000:00189A: SCRIPT00:000:00189A: shorten to <= 3 full-width characters (7 bytes); current 8 bytes
+[request] SCRIPT00:000:004E24..SCRIPT00:000:00589E: attempt 2/5, pending 2, accepted 38
+[request] SCRIPT00:000:00186C..SCRIPT00:000:002156: attempt 2/5, pending 1, accepted 39
+[response] SCRIPT00:000:0058CC..SCRIPT00:001:000766: accepted 39, remaining 1, 93.12s
+[retry] SCRIPT00:000:005C4C: SCRIPT00:000:005C4C: shorten to <= 7 full-width characters (15 bytes); current 16 bytes
+[request] SCRIPT00:000:0058CC..SCRIPT00:001:000766: attempt 2/5, pending 1, accepted 39
+[response] SCRIPT00:001:002872..SCRIPT00:001:003596: accepted 40, remaining 0, 101.16s
+[request] SCRIPT00:001:004074..SCRIPT00:001:004B58: attempt 1/5, pending 40, accepted 0
+Saved batch 11/893; 40 new translations.
+[response] SCRIPT00:000:0058CC..SCRIPT00:001:000766: accepted 1, remaining 0, 6.69s
+[request] SCRIPT00:001:004B86..SCRIPT00:001:005798: attempt 1/5, pending 40, accepted 0
+Saved batch 7/893; 80 new translations.
+[response] SCRIPT00:000:00186C..SCRIPT00:000:002156: accepted 1, remaining 0, 19.12s
+[request] SCRIPT00:001:0057C6..SCRIPT00:001:00625A: attempt 1/5, pending 40, accepted 0
+Saved batch 3/893; 120 new translations.
+[response] SCRIPT00:000:004E24..SCRIPT00:000:00589E: accepted 2, remaining 0, 20.98s
+[request] SCRIPT00:001:006288..SCRIPT00:001:006CA8: attempt 1/5, pending 40, accepted 0
+Saved batch 6/893; 160 new translations.
+[response] SCRIPT00:001:001EC4..SCRIPT00:001:002844: accepted 39, remaining 1, 115.05s
+[retry] SCRIPT00:001:002414: SCRIPT00:001:002414: each display line must have <= 18 visible characters, including ASCII/punctuation; current line lengths [19]
+[request] SCRIPT00:001:001EC4..SCRIPT00:001:002844: attempt 2/5, pending 1, accepted 39
+[response] SCRIPT00:001:0035C0..SCRIPT00:001:004032: accepted 39, remaining 1, 124.52s
+[retry] SCRIPT00:001:003AAA: SCRIPT00:001:003AAA: shorten to <= 9 full-width characters (19 bytes); current 20 bytes
+[request] SCRIPT00:001:0035C0..SCRIPT00:001:004032: attempt 2/5, pending 1, accepted 39
+[response] SCRIPT00:001:001EC4..SCRIPT00:001:002844: accepted 1, remaining 0, 13.27s
+[request] SCRIPT00:001:006CC0..SCRIPT00:001:00782E: attempt 1/5, pending 40, accepted 0
+Saved batch 10/893; 200 new translations.
+[response] SCRIPT00:001:0035C0..SCRIPT00:001:004032: accepted 1, remaining 0, 14.0s
+[request] SCRIPT00:001:007890..SCRIPT00:001:00836A: attempt 1/5, pending 40, accepted 0
+Saved batch 12/893; 240 new translations.
+[response] SCRIPT00:001:0057C6..SCRIPT00:001:00625A: accepted 40, remaining 0, 93.22s
+[request] SCRIPT00:001:0083B0..SCRIPT00:001:00903E: attempt 1/5, pending 40, accepted 0
+Saved batch 15/893; 280 new translations.
+[response] SCRIPT00:001:004B86..SCRIPT00:001:005798: accepted 40, remaining 0, 100.42s
+[request] SCRIPT00:001:009080..SCRIPT00:001:00942C: attempt 1/5, pending 17, accepted 0
+Saved batch 14/893; 320 new translations.
+[response] SCRIPT00:001:007890..SCRIPT00:001:00836A: accepted 40, remaining 0, 79.88s
+[request] SCRIPT01:000:000584..SCRIPT01:000:000FA4: attempt 1/5, pending 40, accepted 0
+Saved batch 18/893; 360 new translations.
+[response] SCRIPT00:001:006288..SCRIPT00:001:006CA8: accepted 39, remaining 1, 117.69s
+[retry] SCRIPT00:001:00673E: SCRIPT00:001:00673E: shorten to <= 8 full-width characters (17 bytes); current 18 bytes
+[request] SCRIPT00:001:006288..SCRIPT00:001:006CA8: attempt 2/5, pending 1, accepted 39
+[response] SCRIPT00:001:006CC0..SCRIPT00:001:00782E: accepted 40, remaining 0, 100.12s
+[request] SCRIPT01:000:001020..SCRIPT01:000:0019DC: attempt 1/5, pending 40, accepted 0
+[response] SCRIPT00:000:000F5E..SCRIPT00:000:00183E: accepted 38, remaining 2, 230.72s
+[retry] SCRIPT00:000:0010BC: SCRIPT00:000:0010BC: shorten to <= 9 full-width characters (19 bytes); current 20 bytes
+[retry] SCRIPT00:000:001570: SCRIPT00:000:001570: shorten to <= 7 full-width characters (15 bytes); current 16 bytes
+Saved batch 17/893; 400 new translations.
+[request] SCRIPT00:000:000F5E..SCRIPT00:000:00183E: attempt 2/5, pending 2, accepted 38
+[response] SCRIPT00:001:00136E..SCRIPT00:001:001EA0: accepted 40, remaining 0, 237.0s
+[request] SCRIPT02:000:000628..SCRIPT02:000:0010FC: attempt 1/5, pending 40, accepted 0
+Saved batch 9/893; 440 new translations.
+[failure] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: network request failed or timed out; 240.28s
+[failure] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: network request failed or timed out; 240.36s
+[failure] SCRIPT00:000:002184..SCRIPT00:000:002BE2: network request failed or timed out; 240.3s
+[failure] SCRIPT00:001:0007CA..SCRIPT00:001:001344: network request failed or timed out; 240.3s
+[request] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT00:001:0007CA..SCRIPT00:001:001344: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT00:000:002184..SCRIPT00:000:002BE2: attempt 2/5, pending 40, accepted 0
+[response] SCRIPT00:000:000F5E..SCRIPT00:000:00183E: accepted 2, remaining 0, 12.55s
+[request] SCRIPT02:000:001168..SCRIPT02:000:001AC6: attempt 1/5, pending 40, accepted 0
+Saved batch 2/893; 480 new translations.
+[response] SCRIPT00:001:006288..SCRIPT00:001:006CA8: accepted 1, remaining 0, 19.52s
+[request] SCRIPT02:000:001B7E..SCRIPT02:000:0027C2: attempt 1/5, pending 40, accepted 0
+Saved batch 16/893; 520 new translations.
+[response] SCRIPT00:001:009080..SCRIPT00:001:00942C: accepted 17, remaining 0, 54.19s
+[request] SCRIPT02:000:0027F0..SCRIPT02:000:003494: attempt 1/5, pending 40, accepted 0
+Saved batch 20/893; 537 new translations.
+Queued 34729 entries in 879 batches; concurrency 32.
+[cache] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: restored 0/40 validated entries
+[request] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: attempt 1/5, pending 40, accepted 0
+[cache] SCRIPT00:000:002184..SCRIPT00:000:002BE2: restored 0/40 validated entries
+[request] SCRIPT00:000:002184..SCRIPT00:000:002BE2: attempt 1/5, pending 40, accepted 0
+[cache] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: restored 0/40 validated entries
+[request] SCRIPT00:001:004074..SCRIPT00:001:004B58: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:001:0083B0..SCRIPT00:001:00903E: attempt 1/5, pending 40, accepted 0
+[cache] SCRIPT00:001:0007CA..SCRIPT00:001:001344: restored 0/40 validated entries
+[request] SCRIPT01:000:000584..SCRIPT01:000:000FA4: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT01:000:001020..SCRIPT01:000:0019DC: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:000628..SCRIPT02:000:0010FC: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT00:001:0007CA..SCRIPT00:001:001344: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:001168..SCRIPT02:000:001AC6: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:001B7E..SCRIPT02:000:0027C2: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:0027F0..SCRIPT02:000:003494: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:00350C..SCRIPT02:000:003E76: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:003E8E..SCRIPT02:000:004722: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:004750..SCRIPT02:000:0054F2: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:005540..SCRIPT02:000:006010: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: attempt 1/5, pending 39, accepted 0
+[request] SCRIPT03:000:00056C..SCRIPT03:000:000FBC: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT03:000:00100E..SCRIPT03:000:001B8E: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT03:000:001BD4..SCRIPT03:000:0025DC: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT03:000:002886..SCRIPT03:000:00331E: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT03:000:003348..SCRIPT03:000:003D32: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT03:000:0048C4..SCRIPT03:000:004B0E: attempt 1/5, pending 9, accepted 0
+[request] SCRIPT03:000:003D60..SCRIPT03:000:004870: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT04:000:0004E8..SCRIPT04:000:000E6E: attempt 1/5, pending 39, accepted 0
+[request] SCRIPT05:000:000612..SCRIPT05:000:001026: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT05:000:00108A..SCRIPT05:000:001B42: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT05:000:001C5A..SCRIPT05:000:0029AA: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT05:000:0029D8..SCRIPT05:000:003430: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT05:000:004B1A..SCRIPT05:000:005850: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT05:000:00403C..SCRIPT05:000:004ACE: attempt 1/5, pending 40, accepted 0
+[response] SCRIPT03:000:0048C4..SCRIPT03:000:004B0E: accepted 9, remaining 0, 14.11s
+[request] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: attempt 1/5, pending 40, accepted 0
+Saved batch 24/879; 9 new translations.
+[failure] SCRIPT02:000:005540..SCRIPT02:000:006010: HTTP 429; 30.28s
+[failure] SCRIPT05:000:000612..SCRIPT05:000:001026: HTTP 429; 30.25s
+[failure] SCRIPT05:000:00108A..SCRIPT05:000:001B42: HTTP 429; 30.23s
+[failure] SCRIPT05:000:001C5A..SCRIPT05:000:0029AA: HTTP 429; 30.27s
+[failure] SCRIPT05:000:004B1A..SCRIPT05:000:005850: HTTP 429; 30.16s
+[failure] SCRIPT05:000:0029D8..SCRIPT05:000:003430: HTTP 429; 30.27s
+[failure] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: HTTP 429; 30.55s
+[failure] SCRIPT00:000:002184..SCRIPT00:000:002BE2: HTTP 429; 30.55s
+[failure] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: HTTP 429; 30.52s
+[failure] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: HTTP 429; 30.53s
+[failure] SCRIPT02:000:00350C..SCRIPT02:000:003E76: HTTP 429; 30.52s
+[failure] SCRIPT03:000:002886..SCRIPT03:000:00331E: HTTP 429; 30.53s
+[failure] SCRIPT02:000:003E8E..SCRIPT02:000:004722: HTTP 429; 30.58s
+[request] SCRIPT02:000:005540..SCRIPT02:000:006010: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT05:000:000612..SCRIPT05:000:001026: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT05:000:00108A..SCRIPT05:000:001B42: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT05:000:001C5A..SCRIPT05:000:0029AA: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT05:000:004B1A..SCRIPT05:000:005850: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT05:000:0029D8..SCRIPT05:000:003430: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT00:000:002184..SCRIPT00:000:002BE2: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: attempt 2/5, pending 39, accepted 0
+[request] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT02:000:00350C..SCRIPT02:000:003E76: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT03:000:002886..SCRIPT03:000:00331E: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT02:000:003E8E..SCRIPT02:000:004722: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT02:000:005540..SCRIPT02:000:006010: HTTP 429; 30.17s
+[failure] SCRIPT05:000:00108A..SCRIPT05:000:001B42: HTTP 429; 30.17s
+[failure] SCRIPT05:000:000612..SCRIPT05:000:001026: HTTP 429; 30.17s
+[failure] SCRIPT05:000:0029D8..SCRIPT05:000:003430: HTTP 429; 30.16s
+[failure] SCRIPT05:000:004B1A..SCRIPT05:000:005850: HTTP 429; 30.2s
+[failure] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: HTTP 429; 30.16s
+[failure] SCRIPT00:000:002184..SCRIPT00:000:002BE2: HTTP 429; 30.16s
+[failure] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: HTTP 429; 30.16s
+[failure] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: HTTP 429; 30.16s
+[failure] SCRIPT02:000:00350C..SCRIPT02:000:003E76: HTTP 429; 30.16s
+[failure] SCRIPT05:000:001C5A..SCRIPT05:000:0029AA: HTTP 429; 30.36s
+[failure] SCRIPT03:000:002886..SCRIPT03:000:00331E: HTTP 429; 30.16s
+[failure] SCRIPT02:000:003E8E..SCRIPT02:000:004722: HTTP 429; 30.16s
+[request] SCRIPT02:000:005540..SCRIPT02:000:006010: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT05:000:00108A..SCRIPT05:000:001B42: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT05:000:000612..SCRIPT05:000:001026: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT05:000:0029D8..SCRIPT05:000:003430: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT05:000:004B1A..SCRIPT05:000:005850: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT00:000:002184..SCRIPT00:000:002BE2: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: attempt 3/5, pending 39, accepted 0
+[request] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT02:000:00350C..SCRIPT02:000:003E76: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT05:000:001C5A..SCRIPT05:000:0029AA: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT03:000:002886..SCRIPT03:000:00331E: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT02:000:003E8E..SCRIPT02:000:004722: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT00:001:0083B0..SCRIPT00:001:00903E: accepted 38, remaining 2, 76.8s
+[retry] SCRIPT00:001:0089F0: SCRIPT00:001:0089F0: shorten to <= 6 full-width characters (13 bytes); current 14 bytes
+[retry] SCRIPT00:001:008BAA: SCRIPT00:001:008BAA: shorten to <= 9 full-width characters (19 bytes); current 20 bytes
+[request] SCRIPT00:001:0083B0..SCRIPT00:001:00903E: attempt 2/5, pending 2, accepted 38
+[response] SCRIPT02:000:001168..SCRIPT02:000:001AC6: accepted 40, remaining 0, 90.08s
+[request] SCRIPT05:000:006618..SCRIPT05:001:000F48: attempt 1/5, pending 40, accepted 0
+Saved batch 10/879; 49 new translations.
+[failure] SCRIPT05:000:00108A..SCRIPT05:000:001B42: HTTP 429; 30.17s
+[failure] SCRIPT02:000:005540..SCRIPT02:000:006010: HTTP 429; 30.17s
+[failure] SCRIPT05:000:0029D8..SCRIPT05:000:003430: HTTP 429; 30.16s
+[failure] SCRIPT05:000:004B1A..SCRIPT05:000:005850: HTTP 429; 30.2s
+[failure] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: HTTP 429; 30.14s
+[failure] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: HTTP 429; 30.16s
+[failure] SCRIPT00:000:002184..SCRIPT00:000:002BE2: HTTP 429; 30.14s
+[failure] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: HTTP 429; 30.16s
+[failure] SCRIPT05:000:001C5A..SCRIPT05:000:0029AA: HTTP 429; 30.14s
+[failure] SCRIPT03:000:002886..SCRIPT03:000:00331E: HTTP 429; 30.16s
+[failure] SCRIPT02:000:003E8E..SCRIPT02:000:004722: HTTP 429; 30.14s
+[response] SCRIPT03:000:001BD4..SCRIPT03:000:0025DC: accepted 40, remaining 0, 97.56s
+[request] SCRIPT05:001:000F96..SCRIPT05:002:000CEC: attempt 1/5, pending 40, accepted 0
+Saved batch 20/879; 89 new translations.
+[response] SCRIPT00:001:0083B0..SCRIPT00:001:00903E: accepted 2, remaining 0, 25.62s
+[request] SCRIPT05:002:000D42..SCRIPT05:002:001818: attempt 1/5, pending 40, accepted 0
+Saved batch 6/879; 129 new translations.
+[request] SCRIPT05:000:00108A..SCRIPT05:000:001B42: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT02:000:005540..SCRIPT02:000:006010: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT05:000:0029D8..SCRIPT05:000:003430: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT05:000:004B1A..SCRIPT05:000:005850: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: attempt 4/5, pending 39, accepted 0
+[request] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT00:000:002184..SCRIPT00:000:002BE2: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT05:000:001C5A..SCRIPT05:000:0029AA: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT03:000:002886..SCRIPT03:000:00331E: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT02:000:003E8E..SCRIPT02:000:004722: attempt 4/5, pending 40, accepted 0
+[response] SCRIPT03:000:00100E..SCRIPT03:000:001B8E: accepted 40, remaining 0, 107.47s
+[request] SCRIPT05:002:001846..SCRIPT05:002:002638: attempt 1/5, pending 40, accepted 0
+Saved batch 19/879; 169 new translations.
+[response] SCRIPT00:001:0007CA..SCRIPT00:001:001344: accepted 40, remaining 0, 112.73s
+[request] SCRIPT05:002:00267C..SCRIPT05:002:00307C: attempt 1/5, pending 40, accepted 0
+Saved batch 4/879; 209 new translations.
+[response] SCRIPT04:000:0004E8..SCRIPT04:000:000E6E: accepted 38, remaining 1, 113.14s
+[retry] SCRIPT04:000:0004E8: SCRIPT04:000:0004E8: shorten to <= 9 full-width characters (19 bytes); current 20 bytes
+[request] SCRIPT04:000:0004E8..SCRIPT04:000:000E6E: attempt 2/5, pending 1, accepted 38
+[response] SCRIPT03:000:003348..SCRIPT03:000:003D32: accepted 40, remaining 0, 119.08s
+[request] SCRIPT05:002:0030AA..SCRIPT05:003:000DE6: attempt 1/5, pending 40, accepted 0
+Saved batch 22/879; 249 new translations.
+[failure] SCRIPT05:000:006618..SCRIPT05:001:000F48: HTTP 429; 30.23s
+[response] SCRIPT03:000:00056C..SCRIPT03:000:000FBC: accepted 40, remaining 0, 121.75s
+[request] SCRIPT05:003:000E4A..SCRIPT05:003:00141C: attempt 1/5, pending 20, accepted 0
+Saved batch 18/879; 289 new translations.
+[request] SCRIPT05:000:006618..SCRIPT05:001:000F48: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT02:000:000628..SCRIPT02:000:0010FC: response contains unknown ID; 122.7s
+[response] SCRIPT01:000:001020..SCRIPT01:000:0019DC: accepted 39, remaining 1, 122.92s
+[retry] SCRIPT01:000:001536: SCRIPT01:000:001536: each display line must have <= 18 visible characters, including ASCII/punctuation; current line lengths [19]
+[response] SCRIPT00:001:004074..SCRIPT00:001:004B58: accepted 38, remaining 2, 122.97s
+[retry] SCRIPT00:001:0044FC: SCRIPT00:001:0044FC: shorten to <= 7 full-width characters (15 bytes); current 16 bytes
+[retry] SCRIPT00:001:00470E: SCRIPT00:001:00470E: shorten to <= 13 full-width characters (27 bytes); current 28 bytes
+[response] SCRIPT03:000:003D60..SCRIPT03:000:004870: accepted 40, remaining 0, 123.53s
+[request] SCRIPT06:000:000576..SCRIPT06:000:000FFA: attempt 1/5, pending 40, accepted 0
+Saved batch 23/879; 329 new translations.
+[request] SCRIPT02:000:000628..SCRIPT02:000:0010FC: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT01:000:001020..SCRIPT01:000:0019DC: attempt 2/5, pending 1, accepted 39
+[request] SCRIPT00:001:004074..SCRIPT00:001:004B58: attempt 2/5, pending 2, accepted 38
+[failure] SCRIPT02:000:005540..SCRIPT02:000:006010: HTTP 429; 30.16s
+[failure] SCRIPT05:000:0029D8..SCRIPT05:000:003430: HTTP 429; 30.14s
+[failure] SCRIPT05:000:004B1A..SCRIPT05:000:005850: HTTP 429; 30.2s
+[failure] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: HTTP 429; 30.16s
+[failure] SCRIPT02:000:003E8E..SCRIPT02:000:004722: HTTP 429; 30.16s
+[failure] SCRIPT05:002:001846..SCRIPT05:002:002638: HTTP 429; 30.23s
+[response] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: accepted 39, remaining 1, 138.09s
+[retry] SCRIPT05:000:003C78: SCRIPT05:000:003C78: shorten to <= 16 full-width characters (33 bytes); current 34 bytes
+[response] SCRIPT05:000:00403C..SCRIPT05:000:004ACE: accepted 40, remaining 0, 138.17s
+[request] SCRIPT06:000:00103E..SCRIPT06:000:001A82: attempt 1/5, pending 40, accepted 0
+Saved batch 31/879; 369 new translations.
+[request] SCRIPT05:002:001846..SCRIPT05:002:002638: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: attempt 2/5, pending 1, accepted 39
+[failure] SCRIPT04:000:0004E8..SCRIPT04:000:000E6E: HTTP 429; 30.14s
+[response] SCRIPT01:000:001020..SCRIPT01:000:0019DC: accepted 1, remaining 0, 21.56s
+[request] SCRIPT06:000:001AB0..SCRIPT06:000:002506: attempt 1/5, pending 40, accepted 0
+Saved batch 8/879; 409 new translations.
+[request] SCRIPT04:000:0004E8..SCRIPT04:000:000E6E: attempt 3/5, pending 1, accepted 38
+[response] SCRIPT00:001:004074..SCRIPT00:001:004B58: accepted 2, remaining 0, 24.64s
+[request] SCRIPT06:000:002534..SCRIPT06:001:0005EA: attempt 1/5, pending 40, accepted 0
+Saved batch 5/879; 449 new translations.
+[request] SCRIPT02:000:005540..SCRIPT02:000:006010: attempt 5/5, pending 40, accepted 0
+[request] SCRIPT05:000:0029D8..SCRIPT05:000:003430: attempt 5/5, pending 40, accepted 0
+[request] SCRIPT05:000:004B1A..SCRIPT05:000:005850: attempt 5/5, pending 40, accepted 0
+[request] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: attempt 5/5, pending 39, accepted 0
+[request] SCRIPT02:000:003E8E..SCRIPT02:000:004722: attempt 5/5, pending 40, accepted 0
+[failure] SCRIPT06:000:000576..SCRIPT06:000:000FFA: HTTP 429; 30.23s
+[failure] SCRIPT02:000:000628..SCRIPT02:000:0010FC: HTTP 429; 30.16s
+[request] SCRIPT06:000:000576..SCRIPT06:000:000FFA: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT02:000:000628..SCRIPT02:000:0010FC: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT04:000:0004E8..SCRIPT04:000:000E6E: accepted 1, remaining 0, 14.53s
+[request] SCRIPT06:001:000618..SCRIPT06:001:0012C0: attempt 1/5, pending 40, accepted 0
+Saved batch 25/879; 488 new translations.
+[response] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: accepted 39, remaining 1, 154.3s
+[retry] SCRIPT05:000:005AA4: SCRIPT05:000:005AA4: each display line must have <= 18 visible characters, including ASCII/punctuation; current line lengths [19]
+[failure] SCRIPT06:000:00103E..SCRIPT06:000:001A82: HTTP 429; 30.27s
+[failure] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: HTTP 429; 30.19s
+[request] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: attempt 2/5, pending 1, accepted 39
+[request] SCRIPT06:000:00103E..SCRIPT06:000:001A82: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: attempt 3/5, pending 1, accepted 39
+[failure] SCRIPT06:000:002534..SCRIPT06:001:0005EA: HTTP 429; 30.28s
+[response] SCRIPT05:000:006618..SCRIPT05:001:000F48: accepted 40, remaining 0, 58.16s
+[request] SCRIPT06:001:00132A..SCRIPT06:001:001DDC: attempt 1/5, pending 40, accepted 0
+Saved batch 34/879; 528 new translations.
+[failure] SCRIPT02:000:005540..SCRIPT02:000:006010: HTTP 429; 30.16s
+Batch 16/879 failed; 40 entries remain untranslated.
+[request] SCRIPT06:001:001E0C..SCRIPT06:001:00291E: attempt 1/5, pending 40, accepted 0
+[failure] SCRIPT05:000:0029D8..SCRIPT05:000:003430: HTTP 429; 30.16s
+Batch 29/879 failed; 40 entries remain untranslated.
+[request] SCRIPT06:001:00294C..SCRIPT06:001:00334A: attempt 1/5, pending 40, accepted 0
+[failure] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: HTTP 429; 30.14s
+Batch 17/879 failed; 39 entries remain untranslated.
+[request] SCRIPT06:001:003384..SCRIPT06:001:003CEA: attempt 1/5, pending 40, accepted 0
+[failure] SCRIPT05:000:004B1A..SCRIPT05:000:005850: HTTP 429; 30.19s
+Batch 32/879 failed; 40 entries remain untranslated.
+[request] SCRIPT06:001:003D36..SCRIPT06:001:00441A: attempt 1/5, pending 24, accepted 0
+[failure] SCRIPT02:000:003E8E..SCRIPT02:000:004722: HTTP 429; 30.16s
+Batch 14/879 failed; 40 entries remain untranslated.
+[request] SCRIPT07:000:0004CE..SCRIPT07:001:000C8E: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT06:000:002534..SCRIPT06:001:0005EA: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT06:000:000576..SCRIPT06:000:000FFA: HTTP 429; 30.16s
+[failure] SCRIPT02:000:000628..SCRIPT02:000:0010FC: HTTP 429; 30.16s
+[request] SCRIPT06:000:000576..SCRIPT06:000:000FFA: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT05:000:00108A..SCRIPT05:000:001B42: accepted 39, remaining 1, 86.81s
+[retry] SCRIPT05:000:001846: SCRIPT05:000:001846: each display line must have <= 18 visible characters, including ASCII/punctuation; current line lengths [19]
+[failure] SCRIPT06:001:000618..SCRIPT06:001:0012C0: HTTP 429; 30.27s
+[response] SCRIPT00:000:002184..SCRIPT00:000:002BE2: accepted 40, remaining 0, 90.42s
+[request] SCRIPT07:001:000CBC..SCRIPT07:001:0012E8: attempt 1/5, pending 22, accepted 0
+Saved batch 2/879; 568 new translations.
+[request] SCRIPT06:001:000618..SCRIPT06:001:0012C0: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT02:000:000628..SCRIPT02:000:0010FC: attempt 4/5, pending 40, accepted 0
+[response] SCRIPT05:000:001C5A..SCRIPT05:000:0029AA: accepted 40, remaining 0, 92.25s
+[request] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: attempt 1/5, pending 40, accepted 0
+Saved batch 28/879; 608 new translations.
+[failure] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: HTTP 429; 30.16s
+[failure] SCRIPT06:000:00103E..SCRIPT06:000:001A82: HTTP 429; 30.16s
+[response] SCRIPT02:000:00350C..SCRIPT02:000:003E76: accepted 40, remaining 0, 136.72s
+[request] SCRIPT08:000:001108..SCRIPT08:001:000C32: attempt 1/5, pending 40, accepted 0
+Saved batch 13/879; 648 new translations.
+[failure] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: HTTP 429; 30.14s
+[request] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: attempt 3/5, pending 1, accepted 39
+[request] SCRIPT06:000:00103E..SCRIPT06:000:001A82: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT05:000:000612..SCRIPT05:000:001026: accepted 37, remaining 3, 139.61s
+[retry] SCRIPT05:000:000C78: SCRIPT05:000:000C78: shorten to <= 11 full-width characters (23 bytes); current 24 bytes
+[retry] SCRIPT05:000:000DEC: SCRIPT05:000:000DEC: shorten to <= 7 full-width characters (15 bytes); current 16 bytes
+[retry] SCRIPT05:000:000F46: SCRIPT05:000:000F46: shorten to <= 2 full-width characters (5 bytes); current 6 bytes
+[response] SCRIPT01:000:000584..SCRIPT01:000:000FA4: accepted 37, remaining 3, 206.45s
+[retry] SCRIPT01:000:000988: SCRIPT01:000:000988: shorten to <= 7 full-width characters (15 bytes); current 16 bytes
+[retry] SCRIPT01:000:000EC6: SCRIPT01:000:000EC6: shorten to <= 13 full-width characters (27 bytes); current 28 bytes
+[retry] SCRIPT01:000:000F38: SCRIPT01:000:000F38: shorten to <= 15 full-width characters (31 bytes); current 32 bytes
+[request] SCRIPT05:000:00108A..SCRIPT05:000:001B42: attempt 5/5, pending 1, accepted 39
+[response] SCRIPT05:002:00267C..SCRIPT05:002:00307C: accepted 40, remaining 0, 95.52s
+[request] SCRIPT08:001:000C60..SCRIPT08:001:00172E: attempt 1/5, pending 40, accepted 0
+Saved batch 38/879; 688 new translations.
+[request] SCRIPT01:000:000584..SCRIPT01:000:000FA4: attempt 2/5, pending 3, accepted 37
+[failure] SCRIPT06:001:00132A..SCRIPT06:001:001DDC: HTTP 429; 30.31s
+[failure] SCRIPT06:001:00294C..SCRIPT06:001:00334A: HTTP 429; 30.17s
+[failure] SCRIPT06:001:003384..SCRIPT06:001:003CEA: HTTP 429; 30.16s
+[failure] SCRIPT07:000:0004CE..SCRIPT07:001:000C8E: HTTP 429; 30.14s
+[failure] SCRIPT06:000:002534..SCRIPT06:001:0005EA: HTTP 429; 30.14s
+[request] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: attempt 4/5, pending 1, accepted 39
+[request] SCRIPT06:001:00132A..SCRIPT06:001:001DDC: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT06:001:00294C..SCRIPT06:001:00334A: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT06:001:003384..SCRIPT06:001:003CEA: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT07:000:0004CE..SCRIPT07:001:000C8E: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT05:000:000612..SCRIPT05:000:001026: attempt 4/5, pending 3, accepted 37
+[request] SCRIPT06:000:002534..SCRIPT06:001:0005EA: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT03:000:002886..SCRIPT03:000:00331E: accepted 40, remaining 0, 111.95s
+[request] SCRIPT08:001:001754..SCRIPT08:001:002240: attempt 1/5, pending 40, accepted 0
+Saved batch 21/879; 728 new translations.
+[response] SCRIPT05:002:000D42..SCRIPT05:002:001818: accepted 40, remaining 0, 113.06s
+[request] SCRIPT08:001:0022B0..SCRIPT08:001:002C62: attempt 1/5, pending 40, accepted 0
+Saved batch 36/879; 768 new translations.
+[failure] SCRIPT07:001:000CBC..SCRIPT07:001:0012E8: HTTP 429; 30.23s
+[response] SCRIPT05:001:000F96..SCRIPT05:002:000CEC: accepted 39, remaining 1, 127.91s
+[retry] SCRIPT05:001:001110: SCRIPT05:001:001110: shorten to <= 5 full-width characters (11 bytes); current 12 bytes
+[failure] SCRIPT02:000:000628..SCRIPT02:000:0010FC: HTTP 429; 30.22s
+[failure] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: HTTP 429; 30.22s
+[request] SCRIPT07:001:000CBC..SCRIPT07:001:0012E8: attempt 2/5, pending 22, accepted 0
+[request] SCRIPT05:001:000F96..SCRIPT05:002:000CEC: attempt 2/5, pending 1, accepted 39
+[request] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: attempt 2/5, pending 40, accepted 0
+[response] SCRIPT05:002:0030AA..SCRIPT05:003:000DE6: accepted 40, remaining 0, 113.25s
+[request] SCRIPT08:001:002D64..SCRIPT08:001:003C98: attempt 1/5, pending 40, accepted 0
+Saved batch 39/879; 808 new translations.
+[response] SCRIPT00:000:00066E..SCRIPT00:000:000EFA: accepted 40, remaining 0, 128.39s
+[request] SCRIPT08:001:003CC4..SCRIPT08:001:004724: attempt 1/5, pending 40, accepted 0
+Saved batch 1/879; 848 new translations.
+[response] SCRIPT05:003:000E4A..SCRIPT05:003:00141C: accepted 20, remaining 0, 112.3s
+[request] SCRIPT08:001:004748..SCRIPT08:001:00516E: attempt 1/5, pending 40, accepted 0
+Saved batch 40/879; 868 new translations.
+[failure] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: HTTP 429; 30.16s
+[response] SCRIPT05:000:00108A..SCRIPT05:000:001B42: accepted 1, remaining 0, 30.5s
+[request] SCRIPT08:001:00519C..SCRIPT08:001:005E32: attempt 1/5, pending 40, accepted 0
+Saved batch 27/879; 908 new translations.
+[failure] SCRIPT02:000:001B7E..SCRIPT02:000:0027C2: network request failed or timed out; 240.16s
+[failure] SCRIPT02:000:004750..SCRIPT02:000:0054F2: network request failed or timed out; 240.23s
+[failure] SCRIPT02:000:0027F0..SCRIPT02:000:003494: network request failed or timed out; 240.48s
+[request] SCRIPT02:000:001B7E..SCRIPT02:000:0027C2: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT02:000:004750..SCRIPT02:000:0054F2: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT02:000:0027F0..SCRIPT02:000:003494: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: HTTP 429; 30.14s
+[request] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: attempt 4/5, pending 1, accepted 39
+[response] SCRIPT05:000:000612..SCRIPT05:000:001026: accepted 3, remaining 0, 28.72s
+[request] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: attempt 1/5, pending 40, accepted 0
+Saved batch 26/879; 948 new translations.
+[request] SCRIPT02:000:000628..SCRIPT02:000:0010FC: attempt 5/5, pending 40, accepted 0
+[failure] SCRIPT07:000:0004CE..SCRIPT07:001:000C8E: HTTP 429; 30.16s
+[response] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: accepted 39, remaining 1, 142.03s
+[retry] SCRIPT00:000:004970: SCRIPT00:000:004970: shorten to <= 9 full-width characters (19 bytes); current 20 bytes
+[request] SCRIPT07:000:0004CE..SCRIPT07:001:000C8E: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT05:002:001846..SCRIPT05:002:002638: accepted 40, remaining 0, 108.36s
+[request] SCRIPT08:001:006950..SCRIPT08:001:007546: attempt 1/5, pending 40, accepted 0
+Saved batch 37/879; 988 new translations.
+[response] SCRIPT01:000:000584..SCRIPT01:000:000FA4: accepted 3, remaining 0, 41.66s
+[request] SCRIPT08:001:007574..SCRIPT08:001:008118: attempt 1/5, pending 40, accepted 0
+Saved batch 7/879; 1028 new translations.
+[response] SCRIPT06:000:001AB0..SCRIPT06:000:002506: accepted 40, remaining 0, 108.61s
+[request] SCRIPT08:001:00814C..SCRIPT08:002:0007D8: attempt 1/5, pending 34, accepted 0
+Saved batch 43/879; 1068 new translations.
+[failure] SCRIPT05:001:000F96..SCRIPT05:002:000CEC: HTTP 429; 30.16s
+[request] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: attempt 5/5, pending 1, accepted 39
+[failure] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: HTTP 429; 31.2s
+[request] SCRIPT05:001:000F96..SCRIPT05:002:000CEC: attempt 3/5, pending 1, accepted 39
+[failure] SCRIPT08:001:002D64..SCRIPT08:001:003C98: HTTP 429; 30.25s
+[request] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: attempt 5/5, pending 1, accepted 39
+[failure] SCRIPT08:001:004748..SCRIPT08:001:00516E: HTTP 429; 30.33s
+[request] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT08:001:002D64..SCRIPT08:001:003C98: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT08:001:004748..SCRIPT08:001:00516E: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT02:000:001B7E..SCRIPT02:000:0027C2: HTTP 429; 30.2s
+[failure] SCRIPT02:000:004750..SCRIPT02:000:0054F2: HTTP 429; 30.2s
+[failure] SCRIPT02:000:0027F0..SCRIPT02:000:003494: HTTP 429; 30.2s
+[failure] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: HTTP 429; 30.22s
+[failure] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: HTTP 429; 30.2s
+[request] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT02:000:001B7E..SCRIPT02:000:0027C2: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT02:000:004750..SCRIPT02:000:0054F2: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT02:000:0027F0..SCRIPT02:000:003494: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT06:000:00103E..SCRIPT06:000:001A82: accepted 40, remaining 0, 72.47s
+[request] SCRIPT09:000:0005B2..SCRIPT09:000:001284: attempt 1/5, pending 40, accepted 0
+Saved batch 42/879; 1108 new translations.
+[failure] SCRIPT08:001:006950..SCRIPT08:001:007546: HTTP 429; 30.22s
+[request] SCRIPT08:001:006950..SCRIPT08:001:007546: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT08:001:007574..SCRIPT08:001:008118: HTTP 429; 30.25s
+[request] SCRIPT08:001:007574..SCRIPT08:001:008118: attempt 2/5, pending 40, accepted 0
+[response] SCRIPT06:000:000576..SCRIPT06:000:000FFA: accepted 38, remaining 2, 97.99s
+[retry] SCRIPT06:000:000B16: SCRIPT06:000:000B16: shorten to <= 10 full-width characters (21 bytes); current 22 bytes
+[retry] SCRIPT06:000:000BCE: SCRIPT06:000:000BCE: shorten to <= 6 full-width characters (13 bytes); current 14 bytes
+[failure] SCRIPT05:000:00345E..SCRIPT05:000:003FD2: HTTP 429; 30.14s
+Batch 30/879 failed; 40 entries remain untranslated.
+[request] SCRIPT09:000:001336..SCRIPT09:001:000C5A: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: attempt 5/5, pending 1, accepted 39
+[response] SCRIPT05:001:000F96..SCRIPT05:002:000CEC: accepted 1, remaining 0, 28.0s
+[request] SCRIPT09:001:000C82..SCRIPT09:001:0017F4: attempt 1/5, pending 40, accepted 0
+Saved batch 35/879; 1148 new translations.
+[response] SCRIPT06:001:00132A..SCRIPT06:001:001DDC: accepted 40, remaining 0, 79.69s
+[request] SCRIPT09:001:00181E..SCRIPT09:001:0025BA: attempt 1/5, pending 40, accepted 0
+Saved batch 46/879; 1188 new translations.
+[failure] SCRIPT00:000:0043CA..SCRIPT00:000:004DF6: HTTP 429; 30.16s
+Batch 3/879 failed; 40 entries remain untranslated.
+[request] SCRIPT09:001:0025F6..SCRIPT09:001:0031F6: attempt 1/5, pending 40, accepted 0
+[failure] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: HTTP 429; 30.22s
+[failure] SCRIPT08:001:002D64..SCRIPT08:001:003C98: HTTP 429; 30.16s
+[request] SCRIPT06:000:000576..SCRIPT06:000:000FFA: attempt 4/5, pending 2, accepted 38
+[failure] SCRIPT08:001:004748..SCRIPT08:001:00516E: HTTP 429; 30.16s
+[response] SCRIPT06:001:001E0C..SCRIPT06:001:00291E: accepted 40, remaining 0, 117.39s
+[request] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: attempt 1/5, pending 40, accepted 0
+Saved batch 47/879; 1228 new translations.
+[request] SCRIPT08:001:002D64..SCRIPT08:001:003C98: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT06:001:003D36..SCRIPT06:001:00441A: accepted 24, remaining 0, 118.03s
+[request] SCRIPT09:001:003E1C..SCRIPT09:001:004C9E: attempt 1/5, pending 40, accepted 0
+Saved batch 50/879; 1252 new translations.
+[request] SCRIPT08:001:004748..SCRIPT08:001:00516E: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: attempt 4/5, pending 40, accepted 0
+[failure] SCRIPT02:000:001B7E..SCRIPT02:000:0027C2: HTTP 429; 30.16s
+[failure] SCRIPT02:000:0027F0..SCRIPT02:000:003494: HTTP 429; 30.19s
+[failure] SCRIPT09:000:0005B2..SCRIPT09:000:001284: HTTP 429; 30.22s
+[response] SCRIPT06:001:000618..SCRIPT06:001:0012C0: accepted 40, remaining 0, 113.27s
+[request] SCRIPT09:001:004D12..SCRIPT09:001:00586E: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT09:000:0005B2..SCRIPT09:000:001284: attempt 2/5, pending 40, accepted 0
+Saved batch 45/879; 1292 new translations.
+[failure] SCRIPT08:001:006950..SCRIPT08:001:007546: HTTP 429; 30.16s
+[failure] SCRIPT08:001:007574..SCRIPT08:001:008118: HTTP 429; 30.14s
+[response] SCRIPT06:000:002534..SCRIPT06:001:0005EA: accepted 40, remaining 0, 96.8s
+[request] SCRIPT09:001:00589A..SCRIPT09:001:006326: attempt 1/5, pending 40, accepted 0
+Saved batch 44/879; 1332 new translations.
+[request] SCRIPT08:001:006950..SCRIPT08:001:007546: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT02:000:001B7E..SCRIPT02:000:0027C2: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT02:000:0027F0..SCRIPT02:000:003494: attempt 4/5, pending 40, accepted 0
+[response] SCRIPT07:001:000CBC..SCRIPT07:001:0012E8: accepted 21, remaining 1, 88.05s
+[retry] SCRIPT07:001:000CBC: SCRIPT07:001:000CBC: shorten to <= 4 full-width characters (9 bytes); current 10 bytes
+[request] SCRIPT08:001:007574..SCRIPT08:001:008118: attempt 3/5, pending 40, accepted 0
+[failure] SCRIPT05:000:0058AE..SCRIPT05:000:0065A8: HTTP 429; 30.14s
+Batch 33/879 failed; 40 entries remain untranslated.
+[request] SCRIPT09:001:006354..SCRIPT09:001:0072E2: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT07:001:000CBC..SCRIPT07:001:0012E8: attempt 3/5, pending 1, accepted 21
+[failure] SCRIPT09:001:000C82..SCRIPT09:001:0017F4: HTTP 429; 30.22s
+[request] SCRIPT09:001:000C82..SCRIPT09:001:0017F4: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT09:001:00181E..SCRIPT09:001:0025BA: HTTP 429; 31.06s
+[failure] SCRIPT09:001:0025F6..SCRIPT09:001:0031F6: HTTP 429; 30.95s
+[request] SCRIPT09:001:00181E..SCRIPT09:001:0025BA: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT09:001:0025F6..SCRIPT09:001:0031F6: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT06:000:000576..SCRIPT06:000:000FFA: HTTP 429; 30.16s
+[response] SCRIPT07:000:0004CE..SCRIPT07:001:000C8E: accepted 38, remaining 2, 79.12s
+[retry] SCRIPT07:001:000890: SCRIPT07:001:000890: shorten to <= 5 full-width characters (11 bytes); current 12 bytes
+[retry] SCRIPT07:001:000B92: SCRIPT07:001:000B92: shorten to <= 4 full-width characters (9 bytes); current 10 bytes
+[failure] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: HTTP 429; 30.22s
+[response] SCRIPT02:000:000628..SCRIPT02:000:0010FC: accepted 40, remaining 0, 86.91s
+[request] SCRIPT09:001:007310..SCRIPT09:001:007ECA: attempt 1/5, pending 40, accepted 0
+[response] SCRIPT06:001:003384..SCRIPT06:001:003CEA: accepted 40, remaining 0, 117.06s
+[request] SCRIPT09:001:007F18..SCRIPT09:002:00076A: attempt 1/5, pending 40, accepted 0
+Saved batch 9/879; 1372 new translations.
+Saved batch 49/879; 1412 new translations.
+[request] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: attempt 2/5, pending 40, accepted 0
+[response] SCRIPT07:001:000CBC..SCRIPT07:001:0012E8: accepted 1, remaining 0, 12.78s
+[request] SCRIPT09:002:000794..SCRIPT09:002:0010FA: attempt 1/5, pending 40, accepted 0
+Saved batch 52/879; 1434 new translations.
+[failure] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: HTTP 429; 30.31s
+[request] SCRIPT07:000:0004CE..SCRIPT07:001:000C8E: attempt 4/5, pending 2, accepted 38
+[response] SCRIPT08:001:000C60..SCRIPT08:001:00172E: accepted 39, remaining 1, 128.7s
+[retry] SCRIPT08:001:000C8E: SCRIPT08:001:000C8E: shorten to <= 4 full-width characters (9 bytes); current 10 bytes
+[response] SCRIPT06:001:00294C..SCRIPT06:001:00334A: accepted 39, remaining 1, 124.53s
+[retry] SCRIPT06:001:00334A: SCRIPT06:001:00334A: shorten to <= 7 full-width characters (15 bytes); current 16 bytes
+[request] SCRIPT08:001:000C60..SCRIPT08:001:00172E: attempt 2/5, pending 1, accepted 39
+[request] SCRIPT06:001:00294C..SCRIPT06:001:00334A: attempt 3/5, pending 1, accepted 39
+[request] SCRIPT06:000:000576..SCRIPT06:000:000FFA: attempt 5/5, pending 2, accepted 38
+[response] SCRIPT08:001:003CC4..SCRIPT08:001:004724: accepted 40, remaining 0, 109.16s
+[request] SCRIPT09:002:001128..SCRIPT09:002:001BB2: attempt 1/5, pending 40, accepted 0
+Saved batch 59/879; 1474 new translations.
+[response] SCRIPT07:000:0004CE..SCRIPT07:001:000C8E: accepted 2, remaining 0, 9.73s
+[request] SCRIPT09:002:001BE0..SCRIPT09:002:0026E6: attempt 1/5, pending 40, accepted 0
+Saved batch 51/879; 1514 new translations.
+[failure] SCRIPT08:001:006950..SCRIPT08:001:007546: HTTP 429; 30.17s
+[failure] SCRIPT08:001:007574..SCRIPT08:001:008118: HTTP 429; 30.17s
+[request] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: attempt 5/5, pending 40, accepted 0
+[failure] SCRIPT09:001:006354..SCRIPT09:001:0072E2: HTTP 429; 30.16s
+[request] SCRIPT09:001:006354..SCRIPT09:001:0072E2: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT09:001:000C82..SCRIPT09:001:0017F4: HTTP 429; 30.19s
+[request] SCRIPT08:001:006950..SCRIPT08:001:007546: attempt 4/5, pending 40, accepted 0
+[response] SCRIPT08:001:001754..SCRIPT08:001:002240: accepted 40, remaining 0, 137.3s
+[request] SCRIPT09:002:002712..SCRIPT09:002:00278A: attempt 1/5, pending 3, accepted 0
+Saved batch 56/879; 1554 new translations.
+[request] SCRIPT08:001:007574..SCRIPT08:001:008118: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT09:001:000C82..SCRIPT09:001:0017F4: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT08:001:00814C..SCRIPT08:002:0007D8: accepted 34, remaining 0, 101.77s
+[request] SCRIPT10:000:0005E8..SCRIPT10:000:0012DE: attempt 1/5, pending 40, accepted 0
+[response] SCRIPT08:001:00519C..SCRIPT08:001:005E32: accepted 39, remaining 1, 119.08s
+[retry] SCRIPT08:001:005302: SCRIPT08:001:005302: shorten to <= 10 full-width characters (21 bytes); current 22 bytes
+Saved batch 65/879; 1588 new translations.
+[request] SCRIPT08:001:00519C..SCRIPT08:001:005E32: attempt 2/5, pending 1, accepted 39
+[failure] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: HTTP 429; 30.2s
+[failure] SCRIPT09:001:007310..SCRIPT09:001:007ECA: HTTP 429; 30.58s
+[response] SCRIPT08:001:002D64..SCRIPT08:001:003C98: accepted 40, remaining 0, 63.53s
+[request] SCRIPT10:000:00132A..SCRIPT10:000:001E4A: attempt 1/5, pending 40, accepted 0
+Saved batch 58/879; 1628 new translations.
+[failure] SCRIPT09:002:000794..SCRIPT09:002:0010FA: HTTP 429; 30.27s
+[request] SCRIPT09:001:007310..SCRIPT09:001:007ECA: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT09:002:000794..SCRIPT09:002:0010FA: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: attempt 3/5, pending 40, accepted 0
+[failure] SCRIPT06:001:00294C..SCRIPT06:001:00334A: HTTP 429; 30.17s
+[failure] SCRIPT09:002:001128..SCRIPT09:002:001BB2: HTTP 429; 30.25s
+[request] SCRIPT09:002:001128..SCRIPT09:002:001BB2: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: HTTP 429; 30.5s
+Batch 53/879 failed; 40 entries remain untranslated.
+[request] SCRIPT10:000:001E78..SCRIPT10:001:000DCE: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT06:001:00294C..SCRIPT06:001:00334A: attempt 4/5, pending 1, accepted 39
+[failure] SCRIPT09:001:006354..SCRIPT09:001:0072E2: HTTP 429; 30.58s
+[response] SCRIPT08:001:000C60..SCRIPT08:001:00172E: accepted 1, remaining 0, 43.53s
+[request] SCRIPT10:001:000DFC..SCRIPT10:001:00199A: attempt 1/5, pending 40, accepted 0
+Saved batch 55/879; 1668 new translations.
+[failure] SCRIPT08:001:006950..SCRIPT08:001:007546: HTTP 429; 30.17s
+[failure] SCRIPT08:001:007574..SCRIPT08:001:008118: HTTP 429; 30.16s
+[request] SCRIPT09:001:006354..SCRIPT09:001:0072E2: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT02:000:004750..SCRIPT02:000:0054F2: accepted 40, remaining 0, 111.25s
+[request] SCRIPT10:001:0019C8..SCRIPT10:001:001D44: attempt 1/5, pending 15, accepted 0
+Saved batch 15/879; 1708 new translations.
+[failure] SCRIPT08:001:00519C..SCRIPT08:001:005E32: HTTP 429; 30.16s
+[response] SCRIPT09:001:003E1C..SCRIPT09:001:004C9E: accepted 40, remaining 0, 93.01s
+[request] SCRIPT11:000:0004E4..SCRIPT11:001:0008E6: attempt 1/5, pending 40, accepted 0
+Saved batch 72/879; 1748 new translations.
+[failure] SCRIPT10:000:00132A..SCRIPT10:000:001E4A: HTTP 429; 30.26s
+[failure] SCRIPT09:001:007310..SCRIPT09:001:007ECA: HTTP 429; 30.17s
+[request] SCRIPT08:001:00519C..SCRIPT08:001:005E32: attempt 3/5, pending 1, accepted 39
+[response] SCRIPT09:002:002712..SCRIPT09:002:00278A: accepted 3, remaining 0, 39.95s
+[request] SCRIPT11:001:00096E..SCRIPT11:001:00152A: attempt 1/5, pending 40, accepted 0
+Saved batch 81/879; 1751 new translations.
+[request] SCRIPT10:000:00132A..SCRIPT10:000:001E4A: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT09:002:000794..SCRIPT09:002:0010FA: HTTP 429; 30.16s
+[failure] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: HTTP 429; 30.19s
+[request] SCRIPT09:001:007310..SCRIPT09:001:007ECA: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT09:002:000794..SCRIPT09:002:0010FA: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT08:001:006950..SCRIPT08:001:007546: attempt 5/5, pending 40, accepted 0
+[response] SCRIPT09:000:001336..SCRIPT09:001:000C5A: accepted 40, remaining 0, 110.09s
+[request] SCRIPT11:001:001558..SCRIPT11:001:001F4A: attempt 1/5, pending 40, accepted 0
+Saved batch 67/879; 1791 new translations.
+[response] SCRIPT08:001:00519C..SCRIPT08:001:005E32: accepted 1, remaining 0, 7.47s
+[request] SCRIPT11:001:001F9C..SCRIPT11:002:000850: attempt 1/5, pending 34, accepted 0
+Saved batch 61/879; 1831 new translations.
+[request] SCRIPT08:001:007574..SCRIPT08:001:008118: attempt 5/5, pending 40, accepted 0
+[request] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: attempt 4/5, pending 40, accepted 0
+[failure] SCRIPT09:002:001128..SCRIPT09:002:001BB2: HTTP 429; 30.17s
+[request] SCRIPT09:002:001128..SCRIPT09:002:001BB2: attempt 3/5, pending 40, accepted 0
+[failure] SCRIPT06:001:00294C..SCRIPT06:001:00334A: HTTP 429; 30.14s
+[response] SCRIPT09:001:00181E..SCRIPT09:001:0025BA: accepted 40, remaining 0, 87.06s
+[request] SCRIPT12:000:000598..SCRIPT12:000:0010EC: attempt 1/5, pending 40, accepted 0
+[failure] SCRIPT10:001:000DFC..SCRIPT10:001:00199A: HTTP 429; 30.22s
+Saved batch 69/879; 1871 new translations.
+[response] SCRIPT08:001:004748..SCRIPT08:001:00516E: accepted 40, remaining 0, 113.41s
+[request] SCRIPT12:000:001152..SCRIPT12:002:0008A6: attempt 1/5, pending 19, accepted 0
+Saved batch 60/879; 1911 new translations.
+[request] SCRIPT10:001:000DFC..SCRIPT10:001:00199A: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT10:001:0019C8..SCRIPT10:001:001D44: HTTP 429; 30.22s
+[request] SCRIPT10:001:0019C8..SCRIPT10:001:001D44: attempt 2/5, pending 15, accepted 0
+[failure] SCRIPT11:001:00096E..SCRIPT11:001:00152A: HTTP 429; 30.28s
+[request] SCRIPT06:001:00294C..SCRIPT06:001:00334A: attempt 5/5, pending 1, accepted 39
+[request] SCRIPT11:001:00096E..SCRIPT11:001:00152A: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT09:001:007310..SCRIPT09:001:007ECA: HTTP 429; 30.16s
+[failure] SCRIPT09:002:000794..SCRIPT09:002:0010FA: HTTP 429; 30.16s
+[failure] SCRIPT11:001:001F9C..SCRIPT11:002:000850: HTTP 429; 30.55s
+[failure] SCRIPT08:001:007574..SCRIPT08:001:008118: HTTP 429; 30.47s
+Batch 64/879 failed; 40 entries remain untranslated.
+[request] SCRIPT13:000:00054C..SCRIPT13:002:0004CE: attempt 1/5, pending 40, accepted 0
+[failure] SCRIPT11:001:001558..SCRIPT11:001:001F4A: HTTP 429; 34.09s
+[failure] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: HTTP 429; 30.19s
+[request] SCRIPT11:001:001F9C..SCRIPT11:002:000850: attempt 2/5, pending 34, accepted 0
+[response] SCRIPT09:001:004D12..SCRIPT09:001:00586E: accepted 39, remaining 1, 124.03s
+[retry] SCRIPT09:001:004F6C: SCRIPT09:001:004F6C: shorten to <= 12 full-width characters (25 bytes); current 26 bytes
+[response] SCRIPT09:001:00589A..SCRIPT09:001:006326: accepted 40, remaining 0, 121.45s
+[request] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: attempt 1/5, pending 12, accepted 0
+Saved batch 74/879; 1951 new translations.
+[request] SCRIPT11:001:001558..SCRIPT11:001:001F4A: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT09:001:007310..SCRIPT09:001:007ECA: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT09:001:004D12..SCRIPT09:001:00586E: attempt 2/5, pending 1, accepted 39
+[request] SCRIPT09:002:000794..SCRIPT09:002:0010FA: attempt 4/5, pending 40, accepted 0
+[response] SCRIPT09:001:007F18..SCRIPT09:002:00076A: accepted 39, remaining 1, 106.95s
+[retry] SCRIPT09:001:00889A: SCRIPT09:001:00889A: shorten to <= 5 full-width characters (11 bytes); current 12 bytes
+[failure] SCRIPT09:002:001128..SCRIPT09:002:001BB2: HTTP 429; 30.16s
+[request] SCRIPT09:001:007F18..SCRIPT09:002:00076A: attempt 2/5, pending 1, accepted 39
+[failure] SCRIPT12:000:000598..SCRIPT12:000:0010EC: HTTP 429; 30.23s
+[failure] SCRIPT08:000:001108..SCRIPT08:001:000C32: network request failed or timed out; 240.22s
+[request] SCRIPT12:000:000598..SCRIPT12:000:0010EC: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT10:001:000DFC..SCRIPT10:001:00199A: HTTP 429; 30.16s
+[request] SCRIPT08:000:001108..SCRIPT08:001:000C32: attempt 2/5, pending 40, accepted 0
+[response] SCRIPT09:001:000C82..SCRIPT09:001:0017F4: accepted 40, remaining 0, 90.69s
+[request] SCRIPT14:000:000524..SCRIPT14:002:00088C: attempt 1/5, pending 23, accepted 0
+Saved batch 68/879; 1991 new translations.
+[request] SCRIPT09:002:001128..SCRIPT09:002:001BB2: attempt 4/5, pending 40, accepted 0
+[response] SCRIPT09:001:0025F6..SCRIPT09:001:0031F6: accepted 40, remaining 0, 121.61s
+[request] SCRIPT15:000:0004F2..SCRIPT15:002:000D62: attempt 1/5, pending 40, accepted 0
+Saved batch 70/879; 2031 new translations.
+[response] SCRIPT06:001:00294C..SCRIPT06:001:00334A: accepted 1, remaining 0, 22.3s
+[request] SCRIPT15:002:000D8E..SCRIPT15:003:000860: attempt 1/5, pending 40, accepted 0
+Saved batch 48/879; 2071 new translations.
+[request] SCRIPT10:001:000DFC..SCRIPT10:001:00199A: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: attempt 5/5, pending 40, accepted 0
+[response] SCRIPT02:000:001B7E..SCRIPT02:000:0027C2: accepted 40, remaining 0, 137.48s
+[request] SCRIPT15:003:0008E4..SCRIPT15:003:000CD8: attempt 1/5, pending 14, accepted 0
+Saved batch 11/879; 2111 new translations.
+[failure] SCRIPT11:001:00096E..SCRIPT11:001:00152A: HTTP 429; 30.16s
+[failure] SCRIPT08:001:0022B0..SCRIPT08:001:002C62: network request failed or timed out; 241.05s
+[response] SCRIPT09:001:004D12..SCRIPT09:001:00586E: accepted 1, remaining 0, 24.19s
+[request] SCRIPT16:000:00052E..SCRIPT16:004:000624: attempt 1/5, pending 40, accepted 0
+Saved batch 73/879; 2151 new translations.
+[request] SCRIPT11:001:00096E..SCRIPT11:001:00152A: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT08:001:0022B0..SCRIPT08:001:002C62: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: HTTP 429; 30.25s
+[failure] SCRIPT11:001:001558..SCRIPT11:001:001F4A: HTTP 429; 30.17s
+[failure] SCRIPT09:001:007310..SCRIPT09:001:007ECA: HTTP 429; 30.14s
+[response] SCRIPT09:002:001BE0..SCRIPT09:002:0026E6: accepted 40, remaining 0, 121.73s
+[request] SCRIPT16:004:000692..SCRIPT16:008:00065A: attempt 1/5, pending 40, accepted 0
+Saved batch 80/879; 2191 new translations.
+[request] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: attempt 2/5, pending 12, accepted 0
+[request] SCRIPT11:001:001558..SCRIPT11:001:001F4A: attempt 3/5, pending 40, accepted 0
+[failure] SCRIPT09:001:007F18..SCRIPT09:002:00076A: HTTP 429; 30.16s
+[response] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: accepted 39, remaining 1, 197.88s
+[retry] SCRIPT08:001:005F06: SCRIPT08:001:005F06: shorten to <= 4 full-width characters (9 bytes); current 10 bytes
+[request] SCRIPT09:001:007F18..SCRIPT09:002:00076A: attempt 3/5, pending 1, accepted 39
+[failure] SCRIPT12:000:000598..SCRIPT12:000:0010EC: HTTP 429; 30.17s
+[request] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: attempt 3/5, pending 1, accepted 39
+[failure] SCRIPT14:000:000524..SCRIPT14:002:00088C: HTTP 429; 30.24s
+[failure] SCRIPT15:002:000D8E..SCRIPT15:003:000860: HTTP 429; 30.31s
+[request] SCRIPT14:000:000524..SCRIPT14:002:00088C: attempt 2/5, pending 23, accepted 0
+[request] SCRIPT12:000:000598..SCRIPT12:000:0010EC: attempt 3/5, pending 40, accepted 0
+[failure] SCRIPT10:001:000DFC..SCRIPT10:001:00199A: HTTP 429; 30.16s
+[failure] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: HTTP 429; 30.2s
+Batch 71/879 failed; 40 entries remain untranslated.
+[request] SCRIPT16:008:000688..SCRIPT16:011:0005A8: attempt 1/5, pending 35, accepted 0
+[request] SCRIPT15:002:000D8E..SCRIPT15:003:000860: attempt 2/5, pending 40, accepted 0
+[response] SCRIPT10:000:0005E8..SCRIPT10:000:0012DE: accepted 40, remaining 0, 123.86s
+[request] SCRIPT17:000:000524..SCRIPT17:002:000676: attempt 1/5, pending 40, accepted 0
+Saved batch 82/879; 2231 new translations.
+[request] SCRIPT09:001:007310..SCRIPT09:001:007ECA: attempt 5/5, pending 40, accepted 0
+[failure] SCRIPT15:003:0008E4..SCRIPT15:003:000CD8: HTTP 429; 30.27s
+[request] SCRIPT15:003:0008E4..SCRIPT15:003:000CD8: attempt 2/5, pending 14, accepted 0
+[request] SCRIPT10:001:000DFC..SCRIPT10:001:00199A: attempt 4/5, pending 40, accepted 0
+[response] SCRIPT11:000:0004E4..SCRIPT11:001:0008E6: accepted 40, remaining 0, 95.42s
+[request] SCRIPT17:002:0006C6..SCRIPT17:003:001122: attempt 1/5, pending 40, accepted 0
+Saved batch 87/879; 2271 new translations.
+[failure] SCRIPT11:001:00096E..SCRIPT11:001:00152A: HTTP 429; 30.17s
+[failure] SCRIPT08:001:0022B0..SCRIPT08:001:002C62: HTTP 429; 30.19s
+[response] SCRIPT08:001:006950..SCRIPT08:001:007546: accepted 40, remaining 0, 93.59s
+[request] SCRIPT17:003:00116A..SCRIPT17:005:0005B0: attempt 1/5, pending 32, accepted 0
+Saved batch 63/879; 2311 new translations.
+[request] SCRIPT08:001:0022B0..SCRIPT08:001:002C62: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT10:000:001E78..SCRIPT10:001:000DCE: accepted 40, remaining 0, 115.33s
+[request] SCRIPT18:000:0004E2..SCRIPT18:001:000E16: attempt 1/5, pending 33, accepted 0
+Saved batch 84/879; 2351 new translations.
+[failure] SCRIPT16:004:000692..SCRIPT16:008:00065A: HTTP 429; 30.22s
+[failure] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: HTTP 429; 30.16s
+[request] SCRIPT16:004:000692..SCRIPT16:008:00065A: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT11:001:00096E..SCRIPT11:001:00152A: attempt 4/5, pending 40, accepted 0
+[response] SCRIPT15:003:0008E4..SCRIPT15:003:000CD8: accepted 14, remaining 0, 14.83s
+[request] SCRIPT19:000:00067C..SCRIPT19:000:001034: attempt 1/5, pending 40, accepted 0
+Saved batch 98/879; 2365 new translations.
+[request] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: attempt 3/5, pending 12, accepted 0
+[response] SCRIPT09:001:006354..SCRIPT09:001:0072E2: accepted 40, remaining 0, 117.42s
+[request] SCRIPT19:000:001062..SCRIPT19:000:001A88: attempt 1/5, pending 40, accepted 0
+Saved batch 75/879; 2405 new translations.
+[failure] SCRIPT09:001:007F18..SCRIPT09:002:00076A: HTTP 429; 30.14s
+[failure] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: HTTP 429; 30.16s
+[failure] SCRIPT14:000:000524..SCRIPT14:002:00088C: HTTP 429; 30.16s
+[failure] SCRIPT16:008:000688..SCRIPT16:011:0005A8: HTTP 429; 30.16s
+[failure] SCRIPT17:000:000524..SCRIPT17:002:000676: HTTP 429; 30.27s
+[request] SCRIPT16:008:000688..SCRIPT16:011:0005A8: attempt 2/5, pending 35, accepted 0
+[request] SCRIPT09:001:007F18..SCRIPT09:002:00076A: attempt 4/5, pending 1, accepted 39
+[request] SCRIPT17:000:000524..SCRIPT17:002:000676: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT14:000:000524..SCRIPT14:002:00088C: attempt 3/5, pending 23, accepted 0
+[request] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: attempt 4/5, pending 1, accepted 39
+[failure] SCRIPT17:002:0006C6..SCRIPT17:003:001122: HTTP 429; 30.25s
+[request] SCRIPT17:002:0006C6..SCRIPT17:003:001122: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT17:003:00116A..SCRIPT17:005:0005B0: HTTP 429; 30.25s
+[request] SCRIPT17:003:00116A..SCRIPT17:005:0005B0: attempt 2/5, pending 32, accepted 0
+[failure] SCRIPT18:000:0004E2..SCRIPT18:001:000E16: HTTP 429; 30.27s
+[request] SCRIPT18:000:0004E2..SCRIPT18:001:000E16: attempt 2/5, pending 33, accepted 0
+[failure] SCRIPT16:004:000692..SCRIPT16:008:00065A: HTTP 429; 30.16s
+[failure] SCRIPT19:000:00067C..SCRIPT19:000:001034: HTTP 429; 30.2s
+[failure] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: HTTP 429; 30.17s
+[response] SCRIPT09:002:000794..SCRIPT09:002:0010FA: accepted 40, remaining 0, 94.03s
+[request] SCRIPT19:000:001AD2..SCRIPT19:000:002684: attempt 1/5, pending 40, accepted 0
+Saved batch 78/879; 2445 new translations.
+[request] SCRIPT19:000:00067C..SCRIPT19:000:001034: attempt 2/5, pending 40, accepted 0
+[request] SCRIPT16:004:000692..SCRIPT16:008:00065A: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT02:000:0027F0..SCRIPT02:000:003494: accepted 40, remaining 0, 218.61s
+[request] SCRIPT19:000:0026B2..SCRIPT19:000:002FFE: attempt 1/5, pending 40, accepted 0
+Saved batch 12/879; 2485 new translations.
+[response] SCRIPT09:002:001128..SCRIPT09:002:001BB2: accepted 40, remaining 0, 87.09s
+[request] SCRIPT19:000:003042..SCRIPT19:001:000ABA: attempt 1/5, pending 40, accepted 0
+Saved batch 79/879; 2525 new translations.
+[response] SCRIPT13:000:00054C..SCRIPT13:002:0004CE: accepted 40, remaining 0, 105.47s
+[request] SCRIPT19:001:000AF2..SCRIPT19:001:001638: attempt 1/5, pending 40, accepted 0
+Saved batch 93/879; 2565 new translations.
+[request] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: attempt 4/5, pending 12, accepted 0
+[failure] SCRIPT09:001:007F18..SCRIPT09:002:00076A: HTTP 429; 30.17s
+[failure] SCRIPT17:000:000524..SCRIPT17:002:000676: HTTP 429; 30.16s
+[failure] SCRIPT14:000:000524..SCRIPT14:002:00088C: HTTP 429; 30.17s
+[failure] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: HTTP 429; 30.19s
+[request] SCRIPT17:000:000524..SCRIPT17:002:000676: attempt 3/5, pending 40, accepted 0
+[response] SCRIPT06:000:000576..SCRIPT06:000:000FFA: accepted 2, remaining 0, 205.52s
+[request] SCRIPT19:001:001682..SCRIPT19:001:001FAE: attempt 1/5, pending 40, accepted 0
+[response] SCRIPT15:000:0004F2..SCRIPT15:002:000D62: accepted 39, remaining 1, 100.03s
+[retry] SCRIPT15:000:0006AC: SCRIPT15:000:0006AC: shorten to <= 5 full-width characters (11 bytes); current 12 bytes
+Saved batch 41/879; 2605 new translations.
+[failure] SCRIPT09:000:0005B2..SCRIPT09:000:001284: network request failed or timed out; 240.12s
+[request] SCRIPT15:000:0004F2..SCRIPT15:002:000D62: attempt 2/5, pending 1, accepted 39
+[failure] SCRIPT17:002:0006C6..SCRIPT17:003:001122: HTTP 429; 30.16s
+[response] SCRIPT11:001:001F9C..SCRIPT11:002:000850: accepted 33, remaining 1, 117.42s
+[retry] SCRIPT11:001:00203C: SCRIPT11:001:00203C: each display line must have <= 18 visible characters, including ASCII/punctuation; current line lengths [19]
+[response] SCRIPT08:000:001108..SCRIPT08:001:000C32: accepted 39, remaining 1, 105.41s
+[retry] SCRIPT08:001:000B60: SCRIPT08:001:000B60: shorten to <= 5 full-width characters (11 bytes); current 12 bytes
+[request] SCRIPT14:000:000524..SCRIPT14:002:00088C: attempt 4/5, pending 23, accepted 0
+[request] SCRIPT09:000:0005B2..SCRIPT09:000:001284: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT17:002:0006C6..SCRIPT17:003:001122: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT11:001:001F9C..SCRIPT11:002:000850: attempt 3/5, pending 1, accepted 33
+[failure] SCRIPT17:003:00116A..SCRIPT17:005:0005B0: HTTP 429; 30.16s
+[request] SCRIPT08:000:001108..SCRIPT08:001:000C32: attempt 3/5, pending 1, accepted 39
+[request] SCRIPT09:001:007F18..SCRIPT09:002:00076A: attempt 5/5, pending 1, accepted 39
+[response] SCRIPT11:001:00096E..SCRIPT11:001:00152A: accepted 40, remaining 0, 59.72s
+[request] SCRIPT19:001:001FDC..SCRIPT19:001:0029E2: attempt 1/5, pending 40, accepted 0
+Saved batch 88/879; 2645 new translations.
+[request] SCRIPT17:003:00116A..SCRIPT17:005:0005B0: attempt 3/5, pending 32, accepted 0
+[response] SCRIPT15:000:0004F2..SCRIPT15:002:000D62: accepted 1, remaining 0, 10.14s
+[request] SCRIPT19:001:002A1C..SCRIPT19:001:003560: attempt 1/5, pending 40, accepted 0
+Saved batch 96/879; 2685 new translations.
+[request] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: attempt 5/5, pending 1, accepted 39
+[failure] SCRIPT19:000:00067C..SCRIPT19:000:001034: HTTP 429; 30.16s
+[failure] SCRIPT16:004:000692..SCRIPT16:008:00065A: HTTP 429; 30.16s
+[response] SCRIPT15:002:000D8E..SCRIPT15:003:000860: accepted 40, remaining 0, 83.47s
+[request] SCRIPT19:001:0035E0..SCRIPT19:002:000DD0: attempt 1/5, pending 40, accepted 0
+Saved batch 97/879; 2725 new translations.
+[failure] SCRIPT19:000:003042..SCRIPT19:001:000ABA: HTTP 429; 30.31s
+[request] SCRIPT19:000:00067C..SCRIPT19:000:001034: attempt 3/5, pending 40, accepted 0
+[request] SCRIPT19:000:003042..SCRIPT19:001:000ABA: attempt 2/5, pending 40, accepted 0
+[response] SCRIPT10:001:0019C8..SCRIPT10:001:001D44: accepted 15, remaining 0, 147.64s
+[request] SCRIPT19:002:000DF2..SCRIPT19:002:001800: attempt 1/5, pending 40, accepted 0
+Saved batch 86/879; 2740 new translations.
+[failure] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: HTTP 429; 30.14s
+[request] SCRIPT16:004:000692..SCRIPT16:008:00065A: attempt 4/5, pending 40, accepted 0
+[response] SCRIPT11:001:001F9C..SCRIPT11:002:000850: accepted 1, remaining 0, 21.97s
+[request] SCRIPT19:002:00182E..SCRIPT19:002:0020DA: attempt 1/5, pending 40, accepted 0
+Saved batch 90/879; 2774 new translations.
+[failure] SCRIPT19:001:001682..SCRIPT19:001:001FAE: HTTP 429; 30.22s
+[request] SCRIPT19:001:001682..SCRIPT19:001:001FAE: attempt 2/5, pending 40, accepted 0
+[failure] SCRIPT09:000:0005B2..SCRIPT09:000:001284: HTTP 429; 30.2s
+[failure] SCRIPT17:002:0006C6..SCRIPT17:003:001122: HTTP 429; 30.14s
+[request] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: attempt 5/5, pending 12, accepted 0
+[failure] SCRIPT08:000:001108..SCRIPT08:001:000C32: HTTP 429; 30.14s
+[response] SCRIPT17:000:000524..SCRIPT17:002:000676: accepted 39, remaining 1, 38.95s
+[retry] SCRIPT17:001:0006F6: SCRIPT17:001:0006F6: shorten to <= 14 full-width characters (29 bytes); current 30 bytes
+[failure] SCRIPT09:001:007F18..SCRIPT09:002:00076A: HTTP 429; 30.16s
+Batch 77/879 failed; 40 entries remain untranslated.
+[request] SCRIPT19:002:002108..SCRIPT19:003:000D18: attempt 1/5, pending 40, accepted 0
+[failure] SCRIPT19:001:001FDC..SCRIPT19:001:0029E2: HTTP 429; 30.22s
+[response] SCRIPT11:001:001558..SCRIPT11:001:001F4A: accepted 40, remaining 0, 121.3s
+[request] SCRIPT19:003:000D62..SCRIPT19:004:0007B0: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT19:001:001FDC..SCRIPT19:001:0029E2: attempt 2/5, pending 40, accepted 0
+Saved batch 89/879; 2814 new translations.
+[failure] SCRIPT08:001:005EC0..SCRIPT08:001:0068D6: HTTP 429; 30.16s
+Batch 62/879 failed; 40 entries remain untranslated.
+[request] SCRIPT19:004:0007EA..SCRIPT19:005:00098C: attempt 1/5, pending 40, accepted 0
+[response] SCRIPT12:000:000598..SCRIPT12:000:0010EC: accepted 40, remaining 0, 112.36s
+[request] SCRIPT19:005:0009BA..SCRIPT19:005:0013A8: attempt 1/5, pending 40, accepted 0
+Saved batch 91/879; 2854 new translations.
+[request] SCRIPT09:000:0005B2..SCRIPT09:000:001284: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT17:002:0006C6..SCRIPT17:003:001122: attempt 4/5, pending 40, accepted 0
+[request] SCRIPT08:000:001108..SCRIPT08:001:000C32: attempt 4/5, pending 1, accepted 39
+[request] SCRIPT17:000:000524..SCRIPT17:002:000676: attempt 4/5, pending 1, accepted 39
+[failure] SCRIPT19:000:003042..SCRIPT19:001:000ABA: HTTP 429; 30.16s
+[failure] SCRIPT19:002:000DF2..SCRIPT19:002:001800: HTTP 429; 30.23s
+[response] SCRIPT10:001:000DFC..SCRIPT10:001:00199A: accepted 40, remaining 0, 110.86s
+[request] SCRIPT19:005:0013DC..SCRIPT19:006:000BCA: attempt 1/5, pending 40, accepted 0
+Saved batch 85/879; 2894 new translations.
+[request] SCRIPT19:002:000DF2..SCRIPT19:002:001800: attempt 2/5, pending 40, accepted 0
+[response] SCRIPT13:002:0004FC..SCRIPT13:002:0007C4: accepted 12, remaining 0, 14.92s
+[request] SCRIPT19:006:000C18..SCRIPT19:006:001760: attempt 1/5, pending 40, accepted 0
+Saved batch 94/879; 2906 new translations.
+[request] SCRIPT19:000:003042..SCRIPT19:001:000ABA: attempt 3/5, pending 40, accepted 0
+[failure] SCRIPT19:002:00182E..SCRIPT19:002:0020DA: HTTP 429; 30.22s

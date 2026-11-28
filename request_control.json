@@ -1,0 +1,6 @@
+{
+  "max_in_flight": 8,
+  "paused": true,
+  "min_interval_seconds": 0.4,
+  "note": "交接时已暂停。续译前确认密钥环境变量已设置，将paused改为false；不要重复启动同一输出的多个进程。"
+}

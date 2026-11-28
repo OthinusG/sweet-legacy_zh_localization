@@ -1,0 +1,12 @@
+{
+  "contiguous_dialogue_groups": 19014,
+  "line_count_distribution": {
+    "1": 8409,
+    "2": 6107,
+    "3": 3304,
+    "4": 1194
+  },
+  "max_contiguous_lines": 4,
+  "groups_above_four": [],
+  "method": "Consecutive validated D9 commands; D6 resets runtime line counter. This static grouping preserves all existing command boundaries."
+}

@@ -1,0 +1,1394 @@
+{
+  "format": "sweet-legacy-cache-recovery-v1",
+  "catalog": "D:\\pspppp\\09\\translation\\zh\\script_text.jsonl",
+  "catalog_before_sha256": "a15b5b0f385c957248e8f301d6f05d1379032f62b92e52d7036818eecab11a96",
+  "output": "D:\\pspppp\\09\\translation\\zh\\script_text.jsonl",
+  "summary": {
+    "cache_files": 123,
+    "identity_verified_caches": 123,
+    "empty_verified_caches": 24,
+    "rejected_caches": 0,
+    "cached_accepted_candidates": 3716,
+    "rejected_entries": 0,
+    "recovered_entries": 273,
+    "conflicting_empty_ids": 0,
+    "existing_conflicts": 0,
+    "existing_nonempty_preserved": 3443,
+    "duplicate_identical_candidates": 0,
+    "translated_after_recovery": 3806,
+    "remaining": 31550,
+    "dry_run": false
+  },
+  "policy": "latest cache mtime, then filename; existing non-empty targets never changed",
+  "recovered": [
+    {
+      "id": "SCRIPT05:000:00345E",
+      "target": "那就……那边的女孩就足够了。",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003484",
+      "target": "对吧，卫同学？」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:0034C6",
+      "target": "「诶？我、我！？」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003534",
+      "target": "「就凭这家伙，也配做我的对手？",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003562",
+      "target": "你不打算亲自做我的对手吗？」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:0035D6",
+      "target": "「也是呢……要是你能赢过卫同学……",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003604",
+      "target": "到那时我就把我的名字，告知于",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003632",
+      "target": "你吧」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003692",
+      "target": "「好啊，这句话你可别忘了！！」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:0036FA",
+      "target": "「那是自然。不过，奉劝你别小看卫",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003728",
+      "target": "同学才好呢。",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:00374C",
+      "target": "来吧，卫同学。请放手一搏，尽情去",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:00377A",
+      "target": "战斗吧。就由我来担任裁判」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:0037D8",
+      "target": "「可、可是……擅自举行西点师大赛",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003806",
+      "target": "的话……」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003854",
+      "target": "「没事的，老师我批准了」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:00389C",
+      "target": "「老、老师！？」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:0038D8",
+      "target": "「这么有趣的事，哪有放着不管的",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003906",
+      "target": "道理呢？别管上课，尽管去",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003934",
+      "target": "尽情放手一战吧」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:00397C",
+      "target": "「我这边已经准备好了！！",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:00399E",
+      "target": "来吧……尽管放马过来！！」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003A06",
+      "target": "「限时１小时。其间做出更美味蛋糕",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003A34",
+      "target": "的那一方就算获胜。",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003A56",
+      "target": "那么……」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003B1E",
+      "target": "「西点师大赛……各就位，开始！」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003BC8",
+      "target": "「抢我的台词……！！！」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003CEE",
+      "target": "「啊，小彩香！！",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003D0A",
+      "target": "那个啊，小卫遇到大麻烦了！",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003D2E",
+      "target": "总之你看那边，看那边！！」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003DA8",
+      "target": "「卫！？还有那个人是……鬼岛桃子？",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003DD6",
+      "target": "喂，芳乃！！",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003DF0",
+      "target": "这到底是怎么一回事啊！！」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003E64",
+      "target": "「踢馆的人和小卫要在西点师",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003E92",
+      "target": "大赛上一较手艺高下了",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003EC0",
+      "target": "……虽然现在才刚开始就是了……」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003F3C",
+      "target": "「怎么会……对方可不是凭卫就能应付",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003F6A",
+      "target": "的对手啊？」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:003FD2",
+      "target": "「是、是这样吗？」",
+      "cache": "2511aec936ccf0bd82091b99d3d50f899afa0f6180da4237f070949e8850a1ae.json"
+    },
+    {
+      "id": "SCRIPT05:000:0058AE",
+      "target": "「你说什么！！拿来！！",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0058CE",
+      "target": "啊呜！……嚼嚼嚼……」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005952",
+      "target": "「这、这是……？」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0059CA",
+      "target": "「您明白了吗？它与你的蛋糕",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0059F8",
+      "target": "有何不同？你过于着眼于华丽的技巧，",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005A26",
+      "target": "和那些表面上的小花招了」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005AD2",
+      "target": "……仅仅在短短１小时的限制之内",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005B00",
+      "target": "……竟然能做得如此细致……」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005B76",
+      "target": "「可不仅如此呢。鲜奶油、",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005BA6",
+      "target": "海绵蛋糕体、装饰……全都有着统一",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005BD4",
+      "target": "感，并将味道融为了一体……」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005C1E",
+      "target": "「确实，外观只是普通的奶油水果蛋糕。",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005C4C",
+      "target": "味道也没有什么特别值得一提之处。",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005C7A",
+      "target": "但是，通过平衡好每一种味道，",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005CA8",
+      "target": "从而提升了整体的完成度」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005D24",
+      "target": "「唔……是我输了」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005D68",
+      "target": "「那个……我……赢了吗？」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005DCE",
+      "target": "「啊啊，是你赢了。",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005DEC",
+      "target": "下次见面时，我一定会赢过你。",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005E12",
+      "target": "在那之前，彼此都磨练手艺吧」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005E68",
+      "target": "「嗯、嗯。我也会努力的」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005EDC",
+      "target": "「说起来，我还没问过你的名字呢。",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005F0A",
+      "target": "我叫鬼岛桃子」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005F4E",
+      "target": "「我是卫。佐藤卫」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005FBA",
+      "target": "「卫……吗。这名字我记住了。那么，",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:005FEA",
+      "target": "再见了。下次再会吧，劲敌！！」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:006066",
+      "target": "「……」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0060A4",
+      "target": "「虽然不太明白……但真是个奇",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0060D2",
+      "target": "怪的人啊……」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0063C8",
+      "target": "「恭喜你—，小卫！！",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0063EA",
+      "target": "西点师大赛，拿下首胜了呢！！」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:00643E",
+      "target": "「这样啊……首胜……吗。我……真的",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:00646C",
+      "target": "赢了呢」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0064BC",
+      "target": "「真没想到，居然能战胜那个鬼岛桃子",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0064EA",
+      "target": "……完全没想到。难道她其实没什么",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:006518",
+      "target": "了不起的？只是传言被吹得太",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:006546",
+      "target": "夸张了而已……」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:006586",
+      "target": "「她是那么厉害的人吗？",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT05:000:0065A8",
+      "target": "那个叫竹取辉夜的人？」",
+      "cache": "2de127ee006f5114788ab0915de03c0fac317d469e6d84ebbb3da529cb435cc1.json"
+    },
+    {
+      "id": "SCRIPT08:000:001108",
+      "target": "却力挫各路强敌，堂堂正正",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001136",
+      "target": "登上王者宝座的上届冠军！！！",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001162",
+      "target": "龙崎美智留同学登场！！！！！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:00126E",
+      "target": "「那么，请上届冠军",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:00129C",
+      "target": "简单说两句吧！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001308",
+      "target": "「虽然我认为是徒劳无功，",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001336",
+      "target": "但尽管站上同一舞台，试着打倒我",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001364",
+      "target": "吧」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:0013C0",
+      "target": "「哎呀！这是卫冕冠军从容",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:0013EE",
+      "target": "的表现！？抑或是胜利宣言呢？」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001488",
+      "target": "「真不愧是有着沉默之龙称号、美丽的",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:0014B6",
+      "target": "二年级生龙崎美智留同学。今年又会",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:0014E4",
+      "target": "给我们带来怎样的惊喜与感动",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001512",
+      "target": "呢！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001588",
+      "target": "「……以上８人将展开角逐，争夺校内",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:0015B6",
+      "target": "的王座！各位选手眼中充满斗志，",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:0015E6",
+      "target": "正迫不及待地等待着战斗的帷幕",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001614",
+      "target": "被正式拉开！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:001670",
+      "target": "「那么，西点师大赛！！",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:00169A",
+      "target": "各就各位～～～",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:000:0016F6",
+      "target": "「开始！！！！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:0006E6",
+      "target": "「判定为８比１０，胜者，佐藤卫！！",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000714",
+      "target": "不动彩香遗憾落败！！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:00076E",
+      "target": "「请为展现了精彩对决的两位选手，",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:00079C",
+      "target": "再次送上热烈的掌声吧！！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000804",
+      "target": "「至此，明天的对决名单已经出炉！！",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000832",
+      "target": "由人称沉默之龙的龙崎美智留同学，",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000860",
+      "target": "对阵尚是一年级的佐藤卫同学！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:0008C6",
+      "target": "「那么明天的决赛，敬请期待！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:0009BE",
+      "target": "「小卫——！！祝贺你——！！",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:0009E6",
+      "target": "好厉害，太厉害了！！没想到你居然",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000A14",
+      "target": "能赢过小彩香！！」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000A72",
+      "target": "「嗯、嗯……我也很吃惊……没想到能",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000AA0",
+      "target": "赢过彩香同学……」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000B04",
+      "target": "「真没想到会被卫反将一军呢……",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000B32",
+      "target": "真令我吃惊，卫。你何时把手艺练得",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000B96",
+      "target": "「碰、碰巧而已啦。而且……能赢，",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000BC4",
+      "target": "并不光靠我一个人的实力……」",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT08:001:000C32",
+      "target": "「什么意思？难道说……你耍了什么",
+      "cache": "50257261d04cfec7284836e5b0eb5fc29a054499718519c6dfe23bcca864ceeb.json"
+    },
+    {
+      "id": "SCRIPT09:001:007F18",
+      "target": "「才不是啦！！",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:007F30",
+      "target": "又是芳乃酱吗？」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:007FA6",
+      "target": "「啊哈哈哈哈～！！在说什么呀？",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:007FD4",
+      "target": "芳乃不知～道」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008012",
+      "target": "「哇啊！！果然是你！！」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008080",
+      "target": "「真是不成体统……」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008106",
+      "target": "「等等，美智留小姐！干嘛一个人",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008134",
+      "target": "在那装正经呢。一起来吃蛋糕",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008164",
+      "target": "嘛～」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:00819A",
+      "target": "「快、快放开！！都说了住手……",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:0081C8",
+      "target": "你在想什么啊！等下，彩香小姐！」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:00824A",
+      "target": "「来嘛来嘛！！」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008294",
+      "target": "「唔噗！！唔……唔……嗯！",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:0082C2",
+      "target": "唔咕、唔……咕咚……咕嘟！！",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:0082EE",
+      "target": "咳咳、咳咳！！你、你在干什么……」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008342",
+      "target": "「哎、哎呀？头好……晕……？」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008390",
+      "target": "「来嘛来嘛，再多来点！！",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:0083B4",
+      "target": "洒出来可不行哦？太浪费了」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008406",
+      "target": "「唔……唔！唔！！唔呜呜！",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008434",
+      "target": "哈啊、唔咕、唔……唔……唔嗯！！",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008462",
+      "target": "快、住手……唔咕！！」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:0084A8",
+      "target": "「咦？空了？下一个走起～！」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008510",
+      "target": "「哇啊！！这、这样不妙啦！！",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:00853A",
+      "target": "美智留小姐不都倒下了吗！！」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:0085B2",
+      "target": "「芳乃倒的酒你喝不下嘛～？」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008608",
+      "target": "「哇，好老套的劝酒方式。先冷静",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008636",
+      "target": "下来好好商量吧……」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008696",
+      "target": "「少啰嗦了，快点！卫也来嘛",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:0086C4",
+      "target": "！！」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:00872E",
+      "target": "「哇啊！！救命啊！」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:0087AC",
+      "target": "妈妈。",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:0087DA",
+      "target": "总觉得今天的我，已经快不行了。",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008806",
+      "target": "小星星在周围打转……。",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:001:008848",
+      "target": "唔……好想吐……。",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:002:000660",
+      "target": "「再次祝贺你夺冠，卫同学。",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:002:000688",
+      "target": "我想你应该已经听说了……」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:002:0006D6",
+      "target": "「是全国大赛的事吧」",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:002:00073C",
+      "target": "「没错。来自全国各地的精选选手",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT09:002:00076A",
+      "target": "齐聚一堂的全国西点师大赛。",
+      "cache": "742a62dd06b2b9286cbc8ed8fd12514a0169e7172a50a1d11ccd7a8143041bc8.json"
+    },
+    {
+      "id": "SCRIPT08:001:005EC0",
+      "target": "「我说……卫」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:005F66",
+      "target": "「怎么突然……想做奶油泡芙",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:005F94",
+      "target": "了呢？还有『那个味道』是什么？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:005FE8",
+      "target": "「……奶油泡芙是……我回忆里的",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006016",
+      "target": "味道。从前妈妈为我做过的",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006044",
+      "target": "奶油泡芙……要是那个味道……一定",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006074",
+      "target": "能赢美智留小姐！！」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0060DA",
+      "target": "「是那么好吃的奶油泡芙",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006108",
+      "target": "吗？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:00613A",
+      "target": "「嗯。和店里卖的不一样，",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006168",
+      "target": "超级好吃……感觉连内心深处",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006196",
+      "target": "都被填满了……是那样的味道」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006204",
+      "target": "「嗯～，妈妈的味道……吗。",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:00622A",
+      "target": "跟我可不一样」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:00626A",
+      "target": "「咦？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0062C0",
+      "target": "「没什么。不过，那个妈妈的味道…",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0062EE",
+      "target": "…能模仿出来吗？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:00632C",
+      "target": "「不知道。但我一定要重现出来",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:00635A",
+      "target": "……因为，我立志成为西点师",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006388",
+      "target": "的理由……就是这个」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0063D4",
+      "target": "「重现妈妈做的奶油泡芙",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006402",
+      "target": "吗？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006434",
+      "target": "「嗯」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006468",
+      "target": "「我说我说，那最简单的办法就是",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006496",
+      "target": "直接找妈妈问配方呗？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006500",
+      "target": "「芳乃，你醒着呀？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006558",
+      "target": "「呼噜～」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0065C6",
+      "target": "「……这梦话也太清楚了吧。不过…",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0065F4",
+      "target": "…我觉得芳乃说的也挺有道理的？",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006622",
+      "target": "还是说，你觉得不靠自己重现出来",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006650",
+      "target": "就不算赢呢？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0066A0",
+      "target": "「不是的……就算想问……也已经，",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0066CE",
+      "target": "问不到了」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:006730",
+      "target": "「对不起……难道说……已经？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:00677E",
+      "target": "「嗯。小时候生病去世了」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0067D8",
+      "target": "「小卫好可怜～。呼噜」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:00685A",
+      "target": "「………………你真的睡着了吗？」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0068A8",
+      "target": "「所以，我想亲手重现出来…",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT08:001:0068D6",
+      "target": "…不，也只有这个办法了」",
+      "cache": "c8db5e169c0dfb55313577465c9aba32e35181590f4adc0c76cdad7f39057e1d.json"
+    },
+    {
+      "id": "SCRIPT17:000:000524",
+      "target": "「哈啊……我还好困啊……」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:00059C",
+      "target": "不过，毕竟是难得的温泉……。",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:0005FA",
+      "target": "「得起床了……可是……好困……」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:00064C",
+      "target": "「呼噜……」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:0006A2",
+      "target": "「哇啊！！要迟到了、要迟到了、",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:0006D0",
+      "target": "要～迟～到～了～！！！」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:000766",
+      "target": "「哎呀，爱睡懒觉的人总算来了",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:000794",
+      "target": "呢……」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:0007D8",
+      "target": "「对、对不起，我睡过头了……」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:00084E",
+      "target": "「这下全员都到齐了呢。那我们出发",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:000:00087C",
+      "target": "吧」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000598",
+      "target": "「……听说这里是秘境……还挺像样",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:0005C6",
+      "target": "的地方嘛……」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000622",
+      "target": "「之后自由活动哦。这里包场了，别",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000650",
+      "target": "客气，尽情玩吧。今天只有大赛相关",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:00067E",
+      "target": "人员在……稍微玩疯一点我也",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:0006AC",
+      "target": "会睁只眼闭只眼的」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:00073E",
+      "target": "「简单来说，就是这里只有女孩子。",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:00076C",
+      "target": "要是有男人在，大家就没法好好放松",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:00079A",
+      "target": "了吧？」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:0007D4",
+      "target": "（那我算什么？不过既然对外说只有",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000802",
+      "target": "女孩子……要是暴露了我是男的……",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000830",
+      "target": "感觉会变得相当不妙啊……）",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:0008A4",
+      "target": "「那么，今天一天就好好休息，为",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:0008D4",
+      "target": "明天的大赛做好准备吧」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:00093A",
+      "target": "「对了，别离开旅馆太远。出了什么",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000968",
+      "target": "事我方概不负责。请各位自行承担责",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000996",
+      "target": "任谨慎行动。那么，现在",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:0009C4",
+      "target": "解散」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000A10",
+      "target": "「……还真是老样子，该说成熟呢，",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000A40",
+      "target": "还是说有点卑鄙呢……」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000AA2",
+      "target": "「佐藤！今天要不要一起行动呀？",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000AD0",
+      "target": "我们去探险吧！！听说这附近啊，",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:001:000AFE",
+      "target": "作为『秘境』还挺有意思的呢！」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:002:000596",
+      "target": "「司同学……抱歉。我打算约别的女",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:002:0005C4",
+      "target": "孩子……」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:002:00061A",
+      "target": "「什么呀，已经约好人了吗？早知道",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:002:000648",
+      "target": "我就早点叫你了……算了，没关系。",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT17:002:000676",
+      "target": "我去问问别的女孩子吧。待会儿见」",
+      "cache": "d828a885bb56367a989e95dc80656b093d060b2cc55c725ebc08019dfb444d61.json"
+    },
+    {
+      "id": "SCRIPT00:000:0043CA",
+      "target": "有实力是理所当然……你是想这么说",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:0043F8",
+      "target": "对吧？」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004460",
+      "target": "怎么了？怎、怎么回事？难、难不成",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:00448E",
+      "target": "是……？",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:0044D8",
+      "target": "「你是觉得我什么都没努力，理所当然",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004506",
+      "target": "地拥有实力，是这么回事吗！？」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:00458C",
+      "target": "说了不该说的话……。",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:0045E4",
+      "target": "「你这根本就是在侮辱我吧？",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004612",
+      "target": "你知道自己在说什么吗！？",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004640",
+      "target": "我最讨厌别人那么说我了，",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:00466E",
+      "target": "最讨厌了！！」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:0046DC",
+      "target": "看来果真如此。",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:00471A",
+      "target": "「那个，难道你们关系……不好？",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004746",
+      "target": "还是说，手艺其实非常差？",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004772",
+      "target": "没事的，我不介意。一起学习，",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:0047A0",
+      "target": "朝着西点师的目标努力吧！」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:0047FA",
+      "target": "「真是个无礼的家伙！你想说我是",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004828",
+      "target": "半吊子水平吗！？」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:00486E",
+      "target": "「难不成……连那都不如？那我",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:00489C",
+      "target": "来教你好了，所以别那么激动……",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:0048CA",
+      "target": "好吗……？」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004914",
+      "target": "「什么好吗啊！！少瞧不起人、瞧不",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004942",
+      "target": "起人、瞧不起人、瞧不起人、瞧不",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:0049F4",
+      "target": "「我绝不会原谅你的……！！」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004A78",
+      "target": "「我说，尤莉亚小姐。小卫要是……不多",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004AA6",
+      "target": "像个女孩子一点，会很不妙吧？」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004B24",
+      "target": "「也是呢……看来还需要再加把劲？",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004B52",
+      "target": "得让他在情急之下，也不说出男人的",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004B80",
+      "target": "话才行……」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004BB8",
+      "target": "「等、等等，到底在说什么？我、我",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004BE6",
+      "target": "……现、现在这样完全没有问题啊……",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004C14",
+      "target": "可是……那个，我对现在的自己挺满",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004C42",
+      "target": "意的……那个……」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004C8A",
+      "target": "「开始特训吧」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004CE0",
+      "target": "「得让你多了解一下女孩子才行，",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004D0E",
+      "target": "要让你从心底变成女孩子」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004D5E",
+      "target": "「难、难道说……不，就算不用猜，",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004D8C",
+      "target": "你在生气吧？绝对是在生气吧？」",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    },
+    {
+      "id": "SCRIPT00:000:004DF6",
+      "target": "「哎呀，哪有那回事。那么，",
+      "cache": "dbf96fac7b4918f937540503d7d9d403445e9aae73228613a0b51fe9adeb0af0.json"
+    }
+  ],
+  "conflicts": [],
+  "existing_conflicts": [],
+  "rejected_caches": [],
+  "rejected_entries": []
+}

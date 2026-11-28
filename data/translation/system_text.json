@@ -1,0 +1,848 @@
+{
+  "format": "sweet-legacy-system-v1",
+  "source_sha256": "d89e03ffe0ac2e18136583322bad25eeceb0590a29dfb0e4a68524dc80692f9b",
+  "policy": "Fixed original byte budgets; preserve placeholders and newline count.",
+  "entries": [
+    {
+      "id": "ELF_000A6AA0",
+      "offset": 682656,
+      "source": "メモリーカードスロット%>dの\n",
+      "translation": "记忆卡插槽%>d：\n",
+      "max_bytes": 28,
+      "source_hex": "83818382838a815b834a815b83688358838d83628367253e6482cc0a",
+      "placeholders": [
+        "%>d"
+      ],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6AC0",
+      "offset": 682688,
+      "source": "メモリーカード(PS2)は空き容量が足りません\n",
+      "translation": "记忆卡(PS2)剩余容量不足\n",
+      "max_bytes": 42,
+      "source_hex": "83818382838a815b834a815b8368285053322982cd8bf382ab976597ca82aa91ab82e882dc82b982f10a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6AF0",
+      "offset": 682736,
+      "source": "メモリーカード(PS2)が初期化されていません\n",
+      "translation": "记忆卡(PS2)尚未格式化\n",
+      "max_bytes": 42,
+      "source_hex": "83818382838a815b834a815b8368285053322982aa8f898afa89bb82b382ea82c482a282dc82b982f10a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6B20",
+      "offset": 682784,
+      "source": "メモリーカード(PS2)が挿されていません\n",
+      "translation": "未插入记忆卡(PS2)\n",
+      "max_bytes": 38,
+      "source_hex": "83818382838a815b834a815b8368285053322982aa917d82b382ea82c482a282dc82b982f10a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6B48",
+      "offset": 682824,
+      "source": "このままゲームを開始すると\nゲームの状態をセーブできません\n",
+      "translation": "若直接开始游戏\n将无法保存游戏进度\n",
+      "max_bytes": 58,
+      "source_hex": "82b182cc82dc82dc8351815b838082f08a4a8e6e82b782e982c60a8351815b838082cc8ff391d482f0835a815b837582c582ab82dc82b982f10a",
+      "placeholders": [],
+      "line_count": 3
+    },
+    {
+      "id": "ELF_000A6B88",
+      "offset": 682888,
+      "source": "このゲームのデータをセーブするには\n%>dKB以上の空きが必要です",
+      "translation": "保存此游戏数据\n需要%>dKB以上的剩余空间",
+      "max_bytes": 60,
+      "source_hex": "82b182cc8351815b838082cc8366815b835e82f0835a815b837582b782e982c982cd0a253e644b4288c88fe382cc8bf382ab82aa954b977682c582b7",
+      "placeholders": [
+        "%>d"
+      ],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6BC8",
+      "offset": 682952,
+      "source": "     ゲームを開始しますか",
+      "translation": "     要开始游戏吗？",
+      "max_bytes": 25,
+      "source_hex": "20202020208351815b838082f08a4a8e6e82b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6BE8",
+      "offset": 682984,
+      "source": "システムデータをロードしませんでした",
+      "translation": "未读取系统数据",
+      "max_bytes": 36,
+      "source_hex": "83568358836583808366815b835e82f0838d815b836882b582dc82b982f182c582b582bd",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6C10",
+      "offset": 683024,
+      "source": "メモリーカード(PS2)をチェックしています\n",
+      "translation": "正在检查记忆卡(PS2)\n",
+      "max_bytes": 40,
+      "source_hex": "83818382838a815b834a815b8368285053322982f0836083468362834e82b582c482a282dc82b70a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6C68",
+      "offset": 683112,
+      "source": "メモリーカードスロット%>dの\nメモリーカード(PS2)から\n",
+      "translation": "从记忆卡插槽%>d的\n记忆卡(PS2)中\n",
+      "max_bytes": 52,
+      "source_hex": "83818382838a815b834a815b83688358838d83628367253e6482cc0a83818382838a815b834a815b8368285053322982a982e70a",
+      "placeholders": [
+        "%>d"
+      ],
+      "line_count": 3
+    },
+    {
+      "id": "ELF_000A6CA0",
+      "offset": 683168,
+      "source": "システムデータをロードしました          ",
+      "translation": "已读取系统数据          ",
+      "max_bytes": 40,
+      "source_hex": "83568358836583808366815b835e82f0838d815b836882b582dc82b582bd20202020202020202020",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6CE0",
+      "offset": 683232,
+      "source": "スロット１　　　　",
+      "translation": "插槽１　　　　　　",
+      "max_bytes": 18,
+      "source_hex": "8358838d8362836782508140814081408140",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6CF8",
+      "offset": 683256,
+      "source": "スロット２",
+      "translation": "插槽２",
+      "max_bytes": 10,
+      "source_hex": "8358838d836283678251",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6D08",
+      "offset": 683272,
+      "source": "    どちらのメモリーカードスロットへ\n     システムデータをセーブしますか",
+      "translation": "    要将系统数据保存至\n     哪个记忆卡插槽？",
+      "max_bytes": 72,
+      "source_hex": "2020202082c782bf82e782cc83818382838a815b834a815b83688358838d8362836782d60a202020202083568358836583808366815b835e82f0835a815b837582b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6D68",
+      "offset": 683368,
+      "source": "メモリーカードスロット%>dの\n",
+      "translation": "记忆卡插槽%>d：\n",
+      "max_bytes": 28,
+      "source_hex": "83818382838a815b834a815b83688358838d83628367253e6482cc0a",
+      "placeholders": [
+        "%>d"
+      ],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6D88",
+      "offset": 683400,
+      "source": "メモリーカード(PS2)をチェックしています\n",
+      "translation": "正在检查记忆卡(PS2)\n",
+      "max_bytes": 40,
+      "source_hex": "83818382838a815b834a815b8368285053322982f0836083468362834e82b582c482a282dc82b70a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6DB8",
+      "offset": 683448,
+      "source": "メモリーカードスロット%>dに\n",
+      "translation": "记忆卡插槽%>d：\n",
+      "max_bytes": 28,
+      "source_hex": "83818382838a815b834a815b83688358838d83628367253e6482c90a",
+      "placeholders": [
+        "%>d"
+      ],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6DD8",
+      "offset": 683480,
+      "source": "メモリーカード(PS2)が挿されていないので\n",
+      "translation": "因未插入记忆卡(PS2)\n",
+      "max_bytes": 40,
+      "source_hex": "83818382838a815b834a815b8368285053322982aa917d82b382ea82c482a282c882a282cc82c50a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6E08",
+      "offset": 683528,
+      "source": "システムデータをセーブできません\n",
+      "translation": "无法保存系统数据\n",
+      "max_bytes": 33,
+      "source_hex": "83568358836583808366815b835e82f0835a815b837582c582ab82dc82b982f10a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6E30",
+      "offset": 683568,
+      "source": "   セーブせずに終了しますか",
+      "translation": "   要不保存直接退出吗？",
+      "max_bytes": 27,
+      "source_hex": "202020835a815b837582b982b882c98f4997b982b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6E78",
+      "offset": 683640,
+      "source": "メモリーカードスロット%>dの\nメモリーカード(PS2)に\n",
+      "translation": "在记忆卡插槽%>d的\n记忆卡(PS2)中\n",
+      "max_bytes": 50,
+      "source_hex": "83818382838a815b834a815b83688358838d83628367253e6482cc0a83818382838a815b834a815b8368285053322982c90a",
+      "placeholders": [
+        "%>d"
+      ],
+      "line_count": 3
+    },
+    {
+      "id": "ELF_000A6EB0",
+      "offset": 683696,
+      "source": "システムデータをセーブします",
+      "translation": "保存系统数据",
+      "max_bytes": 28,
+      "source_hex": "83568358836583808366815b835e82f0835a815b837582b582dc82b7",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6ED0",
+      "offset": 683728,
+      "source": "     本当にセーブしますか",
+      "translation": "     确定要保存吗？",
+      "max_bytes": 25,
+      "source_hex": "2020202020967b939682c9835a815b837582b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6EF0",
+      "offset": 683760,
+      "source": "メモリーカード(PS2)は空き容量が足りないので\n",
+      "translation": "因记忆卡(PS2)剩余容量不足\n",
+      "max_bytes": 44,
+      "source_hex": "83818382838a815b834a815b8368285053322982cd8bf382ab976597ca82aa91ab82e882c882a282cc82c50a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6F20",
+      "offset": 683808,
+      "source": "このゲームのデータをセーブするには\n%>dKB以上の空きが必要です",
+      "translation": "保存此游戏数据\n需要%>dKB以上的剩余空间",
+      "max_bytes": 60,
+      "source_hex": "82b182cc8351815b838082cc8366815b835e82f0835a815b837582b782e982c982cd0a253e644b4288c88fe382cc8bf382ab82aa954b977682c582b7",
+      "placeholders": [
+        "%>d"
+      ],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6F60",
+      "offset": 683872,
+      "source": "メモリーカード(PS2)には\nシステムデータがありません\n",
+      "translation": "记忆卡(PS2)中\n没有系统数据\n",
+      "max_bytes": 51,
+      "source_hex": "83818382838a815b834a815b8368285053322982c982cd0a83568358836583808366815b835e82aa82a082e882dc82b982f10a",
+      "placeholders": [],
+      "line_count": 3
+    },
+    {
+      "id": "ELF_000A6F98",
+      "offset": 683928,
+      "source": "新しくシステムデータを作成して\n",
+      "translation": "创建新的系统数据并\n",
+      "max_bytes": 31,
+      "source_hex": "905682b582ad83568358836583808366815b835e82f08dec90ac82b582c40a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A6FB8",
+      "offset": 683960,
+      "source": "システムデータをセーブしますか",
+      "translation": "保存系统数据吗？",
+      "max_bytes": 30,
+      "source_hex": "83568358836583808366815b835e82f0835a815b837582b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6FD8",
+      "offset": 683992,
+      "source": "     データを作成しますか",
+      "translation": "     要创建数据吗？",
+      "max_bytes": 25,
+      "source_hex": "20202020208366815b835e82f08dec90ac82b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A6FF8",
+      "offset": 684024,
+      "source": "システムデータを作成せずに終了します",
+      "translation": "不创建系统数据直接退出",
+      "max_bytes": 36,
+      "source_hex": "83568358836583808366815b835e82f08dec90ac82b982b882c98f4997b982b582dc82b7",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A7020",
+      "offset": 684064,
+      "source": "メモリーカード(PS2)に更新した\nシステムデータを書き込んでいます\n",
+      "translation": "正在向记忆卡(PS2)写入\n已更新的系统数据\n",
+      "max_bytes": 63,
+      "source_hex": "83818382838a815b834a815b8368285053322982c98d58905682b582bd0a83568358836583808366815b835e82f08f9182ab8d9e82f182c582a282dc82b70a",
+      "placeholders": [],
+      "line_count": 3
+    },
+    {
+      "id": "ELF_000A7060",
+      "offset": 684128,
+      "source": "メモリーカード(PS2)を抜き差ししないでください\n",
+      "translation": "请勿插拔记忆卡(PS2)\n",
+      "max_bytes": 46,
+      "source_hex": "83818382838a815b834a815b8368285053322982f094b282ab8db782b582b582c882a282c582ad82be82b382a20a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7100",
+      "offset": 684288,
+      "source": "メモリーカード(PS2)に変更を書き込めませんでした\n",
+      "translation": "无法向记忆卡(PS2)写入更改\n",
+      "max_bytes": 48,
+      "source_hex": "83818382838a815b834a815b8368285053322982c995cf8d5882f08f9182ab8d9e82df82dc82b982f182c582b582bd0a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7138",
+      "offset": 684344,
+      "source": "メモリーカード(PS2)に変更を書き込みました\n",
+      "translation": "已向记忆卡(PS2)写入更改\n",
+      "max_bytes": 42,
+      "source_hex": "83818382838a815b834a815b8368285053322982c995cf8d5882f08f9182ab8d9e82dd82dc82b582bd0a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7168",
+      "offset": 684392,
+      "source": "メモリーカード(PS2)は初期化されていません\n",
+      "translation": "记忆卡(PS2)尚未格式化\n",
+      "max_bytes": 42,
+      "source_hex": "83818382838a815b834a815b8368285053322982cd8f898afa89bb82b382ea82c482a282dc82b982f10a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7198",
+      "offset": 684440,
+      "source": "        初期化しますか",
+      "translation": "        要格式化吗？",
+      "max_bytes": 22,
+      "source_hex": "20202020202020208f898afa89bb82b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A71B0",
+      "offset": 684464,
+      "source": "メモリーカード(PS2)を初期化しています\n",
+      "translation": "正在格式化记忆卡(PS2)\n",
+      "max_bytes": 38,
+      "source_hex": "83818382838a815b834a815b8368285053322982f08f898afa89bb82b582c482a282dc82b70a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A71D8",
+      "offset": 684504,
+      "source": "終了するまで抜き差ししないでください\n",
+      "translation": "在完成前请勿插拔\n",
+      "max_bytes": 37,
+      "source_hex": "8f4997b982b782e982dc82c594b282ab8db782b582b582c882a282c582ad82be82b382a20a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7200",
+      "offset": 684544,
+      "source": "メモリーカード(PS2)にアクセスできませんでした\n",
+      "translation": "无法访问记忆卡(PS2)\n",
+      "max_bytes": 46,
+      "source_hex": "83818382838a815b834a815b8368285053322982c98341834e835a835882c582ab82dc82b982f182c582b582bd0a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7230",
+      "offset": 684592,
+      "source": "メモリーカード(PS2)の初期化が完了しました\n",
+      "translation": "记忆卡(PS2)格式化完成\n",
+      "max_bytes": 42,
+      "source_hex": "83818382838a815b834a815b8368285053322982cc8f898afa89bb82aa8aae97b982b582dc82b582bd0a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A72D8",
+      "offset": 684760,
+      "source": "ゲームを保存します。\n",
+      "translation": "保存游戏。\n",
+      "max_bytes": 21,
+      "source_hex": "8351815b838082f095db91b682b582dc82b781420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A72F0",
+      "offset": 684784,
+      "source": "保存した所からプレイできます。\n",
+      "translation": "可从保存位置继续游戏。\n",
+      "max_bytes": 31,
+      "source_hex": "95db91b682b582bd8f8a82a982e78376838c834382c582ab82dc82b781420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7310",
+      "offset": 684816,
+      "source": "保存した状態を写します。\n",
+      "translation": "复制保存的数据。\n",
+      "max_bytes": 25,
+      "source_hex": "95db91b682b582bd8ff391d482f08eca82b582dc82b781420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7330",
+      "offset": 684848,
+      "source": "保存した状態を削除します。\n",
+      "translation": "删除保存的数据。\n",
+      "max_bytes": 27,
+      "source_hex": "95db91b682b582bd8ff391d482f08ded8f9c82b582dc82b781420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7360",
+      "offset": 684896,
+      "source": "どこに保存するのかを選んでください。\n",
+      "translation": "请选择要保存的位置。\n",
+      "max_bytes": 37,
+      "source_hex": "82c782b182c995db91b682b782e982cc82a982f0914982f182c582ad82be82b382a281420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7388",
+      "offset": 684936,
+      "source": "どれを読み込むのかを選んでください。\n",
+      "translation": "请选择要读取的数据。\n",
+      "max_bytes": 37,
+      "source_hex": "82c782ea82f093c782dd8d9e82de82cc82a982f0914982f182c582ad82be82b382a281420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A73B0",
+      "offset": 684976,
+      "source": "どれを元に写すのかを選んでください。\n",
+      "translation": "请选择要复制的源数据。\n",
+      "max_bytes": 37,
+      "source_hex": "82c782ea82f08cb382c98eca82b782cc82a982f0914982f182c582ad82be82b382a281420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A73D8",
+      "offset": 685016,
+      "source": "どれを削除するのかを選んでください。\n",
+      "translation": "请选择要删除的数据。\n",
+      "max_bytes": 37,
+      "source_hex": "82c782ea82f08ded8f9c82b782e982cc82a982f0914982f182c582ad82be82b382a281420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7400",
+      "offset": 685056,
+      "source": "どこに写すのかを選んでください。\n",
+      "translation": "请选择复制的目标位置。\n",
+      "max_bytes": 33,
+      "source_hex": "82c782b182c98eca82b782cc82a982f0914982f182c582ad82be82b382a281420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7440",
+      "offset": 685120,
+      "source": "     本当にセーブしますか",
+      "translation": "     确定要保存吗？",
+      "max_bytes": 25,
+      "source_hex": "2020202020967b939682c9835a815b837582b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A7460",
+      "offset": 685152,
+      "source": "     本当にロードしますか",
+      "translation": "     确定要读取吗？",
+      "max_bytes": 25,
+      "source_hex": "2020202020967b939682c9838d815b836882b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A7480",
+      "offset": 685184,
+      "source": "     本当にコピーしますか",
+      "translation": "     确定要复制吗？",
+      "max_bytes": 25,
+      "source_hex": "2020202020967b939682c983528373815b82b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A74A0",
+      "offset": 685216,
+      "source": "      本当に削除しますか",
+      "translation": "      确定要删除吗？",
+      "max_bytes": 24,
+      "source_hex": "202020202020967b939682c98ded8f9c82b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A7570",
+      "offset": 685424,
+      "source": "メモリーカードスロット%>dの\n",
+      "translation": "记忆卡插槽%>d：\n",
+      "max_bytes": 28,
+      "source_hex": "83818382838a815b834a815b83688358838d83628367253e6482cc0a",
+      "placeholders": [
+        "%>d"
+      ],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7590",
+      "offset": 685456,
+      "source": "メモリーカード(PS2)に書き込んでいます。\n",
+      "translation": "正在写入记忆卡(PS2)。\n",
+      "max_bytes": 40,
+      "source_hex": "83818382838a815b834a815b8368285053322982c98f9182ab8d9e82f182c582a282dc82b781420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A75C0",
+      "offset": 685504,
+      "source": "終了するまで抜き差ししないでください。",
+      "translation": "完成前请勿插拔记忆卡。",
+      "max_bytes": 38,
+      "source_hex": "8f4997b982b782e982dc82c594b282ab8db782b582b582c882a282c582ad82be82b382a28142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A7658",
+      "offset": 685656,
+      "source": "メモリーカード(PS2)に\n変更を書き込めませんでした。",
+      "translation": "无法将更改写入\n记忆卡(PS2)。",
+      "max_bytes": 50,
+      "source_hex": "83818382838a815b834a815b8368285053322982c90a95cf8d5882f08f9182ab8d9e82df82dc82b982f182c582b582bd8142",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A76B8",
+      "offset": 685752,
+      "source": "メモリーカード(PS2)に\n変更を書き込めませんでした。    ",
+      "translation": "无法将更改写入\n记忆卡(PS2)。    ",
+      "max_bytes": 54,
+      "source_hex": "83818382838a815b834a815b8368285053322982c90a95cf8d5882f08f9182ab8d9e82df82dc82b982f182c582b582bd814220202020",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A76F0",
+      "offset": 685808,
+      "source": "メモリーカード(PS2)に変更を\n書き込みました。     ",
+      "translation": "已将更改写入\n记忆卡(PS2)。     ",
+      "max_bytes": 49,
+      "source_hex": "83818382838a815b834a815b8368285053322982c995cf8d5882f00a8f9182ab8d9e82dd82dc82b582bd81422020202020",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7728",
+      "offset": 685864,
+      "source": "メモリーカード(PS2)をチェックしています。\n",
+      "translation": "正在检查记忆卡(PS2)。\n",
+      "max_bytes": 42,
+      "source_hex": "83818382838a815b834a815b8368285053322982f0836083468362834e82b582c482a282dc82b781420a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7758",
+      "offset": 685912,
+      "source": "メモリーカード(PS2)は\n初期化されていません。",
+      "translation": "记忆卡(PS2)\n尚未格式化。",
+      "max_bytes": 44,
+      "source_hex": "83818382838a815b834a815b8368285053322982cd0a8f898afa89bb82b382ea82c482a282dc82b982f18142",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7788",
+      "offset": 685960,
+      "source": "        初期化しますか",
+      "translation": "        要格式化吗？",
+      "max_bytes": 22,
+      "source_hex": "20202020202020208f898afa89bb82b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A77A0",
+      "offset": 685984,
+      "source": "メモリーカード(PS2)を初期化しています\n",
+      "translation": "正在格式化记忆卡(PS2)\n",
+      "max_bytes": 38,
+      "source_hex": "83818382838a815b834a815b8368285053322982f08f898afa89bb82b582c482a282dc82b70a",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A77C8",
+      "offset": 686024,
+      "source": "終了するまで抜き差ししないでください",
+      "translation": "完成前请勿插拔记忆卡",
+      "max_bytes": 36,
+      "source_hex": "8f4997b982b782e982dc82c594b282ab8db782b582b582c882a282c582ad82be82b382a2",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A77F0",
+      "offset": 686064,
+      "source": "メモリーカード(PS2)に\nアクセスできませんでした。     ",
+      "translation": "无法访问\n记忆卡(PS2)。     ",
+      "max_bytes": 53,
+      "source_hex": "83818382838a815b834a815b8368285053322982c90a8341834e835a835882c582ab82dc82b982f182c582b582bd81422020202020",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7828",
+      "offset": 686120,
+      "source": "メモリーカード(PS2)の初期化が\n完了しました。     ",
+      "translation": "记忆卡(PS2)的格式化\n已完成。     ",
+      "max_bytes": 49,
+      "source_hex": "83818382838a815b834a815b8368285053322982cc8f898afa89bb82aa0a8aae97b982b582dc82b582bd81422020202020",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A7C50",
+      "offset": 687184,
+      "source": "メッセージ履歴はありません",
+      "translation": "没有对话记录",
+      "max_bytes": 26,
+      "source_hex": "83818362835a815b8357979a97f082cd82a082e882dc82b982f1",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A7D28",
+      "offset": 687400,
+      "source": "      本当に中断しますか",
+      "translation": "      确定要中断吗？",
+      "max_bytes": 24,
+      "source_hex": "202020202020967b939682c99286926682b582dc82b782a9",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A80C0",
+      "offset": 688320,
+      "source": "彩香さんとのお話を見ようかな。",
+      "translation": "看看和彩香小姐的故事吧。",
+      "max_bytes": 30,
+      "source_hex": "8dca8d8182b382f182c682cc82a8986282f08ca982e682a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A80E0",
+      "offset": 688352,
+      "source": "よしのちゃんとのお話を見ようかな。",
+      "translation": "看看和小芳乃的故事吧。",
+      "max_bytes": 34,
+      "source_hex": "82e682b582cc82bf82e182f182c682cc82a8986282f08ca982e682a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A8108",
+      "offset": 688392,
+      "source": "ミチルさんとのお話を見ようかな。",
+      "translation": "看看和美智留小姐的故事吧。",
+      "max_bytes": 32,
+      "source_hex": "837e8360838b82b382f182c682cc82a8986282f08ca982e682a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A8130",
+      "offset": 688432,
+      "source": "環お姉ちゃんとのお話を見ようかな。",
+      "translation": "看看和环姐姐的故事吧。",
+      "max_bytes": 34,
+      "source_hex": "8ac282a88e6f82bf82e182f182c682cc82a8986282f08ca982e682a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A8158",
+      "offset": 688472,
+      "source": "桃子さんとのお話を見ようかな。",
+      "translation": "看看和桃子小姐的故事吧。",
+      "max_bytes": 30,
+      "source_hex": "938d8e7182b382f182c682cc82a8986282f08ca982e682a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A8178",
+      "offset": 688504,
+      "source": "蜜柑ちゃんとのお話を見ようかな。",
+      "translation": "看看和小蜜柑的故事吧。",
+      "max_bytes": 32,
+      "source_hex": "96a88ab982bf82e182f182c682cc82a8986282f08ca982e682a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A81A0",
+      "offset": 688544,
+      "source": "みつきちゃんとむつきちゃんとのお話を見\nようかな。",
+      "translation": "看看和小美月与小睦月\n的故事吧。",
+      "max_bytes": 49,
+      "source_hex": "82dd82c282ab82bf82e182f182c682de82c282ab82bf82e182f182c682cc82a8986282f08ca90a82e682a482a982c88142",
+      "placeholders": [],
+      "line_count": 2
+    },
+    {
+      "id": "ELF_000A81D8",
+      "offset": 688600,
+      "source": "彩香さんとの思い出を振り返ろうかな。",
+      "translation": "回顾一下和彩香小姐的回忆吧。",
+      "max_bytes": 36,
+      "source_hex": "8dca8d8182b382f182c682cc8e7682a28f6f82f0905582e895d482eb82a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A8200",
+      "offset": 688640,
+      "source": "よしのちゃんとの思い出を振り返ろうかな。",
+      "translation": "回顾一下和小芳乃的回忆吧。",
+      "max_bytes": 40,
+      "source_hex": "82e682b582cc82bf82e182f182c682cc8e7682a28f6f82f0905582e895d482eb82a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A8230",
+      "offset": 688688,
+      "source": "ミチルさんとの思い出を振り返ろうかな。",
+      "translation": "回顾一下和美智留小姐的回忆吧。",
+      "max_bytes": 38,
+      "source_hex": "837e8360838b82b382f182c682cc8e7682a28f6f82f0905582e895d482eb82a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A8258",
+      "offset": 688728,
+      "source": "環お姉ちゃんとの思い出を振り返ろうかな。",
+      "translation": "回顾一下和环姐姐的回忆吧。",
+      "max_bytes": 40,
+      "source_hex": "8ac282a88e6f82bf82e182f182c682cc8e7682a28f6f82f0905582e895d482eb82a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A8288",
+      "offset": 688776,
+      "source": "桃子さんとの思い出を振り返ろうかな。",
+      "translation": "回顾一下和桃子小姐的回忆吧。",
+      "max_bytes": 36,
+      "source_hex": "938d8e7182b382f182c682cc8e7682a28f6f82f0905582e895d482eb82a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A82B0",
+      "offset": 688816,
+      "source": "蜜柑ちゃんとの思い出を振り返ろうかな。",
+      "translation": "回顾一下和小蜜柑的回忆吧。",
+      "max_bytes": 38,
+      "source_hex": "96a88ab982bf82e182f182c682cc8e7682a28f6f82f0905582e895d482eb82a482a982c88142",
+      "placeholders": [],
+      "line_count": 1
+    },
+    {
+      "id": "ELF_000A82D8",
+      "offset": 688856,
+      "source": "みつきちゃんとむつきちゃんとの思い出を\n振り返ろうかな。",
+      "translation": "回顾一下和小美月与小睦月\n的回忆吧。",
+      "max_bytes": 55,
+      "source_hex": "82dd82c282ab82bf82e182f182c682de82c282ab82bf82e182f182c682cc8e7682a28f6f82f00a905582e895d482eb82a482a982c88142",
+      "placeholders": [],
+      "line_count": 2
+    }
+  ],
+  "locked_icon_title": {
+    "offset": 685360,
+    "source": "スイートレガシー−ボクと彼女の名もないお菓子−",
+    "reason": "PS2 memory-card browser font, not WINFONT; excluded from game text patch."
+  }
+}

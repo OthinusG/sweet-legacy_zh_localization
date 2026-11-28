@@ -1,0 +1,22 @@
+{
+  "format": "sweet-legacy-response-cache-v2",
+  "accepted": {
+    "SCRIPT09:002:002712": "现在就满心期待，心跳个不停。",
+    "SCRIPT09:002:00275C": "我……虽然不知道能做到哪一步，",
+    "SCRIPT09:002:00278A": "我会加油的！！"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "requested_ids": [
+        "SCRIPT09:002:002712",
+        "SCRIPT09:002:00275C",
+        "SCRIPT09:002:00278A"
+      ],
+      "elapsed_seconds": 39.95,
+      "accepted_this_attempt": 3,
+      "errors": {},
+      "response": "```json\n{\"translations\":[{\"id\":\"SCRIPT09:002:002712\",\"target\":\"现在就满心期待，心跳个不停。\"},{\"id\":\"SCRIPT09:002:00275C\",\"target\":\"我……虽然不知道能做到哪一步，\"},{\"id\":\"SCRIPT09:002:00278A\",\"target\":\"我会加油的！！\"}]}\n```"
+    }
+  ]
+}

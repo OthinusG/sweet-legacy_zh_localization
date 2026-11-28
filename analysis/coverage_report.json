@@ -1,0 +1,9 @@
+{
+  "blocks": 292,
+  "entries": {
+    "dialogue": 35311,
+    "choice": 45
+  },
+  "uncovered_valid_sjis_runs_at_least_3_chars": [],
+  "method": "Independent byte-pattern audit, not a proof for strings with fewer than three consecutive two-byte characters."
+}

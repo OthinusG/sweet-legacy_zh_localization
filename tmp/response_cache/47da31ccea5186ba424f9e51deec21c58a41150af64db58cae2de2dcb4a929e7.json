@@ -1,0 +1,18 @@
+{
+  "format": "sweet-legacy-response-cache-v2",
+  "accepted": {
+    "SCRIPT00:000:004970": "起人啊——！！！」"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "requested_ids": [
+        "SCRIPT00:000:004970"
+      ],
+      "elapsed_seconds": 19.34,
+      "accepted_this_attempt": 1,
+      "errors": {},
+      "response": "{\"translations\": [{\"id\": \"SCRIPT00:000:004970\", \"target\": \"起人啊——！！！」\"}]}"
+    }
+  ]
+}

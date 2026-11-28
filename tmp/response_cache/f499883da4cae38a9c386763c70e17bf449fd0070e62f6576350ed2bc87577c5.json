@@ -1,0 +1,116 @@
+{
+  "format": "sweet-legacy-response-cache-v2",
+  "accepted": {
+    "SCRIPT13:002:0004FC": "闹成那样……」",
+    "SCRIPT13:002:00053A": "「去蒸个桑拿好好解解乏再睡",
+    "SCRIPT13:002:000568": "吧……咦，等等？」",
+    "SCRIPT13:002:0005BC": "「对哦……这房间既没桑拿也没",
+    "SCRIPT13:002:0005EA": "卡拉OK啊……虽看似破旧，",
+    "SCRIPT13:002:000618": "之前的房间……其实挺好的……」",
+    "SCRIPT13:002:000682": "「没办法……死心睡觉吧」",
+    "SCRIPT13:002:0006FA": "（啊～啊，总觉得想回学校了",
+    "SCRIPT13:002:000724": "呢……）",
+    "SCRIPT13:002:000770": "妈妈……。",
+    "SCRIPT13:002:0007A2": "我已经想念学校了。",
+    "SCRIPT13:002:0007C4": "很奇怪吗？"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "requested_ids": [
+        "SCRIPT13:002:0004FC",
+        "SCRIPT13:002:00053A",
+        "SCRIPT13:002:000568",
+        "SCRIPT13:002:0005BC",
+        "SCRIPT13:002:0005EA",
+        "SCRIPT13:002:000618",
+        "SCRIPT13:002:000682",
+        "SCRIPT13:002:0006FA",
+        "SCRIPT13:002:000724",
+        "SCRIPT13:002:000770",
+        "SCRIPT13:002:0007A2",
+        "SCRIPT13:002:0007C4"
+      ],
+      "elapsed_seconds": 30.25,
+      "error": "HTTP 429"
+    },
+    {
+      "attempt": 2,
+      "requested_ids": [
+        "SCRIPT13:002:0004FC",
+        "SCRIPT13:002:00053A",
+        "SCRIPT13:002:000568",
+        "SCRIPT13:002:0005BC",
+        "SCRIPT13:002:0005EA",
+        "SCRIPT13:002:000618",
+        "SCRIPT13:002:000682",
+        "SCRIPT13:002:0006FA",
+        "SCRIPT13:002:000724",
+        "SCRIPT13:002:000770",
+        "SCRIPT13:002:0007A2",
+        "SCRIPT13:002:0007C4"
+      ],
+      "elapsed_seconds": 30.16,
+      "error": "HTTP 429"
+    },
+    {
+      "attempt": 3,
+      "requested_ids": [
+        "SCRIPT13:002:0004FC",
+        "SCRIPT13:002:00053A",
+        "SCRIPT13:002:000568",
+        "SCRIPT13:002:0005BC",
+        "SCRIPT13:002:0005EA",
+        "SCRIPT13:002:000618",
+        "SCRIPT13:002:000682",
+        "SCRIPT13:002:0006FA",
+        "SCRIPT13:002:000724",
+        "SCRIPT13:002:000770",
+        "SCRIPT13:002:0007A2",
+        "SCRIPT13:002:0007C4"
+      ],
+      "elapsed_seconds": 30.17,
+      "error": "HTTP 429"
+    },
+    {
+      "attempt": 4,
+      "requested_ids": [
+        "SCRIPT13:002:0004FC",
+        "SCRIPT13:002:00053A",
+        "SCRIPT13:002:000568",
+        "SCRIPT13:002:0005BC",
+        "SCRIPT13:002:0005EA",
+        "SCRIPT13:002:000618",
+        "SCRIPT13:002:000682",
+        "SCRIPT13:002:0006FA",
+        "SCRIPT13:002:000724",
+        "SCRIPT13:002:000770",
+        "SCRIPT13:002:0007A2",
+        "SCRIPT13:002:0007C4"
+      ],
+      "elapsed_seconds": 30.14,
+      "error": "HTTP 429"
+    },
+    {
+      "attempt": 5,
+      "requested_ids": [
+        "SCRIPT13:002:0004FC",
+        "SCRIPT13:002:00053A",
+        "SCRIPT13:002:000568",
+        "SCRIPT13:002:0005BC",
+        "SCRIPT13:002:0005EA",
+        "SCRIPT13:002:000618",
+        "SCRIPT13:002:000682",
+        "SCRIPT13:002:0006FA",
+        "SCRIPT13:002:000724",
+        "SCRIPT13:002:000770",
+        "SCRIPT13:002:0007A2",
+        "SCRIPT13:002:0007C4"
+      ],
+      "elapsed_seconds": 14.92,
+      "accepted_this_attempt": 12,
+      "errors": {},
+      "response": "```json\n{\"translations\": [\n  {\"id\": \"SCRIPT13:002:0004FC\", \"target\": \"闹成那样……」\"},\n  {\"id\": \"SCRIPT13:002:00053A\", \"target\": \"「去蒸个桑拿好好解解乏再睡\"},\n  {\"id\": \"SCRIPT13:002:000568\", \"target\": \"吧……咦，等等？」\"},\n  {\"id\": \"SCRIPT13:002:0005BC\", \"target\": \"「对哦……这房间既没桑拿也没\"},\n  {\"id\": \"SCRIPT13:002:0005EA\", \"target\": \"卡拉OK啊……虽看似破旧，\"},\n  {\"id\": \"SCRIPT13:002:000618\", \"target\": \"之前的房间……其实挺好的……」\"},\n  {\"id\": \"SCRIPT13:002:000682\", \"target\": \"「没办法……死心睡觉吧」\"},\n  {\"id\": \"SCRIPT13:002:0006FA\", \"target\": \"（啊～啊，总觉得想回学校了\"},\n  {\"id\": \"SCRIPT13:002:000724\", \"target\": \"呢……）\"},\n  {\"id\": \"SCRIPT13:002:000770\", \"target\": \"妈妈……。\"},\n  {\"id\": \"SCRIPT13:002:0007A2\", \"target\": \"我已经想念学校了。\"},\n  {\"id\": \"SCRIPT13:002:0007C4\", \"target\": \"很奇怪吗？\"}\n]}\n```"
+    }
+  ]
+}

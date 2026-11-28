@@ -1,0 +1,65 @@
+{
+  "format": "sweet-legacy-response-cache-v2",
+  "accepted": {
+    "SCRIPT15:003:0008E4": "「太麻烦了……我已经动都不想",
+    "SCRIPT15:003:000912": "动了……所以……晚安啦～」",
+    "SCRIPT15:003:00095A": "「喂！！拜托你，回去睡啦！",
+    "SCRIPT15:003:000986": "那我到底该睡哪儿啊！！」",
+    "SCRIPT15:003:0009DC": "「唔……床很大，要一起睡吗？",
+    "SCRIPT15:003:000A08": "不要的话……就去睡沙发吧」",
+    "SCRIPT15:003:000A54": "「怎会这样……这可是我房间耶……」",
+    "SCRIPT15:003:000AAC": "「呼噜噜噜噜…………」",
+    "SCRIPT15:003:000AF4": "「已经睡了！而且这睡相也太古老了！」",
+    "SCRIPT15:003:000B5A": "「没办法……睡沙发吧……」",
+    "SCRIPT15:003:000BDA": "「呜呜……好凄凉啊……」",
+    "SCRIPT15:003:000C6E": "妈妈……。",
+    "SCRIPT15:003:000CA0": "沙发好硬啊。",
+    "SCRIPT15:003:000CD8": "呜呜。我温暖的被窝……。"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "requested_ids": [
+        "SCRIPT15:003:0008E4",
+        "SCRIPT15:003:000912",
+        "SCRIPT15:003:00095A",
+        "SCRIPT15:003:000986",
+        "SCRIPT15:003:0009DC",
+        "SCRIPT15:003:000A08",
+        "SCRIPT15:003:000A54",
+        "SCRIPT15:003:000AAC",
+        "SCRIPT15:003:000AF4",
+        "SCRIPT15:003:000B5A",
+        "SCRIPT15:003:000BDA",
+        "SCRIPT15:003:000C6E",
+        "SCRIPT15:003:000CA0",
+        "SCRIPT15:003:000CD8"
+      ],
+      "elapsed_seconds": 30.27,
+      "error": "HTTP 429"
+    },
+    {
+      "attempt": 2,
+      "requested_ids": [
+        "SCRIPT15:003:0008E4",
+        "SCRIPT15:003:000912",
+        "SCRIPT15:003:00095A",
+        "SCRIPT15:003:000986",
+        "SCRIPT15:003:0009DC",
+        "SCRIPT15:003:000A08",
+        "SCRIPT15:003:000A54",
+        "SCRIPT15:003:000AAC",
+        "SCRIPT15:003:000AF4",
+        "SCRIPT15:003:000B5A",
+        "SCRIPT15:003:000BDA",
+        "SCRIPT15:003:000C6E",
+        "SCRIPT15:003:000CA0",
+        "SCRIPT15:003:000CD8"
+      ],
+      "elapsed_seconds": 14.83,
+      "accepted_this_attempt": 14,
+      "errors": {},
+      "response": "```json\n{\"translations\": [\n  {\"id\": \"SCRIPT15:003:0008E4\", \"target\": \"「太麻烦了……我已经动都不想\"},\n  {\"id\": \"SCRIPT15:003:000912\", \"target\": \"动了……所以……晚安啦～」\"},\n  {\"id\": \"SCRIPT15:003:00095A\", \"target\": \"「喂！！拜托你，回去睡啦！\"},\n  {\"id\": \"SCRIPT15:003:000986\", \"target\": \"那我到底该睡哪儿啊！！」\"},\n  {\"id\": \"SCRIPT15:003:0009DC\", \"target\": \"「唔……床很大，要一起睡吗？\"},\n  {\"id\": \"SCRIPT15:003:000A08\", \"target\": \"不要的话……就去睡沙发吧」\"},\n  {\"id\": \"SCRIPT15:003:000A54\", \"target\": \"「怎会这样……这可是我房间耶……」\"},\n  {\"id\": \"SCRIPT15:003:000AAC\", \"target\": \"「呼噜噜噜噜…………」\"},\n  {\"id\": \"SCRIPT15:003:000AF4\", \"target\": \"「已经睡了！而且这睡相也太古老了！」\"},\n  {\"id\": \"SCRIPT15:003:000B5A\", \"target\": \"「没办法……睡沙发吧……」\"},\n  {\"id\": \"SCRIPT15:003:000BDA\", \"target\": \"「呜呜……好凄凉啊……」\"},\n  {\"id\": \"SCRIPT15:003:000C6E\", \"target\": \"妈妈……。\"},\n  {\"id\": \"SCRIPT15:003:000CA0\", \"target\": \"沙发好硬啊。\"},\n  {\"id\": \"SCRIPT15:003:000CD8\", \"target\": \"呜呜。我温暖的被窝……。\"}\n]}\n```"
+    }
+  ]
+}

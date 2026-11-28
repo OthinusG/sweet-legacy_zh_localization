@@ -1,0 +1,32 @@
+{
+  "format": "sweet-legacy-response-cache-v2",
+  "accepted": {
+    "SCRIPT05:000:005AA4": "「但这块蛋糕……十分用心，十分用心",
+    "SCRIPT05:000:005850": "吗？」"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "requested_ids": [
+        "SCRIPT05:000:005850",
+        "SCRIPT05:000:005AA4"
+      ],
+      "elapsed_seconds": 14.73,
+      "accepted_this_attempt": 1,
+      "errors": {
+        "SCRIPT05:000:005850": "SCRIPT05:000:005850: shorten to <= 3 full-width characters (7 bytes); current 8 bytes"
+      },
+      "response": "{\"translations\": [{\"id\": \"SCRIPT05:000:005850\", \"target\": \"了吗？」\"}, {\"id\": \"SCRIPT05:000:005AA4\", \"target\": \"「但这块蛋糕……十分用心，十分用心\"}]}"
+    },
+    {
+      "attempt": 2,
+      "requested_ids": [
+        "SCRIPT05:000:005850"
+      ],
+      "elapsed_seconds": 14.12,
+      "accepted_this_attempt": 1,
+      "errors": {},
+      "response": "```json\n{\"translations\":[{\"id\":\"SCRIPT05:000:005850\",\"target\":\"吗？」\"}]}\n```"
+    }
+  ]
+}

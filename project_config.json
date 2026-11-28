@@ -1,0 +1,34 @@
+{
+  "game": "Sweet Legacy / SLPS-25190",
+  "language": "zh-Hans",
+  "dialogue": {
+    "characters_per_line": 18,
+    "lines_per_box": 4,
+    "confirmed_by_user": true
+  },
+  "translation": {
+    "model": "gemini-3.8-flash-high",
+    "api_base": "https://xn--ai-xg4e312c.com",
+    "api_key_environment": "SL_TRANSLATE_API_KEY"
+  },
+  "testing": {
+    "emulator": "user_only",
+    "assistant_runtime_tested": false
+  },
+  "files": {
+    "source": "data/source/script_text.jsonl",
+    "translated": "data/translation/script_text.jsonl",
+    "glossary": "analysis/glossary.json"
+  },
+  "status": "paused_for_handoff",
+  "script_translated": 3891,
+  "script_total": 35356,
+  "system_translated": 82,
+  "system_total": 82,
+  "font": {
+    "path": "D:/pspppp/SourceHanSansCN-Regular.ttf",
+    "redraw_all": true,
+    "pages": 8,
+    "runtime_verified": false
+  }
+}

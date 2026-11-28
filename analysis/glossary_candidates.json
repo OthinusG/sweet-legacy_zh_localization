@@ -1,0 +1,1574 @@
+{
+  "format": "sweet-legacy-glossary-candidates-v1",
+  "status": "editorial_candidates_not_official_translations",
+  "scope": {
+    "script_rows": 35356,
+    "system_rows": 80,
+    "source_files": [
+      "translation/script_text.jsonl",
+      "system_translation/system_text.json"
+    ],
+    "external_sources_used": false
+  },
+  "usage_rules": [
+    "中文名只采用本项目约定写法；假名名的中文汉字是项目拟译，不称为原作官方汉字。",
+    "按实体和最长词匹配；衛、環、司等单字必须看人名语境，勿误伤衛生、環境、司会。",
+    "剧本分行可能拆开姓、名和注音，匹配与翻译需要相邻行上下文。不得仅凭本行未出现完整人名而丢失对齐。",
+    "さん、ちゃん、君、先生、選手等属于称呼，必须保留亲疏、敬意或语境差异；特别彩香要求直呼名字、芳乃要求称ちゃん的对话不能全删除后缀。",
+    "お兄ちゃん/お姉ちゃん的性别称呼照原场景，主角女装误认是剧情；不得按人物档案统一成哥哥。",
+    "みつき=美月（姐姐），むつき=睦月（妹妹）。用这组固定区分，不能互换。",
+    "术语推荐不等于字符级替换；シュー、クリーム、初期化、パートナー等按备注限制语境。"
+  ],
+  "characters": [
+    {
+      "id": "character_mamoru",
+      "category": "character",
+      "source": "佐藤衛",
+      "recommended_zh": "佐藤卫",
+      "source_reading_explicit": null,
+      "aliases": [
+        "衛",
+        "佐藤",
+        "まもる"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "主角。衛直接简化为卫，不按常见中文译名擅改为守。正文呼喊まもる支持名的读音，但未找到全名注音。",
+      "evidence": [
+        {
+          "id": "SCRIPT00:000:003590",
+          "source": "「あ、は、はい。ぼ……私は佐藤衛です」"
+        },
+        {
+          "id": "SCRIPT00:001:007248",
+          "source": "「まもるぅー！！！！　それ本当なの！？"
+        }
+      ],
+      "matched_rows": 81
+    },
+    {
+      "id": "character_ayaka",
+      "category": "character",
+      "source": "不動彩香",
+      "recommended_zh": "不动彩香",
+      "source_reading_explicit": "ふどう あやか",
+      "aliases": [
+        "彩香",
+        "不動"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "姓名汉字有明确注音；不动尤莉亚的女儿。",
+      "evidence": [
+        {
+          "id": "SCRIPT00:000:003C26",
+          "source": "「あたしは、不動彩香（ふどう　あやか）。"
+        },
+        {
+          "id": "SCRIPT00:000:003C56",
+          "source": "一応、ユリアさんとは母娘って事になって"
+        }
+      ],
+      "matched_rows": 13
+    },
+    {
+      "id": "character_yoshino",
+      "category": "character",
+      "source": "吉野屋よしの",
+      "recommended_zh": "吉野屋芳乃",
+      "source_reading_explicit": "よしのや よしの",
+      "aliases": [
+        "よしの"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "editorial_proposal",
+      "notes": "芳乃为项目拟译，原文名字只有假名；姓确为吉野屋，不是吉野家。",
+      "evidence": [
+        {
+          "id": "SCRIPT00:001:003C08",
+          "source": "「吉野屋よしの（よしのや　よしの）"
+        },
+        {
+          "id": "SCRIPT00:001:003C32",
+          "source": "でぇ～す。よろしくね、衛ちゃん」"
+        }
+      ],
+      "matched_rows": 6
+    },
+    {
+      "id": "character_michiru",
+      "category": "character",
+      "source": "竜崎ミチル",
+      "recommended_zh": "龙崎美智留",
+      "source_reading_explicit": null,
+      "aliases": [
+        "ミチル",
+        "竜崎"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "editorial_proposal",
+      "notes": "美智留为项目拟译；原文为片假名ミチル。未找到竜崎的假名注音，勿宣称已证实姓氏读音。二年级，别称沈黙の竜。",
+      "evidence": [
+        {
+          "id": "SCRIPT02:000:005D20",
+          "source": "「私の名はミチル。竜崎ミチルよ。"
+        },
+        {
+          "id": "SCRIPT08:000:001488",
+          "source": "「さすがは沈黙の竜と異名をもつ、麗しの"
+        },
+        {
+          "id": "SCRIPT08:000:0014B6",
+          "source": "２年生、竜崎ミチルさん。今年は、どんな"
+        }
+      ],
+      "matched_rows": 47
+    },
+    {
+      "id": "character_tamaki",
+      "category": "character",
+      "source": "藤ノ宮環",
+      "recommended_zh": "藤之宫环",
+      "source_reading_explicit": "ふじのみや たまき",
+      "aliases": [
+        "環",
+        "藤ノ宮"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "ノ统一译之；環简化为环。お姉ちゃん为称呼，不据此认定有血缘关系。",
+      "evidence": [
+        {
+          "id": "SCRIPT11:001:0019CC",
+          "source": "藤ノ宮環（ふじのみや　たまき）の作品に"
+        },
+        {
+          "id": "SCRIPT16:006:0004C0",
+          "source": "「環お姉ちゃん……かな？」"
+        }
+      ],
+      "matched_rows": 31
+    },
+    {
+      "id": "character_momoko",
+      "category": "character",
+      "source": "鬼ヶ島桃子",
+      "recommended_zh": "鬼岛桃子",
+      "source_reading_explicit": "おにがしま ももこ",
+      "aliases": [
+        "桃子",
+        "鬼ヶ島"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "读音跨两条文本记录，已连读核对。鬼岛为中文姓氏用字方案，不逐字把ヶ写作之。",
+      "evidence": [
+        {
+          "id": "SCRIPT05:000:0031E0",
+          "source": "「オレの名は鬼ヶ島桃子（おにがしま　も"
+        },
+        {
+          "id": "SCRIPT05:000:00320E",
+          "source": "もこ）！　強いヤツを求めて全国を旅して"
+        }
+      ],
+      "matched_rows": 31
+    },
+    {
+      "id": "character_mikan",
+      "category": "character",
+      "source": "会澤蜜柑",
+      "recommended_zh": "会泽蜜柑",
+      "source_reading_explicit": "あいざわ みかん",
+      "aliases": [
+        "蜜柑",
+        "会澤"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "姓原字为会澤，勿改相泽；蜜柑是人名时不译成橘子。会泽司的妹妹。",
+      "evidence": [
+        {
+          "id": "SCRIPT24:004:00208E",
+          "source": "「ぼくは、会澤蜜柑（あいざわ　みかん）」"
+        },
+        {
+          "id": "SCRIPT24:000:000DB6",
+          "source": "「うん。私の妹、蜜柑よ」"
+        }
+      ],
+      "matched_rows": 9
+    },
+    {
+      "id": "character_mitsuki",
+      "category": "character",
+      "source": "佐倉みつき",
+      "recommended_zh": "佐仓美月",
+      "source_reading_explicit": null,
+      "aliases": [
+        "みつき",
+        "佐倉"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "editorial_proposal",
+      "notes": "姐姐。美月是项目拟译，原文不含该汉字写法；只确认名为みつき，未找到姓的注音。",
+      "evidence": [
+        {
+          "id": "SCRIPT21:054:00391E",
+          "source": "「まずは佐倉みつき、佐倉むつきペアの作"
+        },
+        {
+          "id": "SCRIPT21:054:001B18",
+          "source": "「姉みつきが生地担当、妹むつきがさくら"
+        },
+        {
+          "id": "SCRIPT25:003:004F5E",
+          "source": "中なの。あはっ、偶然だね。あっ、私は佐"
+        },
+        {
+          "id": "SCRIPT25:003:004F8C",
+          "source": "倉みつき。一応、双子のお姉さんだよ」"
+        }
+      ],
+      "matched_rows": 14
+    },
+    {
+      "id": "character_mutsuki",
+      "category": "character",
+      "source": "佐倉むつき",
+      "recommended_zh": "佐仓睦月",
+      "source_reading_explicit": null,
+      "aliases": [
+        "むつき",
+        "佐倉"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "editorial_proposal",
+      "notes": "妹妹。睦月是项目拟译，原文不含该汉字写法；不要与みつき互换。别称ガラスのパティシエ。",
+      "evidence": [
+        {
+          "id": "SCRIPT25:003:004FFE",
+          "source": "「佐倉むつき。双子の妹です。よろしくお"
+        },
+        {
+          "id": "SCRIPT21:054:001B18",
+          "source": "「姉みつきが生地担当、妹むつきがさくら"
+        },
+        {
+          "id": "SCRIPT25:009:005608",
+          "source": "「妹の佐倉むつきは、二十年に一人の天才"
+        },
+        {
+          "id": "SCRIPT25:009:005664",
+          "source": "ります。それが……ガラスのパティシエ」"
+        }
+      ],
+      "matched_rows": 17
+    },
+    {
+      "id": "character_yuria",
+      "category": "character",
+      "source": "不動ユリア",
+      "recommended_zh": "不动尤莉亚",
+      "source_reading_explicit": null,
+      "aliases": [
+        "ユリア",
+        "ユリア校長"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "editorial_proposal",
+      "notes": "尤莉亚为项目拟译，原文为ユリア；校长、彩香母亲。姓氏读音可由同家族彩香的注音佐证，但未找到此全名注音。",
+      "evidence": [
+        {
+          "id": "SCRIPT00:000:000E0A",
+          "source": "この学校の校長で、不動ユリアさん。"
+        },
+        {
+          "id": "SCRIPT00:000:003BA4",
+          "source": "「私が不動洋菓子学校校長、不動ユリアで」"
+        },
+        {
+          "id": "SCRIPT00:000:003C56",
+          "source": "一応、ユリアさんとは母娘って事になって"
+        }
+      ],
+      "matched_rows": 11
+    },
+    {
+      "id": "character_tsukasa",
+      "category": "character",
+      "source": "会澤司",
+      "recommended_zh": "会泽司",
+      "source_reading_explicit": "あいざわ つかさ",
+      "aliases": [
+        "司"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "主持、解说人员。单字司也出现在普通词司会中，不能做无条件字符替换。",
+      "evidence": [
+        {
+          "id": "SCRIPT02:000:002902",
+          "source": "「最後に私、会澤司（あいざわ　つかさ）"
+        },
+        {
+          "id": "SCRIPT02:000:002930",
+          "source": "が司会進行を務めさせていただきます！！」"
+        },
+        {
+          "id": "SCRIPT24:001:00097A",
+          "source": "「蜜柑のって……司さんのお父さんでもあ"
+        }
+      ],
+      "matched_rows": 13
+    },
+    {
+      "id": "character_yumiko",
+      "category": "character",
+      "source": "高木由美子",
+      "recommended_zh": "高木由美子",
+      "source_reading_explicit": null,
+      "aliases": [
+        "由美子",
+        "高木"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "班主任，曾是高级酒店西点主厨；未找到全名注音。",
+      "evidence": [
+        {
+          "id": "SCRIPT00:001:001DD2",
+          "source": "私が貴女のクラスを受け持つ、高木由美子"
+        },
+        {
+          "id": "SCRIPT00:001:001E00",
+          "source": "よ。気軽に由美子ちゃんって呼んでね」"
+        },
+        {
+          "id": "SCRIPT19:007:000F6E",
+          "source": "一流ホテルのシェフパティシエだったこと"
+        }
+      ],
+      "matched_rows": 7
+    },
+    {
+      "id": "character_midori",
+      "category": "character",
+      "source": "暁碧",
+      "recommended_zh": "晓碧",
+      "source_reading_explicit": "あかつき みどり",
+      "aliases": [
+        "碧"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "学校特聘讲师、赛事评委。姓暁、名碧，中文仍保持晓碧，不把名字按读音改成绿。",
+      "evidence": [
+        {
+          "id": "SCRIPT08:000:000C14",
+          "source": "もうひとかた！　我が校の誇る特別講師！"
+        },
+        {
+          "id": "SCRIPT08:000:000C42",
+          "source": "暁碧（あかつき　みどり）先生！！」"
+        }
+      ],
+      "matched_rows": 9
+    },
+    {
+      "id": "character_mansai",
+      "category": "character",
+      "source": "大蔵萬斎",
+      "recommended_zh": "大藏万斋",
+      "source_reading_explicit": "おおくら まんさい",
+      "aliases": [
+        "萬斎"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "注音跨两条记录；艺术家、美食家和赛事评委。",
+      "evidence": [
+        {
+          "id": "SCRIPT08:000:000AB6",
+          "source": "その人ありとうたわれた、大蔵萬斎（おお"
+        },
+        {
+          "id": "SCRIPT08:000:000AE4",
+          "source": "くら　まんさい）先生！」"
+        },
+        {
+          "id": "SCRIPT19:043:000EDE",
+          "source": "「芸術家にして美食家の、大蔵萬斎先生！」"
+        }
+      ],
+      "matched_rows": 6
+    },
+    {
+      "id": "character_shimako",
+      "category": "character",
+      "source": "志摩子",
+      "recommended_zh": "志摩子",
+      "source_reading_explicit": "しまこ",
+      "aliases": [
+        "番長"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "source_kanji_simplified_or_localized",
+      "notes": "番长的本名。本文未提供姓氏，不要补造全名。",
+      "evidence": [
+        {
+          "id": "SCRIPT23:020:005240",
+          "source": "「ああ、それから私には志摩子（しまこ）"
+        },
+        {
+          "id": "SCRIPT23:020:00526E",
+          "source": "っていう立派な名前がある。いつまでも、"
+        },
+        {
+          "id": "SCRIPT23:020:00529C",
+          "source": "番長って呼ばれるのはな……」"
+        }
+      ],
+      "matched_rows": 23
+    },
+    {
+      "id": "character_eriza",
+      "category": "character",
+      "source": "高倉エリザ",
+      "recommended_zh": "高仓艾莉莎",
+      "source_reading_explicit": null,
+      "aliases": [
+        "エリザ"
+      ],
+      "source_name_confirmed": true,
+      "translation_status": "editorial_proposal",
+      "notes": "犬的名字；艾莉莎为项目拟译，不得误登记成主要女性角色。",
+      "evidence": [
+        {
+          "id": "SCRIPT08:001:001852",
+          "source": "「え、えっと……その……高倉エリザさん"
+        },
+        {
+          "id": "SCRIPT08:001:001B14",
+          "source": "「犬！？　高倉エリザさんとやらは、犬で"
+        },
+        {
+          "id": "SCRIPT08:001:001B42",
+          "source": "すの！？」"
+        }
+      ],
+      "matched_rows": 4
+    }
+  ],
+  "aliases": [
+    {
+      "source": "衛",
+      "recommended_zh": "卫",
+      "entity": "character_mamoru",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "佐藤",
+      "recommended_zh": "佐藤",
+      "entity": "character_mamoru",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "まもる",
+      "recommended_zh": "卫",
+      "entity": "character_mamoru",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "彩香",
+      "recommended_zh": "彩香",
+      "entity": "character_ayaka",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "不動",
+      "recommended_zh": "不动",
+      "entity": "character_ayaka",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "よしの",
+      "recommended_zh": "芳乃",
+      "entity": "character_yoshino",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "ミチル",
+      "recommended_zh": "美智留",
+      "entity": "character_michiru",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "竜崎",
+      "recommended_zh": "龙崎",
+      "entity": "character_michiru",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "環",
+      "recommended_zh": "环",
+      "entity": "character_tamaki",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "藤ノ宮",
+      "recommended_zh": "藤之宫",
+      "entity": "character_tamaki",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "桃子",
+      "recommended_zh": "桃子",
+      "entity": "character_momoko",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "鬼ヶ島",
+      "recommended_zh": "鬼岛",
+      "entity": "character_momoko",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "蜜柑",
+      "recommended_zh": "蜜柑",
+      "entity": "character_mikan",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "会澤",
+      "recommended_zh": "会泽",
+      "entity": "character_mikan",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "みつき",
+      "recommended_zh": "美月",
+      "entity": "character_mitsuki",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "むつき",
+      "recommended_zh": "睦月",
+      "entity": "character_mutsuki",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "佐倉",
+      "recommended_zh": "佐仓",
+      "entity": "character_mitsuki",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "ユリア",
+      "recommended_zh": "尤莉亚",
+      "entity": "character_yuria",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "司",
+      "recommended_zh": "司",
+      "entity": "character_tsukasa",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "由美子",
+      "recommended_zh": "由美子",
+      "entity": "character_yumiko",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "萬斎",
+      "recommended_zh": "万斋",
+      "entity": "character_mansai",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "碧",
+      "recommended_zh": "碧",
+      "entity": "character_midori",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "環お姉ちゃん",
+      "recommended_zh": "环姐姐",
+      "entity": "character_tamaki",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "衛お兄ちゃん",
+      "recommended_zh": "卫哥哥",
+      "entity": "character_mamoru",
+      "match_scope": "name_context_only"
+    },
+    {
+      "source": "衛お姉さん",
+      "recommended_zh": "卫姐姐",
+      "entity": "character_mamoru",
+      "match_scope": "name_context_only"
+    }
+  ],
+  "terms": [
+    {
+      "id": "term_001",
+      "category": "organization",
+      "source": "不動洋菓子学校",
+      "recommended_zh": "不动西点学校",
+      "translation_status": "terminology_proposal",
+      "notes": "学校正式名称，勿漂移为不动学园。",
+      "matched_rows": 18,
+      "evidence": [
+        {
+          "id": "SCRIPT00:000:000B68",
+          "source": "不動洋菓子学校……」"
+        },
+        {
+          "id": "SCRIPT00:000:003BA4",
+          "source": "「私が不動洋菓子学校校長、不動ユリアで」"
+        }
+      ]
+    },
+    {
+      "id": "term_002",
+      "category": "event",
+      "source": "パティシエファイト全国大会",
+      "recommended_zh": "全国西点师大赛",
+      "translation_status": "terminology_proposal",
+      "notes": "优先于较短赛事名匹配。",
+      "matched_rows": 34,
+      "evidence": [
+        {
+          "id": "SCRIPT09:002:00076A",
+          "source": "集まるパティシエファイト全国大会。"
+        },
+        {
+          "id": "SCRIPT18:001:000584",
+          "source": "「それでは、パティシエファイト全国大会、"
+        }
+      ]
+    },
+    {
+      "id": "term_003",
+      "category": "event",
+      "source": "パティシエファイト",
+      "recommended_zh": "西点师大赛",
+      "translation_status": "terminology_proposal",
+      "notes": "全篇统一赛事名称；比赛中的呼喊ファイト按语境处理。",
+      "matched_rows": 152,
+      "evidence": [
+        {
+          "id": "SCRIPT02:000:002D7A",
+          "source": "――パティシエファイト会場の外。"
+        },
+        {
+          "id": "SCRIPT02:000:002FEC",
+          "source": "「校内パティシエファイトの覇者たる貴女"
+        }
+      ]
+    },
+    {
+      "id": "term_004",
+      "category": "organization",
+      "source": "パティシエスクール",
+      "recommended_zh": "西点学校",
+      "translation_status": "terminology_proposal",
+      "notes": "泛指西点师培训学校。",
+      "matched_rows": 7,
+      "evidence": [
+        {
+          "id": "SCRIPT05:000:004052",
+          "source": "彼女はね、最近各地のパティシエスクール"
+        },
+        {
+          "id": "SCRIPT19:044:0046BA",
+          "source": "「………全国のパティシエスクールから、"
+        }
+      ]
+    },
+    {
+      "id": "term_005",
+      "category": "profession",
+      "source": "シェフパティシエ",
+      "recommended_zh": "西点主厨",
+      "translation_status": "terminology_proposal",
+      "notes": "不要与普通パティシエ混为同一职级。",
+      "matched_rows": 3,
+      "evidence": [
+        {
+          "id": "SCRIPT19:007:000F6E",
+          "source": "一流ホテルのシェフパティシエだったこと"
+        },
+        {
+          "id": "SCRIPT19:043:0015F8",
+          "source": "も一応、某高級ホテルでシェフパティシエ"
+        }
+      ]
+    },
+    {
+      "id": "term_006",
+      "category": "profession",
+      "source": "パティシエ",
+      "recommended_zh": "西点师",
+      "translation_status": "terminology_proposal",
+      "notes": "全篇统一；不要在糕点师、甜点师、西点师之间切换。",
+      "matched_rows": 461,
+      "evidence": [
+        {
+          "id": "SCRIPT00:000:0009E4",
+          "source": "パティシエになる。"
+        },
+        {
+          "id": "SCRIPT00:000:000C6C",
+          "source": "僕のパティシエ修行の始まりです。"
+        }
+      ]
+    },
+    {
+      "id": "term_007",
+      "category": "epithet",
+      "source": "沈黙の竜",
+      "recommended_zh": "沉默之龙",
+      "translation_status": "terminology_proposal",
+      "notes": "龙崎美智留的称号。",
+      "matched_rows": 8,
+      "evidence": [
+        {
+          "id": "SCRIPT08:000:001488",
+          "source": "「さすがは沈黙の竜と異名をもつ、麗しの"
+        },
+        {
+          "id": "SCRIPT08:001:000832",
+          "source": "た！！　沈黙の竜こと竜崎ミチルさんと、"
+        }
+      ]
+    },
+    {
+      "id": "term_008",
+      "category": "epithet",
+      "source": "ガラスのパティシエ",
+      "recommended_zh": "玻璃西点师",
+      "translation_status": "terminology_proposal",
+      "notes": "佐仓睦月的称号，指体弱易倒；并非玻璃工艺师。",
+      "matched_rows": 8,
+      "evidence": [
+        {
+          "id": "SCRIPT25:005:002EA0",
+          "source": "「ほら、なんかこう、ガラスのパティシエ"
+        },
+        {
+          "id": "SCRIPT25:009:005664",
+          "source": "ります。それが……ガラスのパティシエ」"
+        }
+      ]
+    },
+    {
+      "id": "term_009",
+      "category": "epithet",
+      "source": "ブラック彩香",
+      "recommended_zh": "黑暗彩香",
+      "translation_status": "terminology_proposal",
+      "notes": "同一个不动彩香的别称，不是新角色。",
+      "matched_rows": 9,
+      "evidence": [
+        {
+          "id": "SCRIPT19:019:0011AC",
+          "source": "ブラック彩香！！　本大会では必ずオレが"
+        },
+        {
+          "id": "SCRIPT19:019:001446",
+          "source": "「覚えてろ、ブラック彩香！　必ず新しい"
+        }
+      ]
+    },
+    {
+      "id": "term_010",
+      "category": "nickname",
+      "source": "ももろん",
+      "recommended_zh": "桃桃",
+      "translation_status": "terminology_proposal",
+      "notes": "桃子的戏谑昵称，中文拟译；不要当成人名姓氏。",
+      "matched_rows": 10,
+      "evidence": [
+        {
+          "id": "SCRIPT23:012:000702",
+          "source": "「ももろん！！」"
+        },
+        {
+          "id": "SCRIPT23:012:0007F2",
+          "source": "「だ、大丈夫、ももろん？」"
+        }
+      ]
+    },
+    {
+      "id": "term_011",
+      "category": "group",
+      "source": "佐倉姉妹",
+      "recommended_zh": "佐仓姐妹",
+      "translation_status": "terminology_proposal",
+      "notes": "双胞胎姐姐美月、妹妹睦月。",
+      "matched_rows": 11,
+      "evidence": [
+        {
+          "id": "SCRIPT21:054:00221C",
+          "source": "「おっと！　一方の佐倉姉妹！　こちらは"
+        },
+        {
+          "id": "SCRIPT21:054:004C3A",
+          "source": "「惜しくも負けてしまった佐倉姉妹にも！"
+        }
+      ]
+    },
+    {
+      "id": "term_012",
+      "category": "named_dessert",
+      "source": "名もないケーキ",
+      "recommended_zh": "无名蛋糕",
+      "translation_status": "terminology_proposal",
+      "notes": "剧情中作品名称，固定用词。",
+      "matched_rows": 1,
+      "evidence": [
+        {
+          "id": "SCRIPT19:044:00708E",
+          "source": "え～、名前は……『名もないケーキ』？"
+        }
+      ]
+    },
+    {
+      "id": "term_013",
+      "category": "event",
+      "source": "全国大会",
+      "recommended_zh": "全国大赛",
+      "translation_status": "terminology_proposal",
+      "notes": "日本全国赛事，不要译作国际大赛。",
+      "matched_rows": 180,
+      "evidence": [
+        {
+          "id": "SCRIPT03:000:0034FC",
+          "source": "れば、学生オンリーだけど、全国大会とか"
+        },
+        {
+          "id": "SCRIPT09:001:007388",
+          "source": "「ええ、すぐに。全国大会がありますから」"
+        }
+      ]
+    },
+    {
+      "id": "term_014",
+      "category": "event",
+      "source": "タッグ戦",
+      "recommended_zh": "双人组队赛",
+      "translation_status": "terminology_proposal",
+      "notes": "文中明确为二人一组。",
+      "matched_rows": 8,
+      "evidence": [
+        {
+          "id": "SCRIPT09:001:0075CE",
+          "source": "それに、全国大会では２人１組のタッグ戦。"
+        },
+        {
+          "id": "SCRIPT09:001:00764E",
+          "source": "「タッグ戦？」"
+        }
+      ]
+    },
+    {
+      "id": "term_015",
+      "category": "event",
+      "source": "パートナー",
+      "recommended_zh": "搭档",
+      "translation_status": "terminology_proposal",
+      "notes": "赛事语境。恋爱语境可以是伴侣，勿机械替换。",
+      "matched_rows": 79,
+      "evidence": [
+        {
+          "id": "SCRIPT09:002:001128",
+          "source": "のパートナーよ。いらっしゃい」"
+        },
+        {
+          "id": "SCRIPT09:002:001604",
+          "source": "「あら？　その時は、パートナーを解消し"
+        }
+      ]
+    },
+    {
+      "id": "term_016",
+      "category": "event",
+      "source": "審査員",
+      "recommended_zh": "评委",
+      "translation_status": "terminology_proposal",
+      "notes": "与実況/解説的角色区分。",
+      "matched_rows": 40,
+      "evidence": [
+        {
+          "id": "SCRIPT05:000:0022B6",
+          "source": "この審査員席でご飯食べてみたかったの」"
+        },
+        {
+          "id": "SCRIPT08:000:000A5C",
+          "source": "「はいっ！　続いて審査員の紹介です！"
+        }
+      ]
+    },
+    {
+      "id": "term_017",
+      "category": "event",
+      "source": "実況",
+      "recommended_zh": "现场解说",
+      "translation_status": "terminology_proposal",
+      "notes": "会泽司的主持/解说工作。",
+      "matched_rows": 5,
+      "evidence": [
+        {
+          "id": "SCRIPT08:000:000D7A",
+          "source": "「それでは最後に私、会澤司が、実況をお"
+        },
+        {
+          "id": "SCRIPT19:043:001804",
+          "source": "「それでは最後に私、会澤司が、実況をお"
+        }
+      ]
+    },
+    {
+      "id": "term_018",
+      "category": "title",
+      "source": "校長",
+      "recommended_zh": "校长",
+      "translation_status": "terminology_proposal",
+      "notes": "不动优莉亚的职务。",
+      "matched_rows": 27,
+      "evidence": [
+        {
+          "id": "SCRIPT00:000:000E0A",
+          "source": "この学校の校長で、不動ユリアさん。"
+        },
+        {
+          "id": "SCRIPT00:000:001E7A",
+          "source": "てくれてたのか……もしかしてこの校長、"
+        }
+      ]
+    },
+    {
+      "id": "term_019",
+      "category": "title",
+      "source": "番長",
+      "recommended_zh": "大姐头",
+      "translation_status": "terminology_proposal",
+      "notes": "角色称号拟译，后来明确本名志摩子；不可混同桃子。",
+      "matched_rows": 117,
+      "evidence": [
+        {
+          "id": "SCRIPT19:025:000A7A",
+          "source": "パティシエに……番長に勝ったわ！！！」"
+        },
+        {
+          "id": "SCRIPT19:043:002C14",
+          "source": "パティシエ番長譲りの最強技なんだ！！"
+        }
+      ]
+    },
+    {
+      "id": "term_020",
+      "category": "dessert",
+      "source": "シュークリーム",
+      "recommended_zh": "奶油泡芙",
+      "translation_status": "terminology_proposal",
+      "notes": "核心点心，绝不能按字面译成鞋油。可在重复语境简称泡芙。",
+      "matched_rows": 311,
+      "evidence": [
+        {
+          "id": "SCRIPT00:000:000684",
+          "source": "――帰ったらシュークリーム、"
+        },
+        {
+          "id": "SCRIPT00:000:0007B6",
+          "source": "――お母さんのシュークリーム、"
+        }
+      ]
+    },
+    {
+      "id": "term_021",
+      "category": "dessert_component",
+      "source": "シュー",
+      "recommended_zh": "泡芙皮",
+      "translation_status": "terminology_proposal",
+      "notes": "仅指烘烤外壳时用泡芙皮，泛指点心时可用泡芙。",
+      "matched_rows": 419,
+      "evidence": [
+        {
+          "id": "SCRIPT00:000:000684",
+          "source": "――帰ったらシュークリーム、"
+        },
+        {
+          "id": "SCRIPT00:000:0007B6",
+          "source": "――お母さんのシュークリーム、"
+        }
+      ]
+    },
+    {
+      "id": "term_022",
+      "category": "dessert_component",
+      "source": "カスタードクリーム",
+      "recommended_zh": "卡仕达酱",
+      "translation_status": "terminology_proposal",
+      "notes": "与鲜奶油区分，亦见简称カスタード。",
+      "matched_rows": 23,
+      "evidence": [
+        {
+          "id": "SCRIPT09:001:000BCE",
+          "source": "滑らかなカスタードクリーム……。"
+        },
+        {
+          "id": "SCRIPT09:001:0015E0",
+          "source": "で、カスタードクリームを作り上げて行き"
+        }
+      ]
+    },
+    {
+      "id": "term_023",
+      "category": "dessert_component",
+      "source": "カスタード",
+      "recommended_zh": "卡仕达酱",
+      "translation_status": "terminology_proposal",
+      "notes": "优先匹配较长カスタードクリーム，统一译法。",
+      "matched_rows": 40,
+      "evidence": [
+        {
+          "id": "SCRIPT09:001:000BCE",
+          "source": "滑らかなカスタードクリーム……。"
+        },
+        {
+          "id": "SCRIPT09:001:0015E0",
+          "source": "で、カスタードクリームを作り上げて行き"
+        }
+      ]
+    },
+    {
+      "id": "term_024",
+      "category": "dessert_component",
+      "source": "生クリーム",
+      "recommended_zh": "鲜奶油",
+      "translation_status": "terminology_proposal",
+      "notes": "不要与バター黄油混淆。",
+      "matched_rows": 26,
+      "evidence": [
+        {
+          "id": "SCRIPT00:001:00527C",
+          "source": "本通りに生クリームからかな？　それとも"
+        },
+        {
+          "id": "SCRIPT00:001:005524",
+          "source": "「じゃ、生クリームにけってー！！"
+        }
+      ]
+    },
+    {
+      "id": "term_025",
+      "category": "dessert_component",
+      "source": "クリーム",
+      "recommended_zh": "奶油",
+      "translation_status": "terminology_proposal",
+      "notes": "具体作为馅料时按上下文译奶油馅；卡仕达酱须优先识别。",
+      "matched_rows": 481,
+      "evidence": [
+        {
+          "id": "SCRIPT00:000:000684",
+          "source": "――帰ったらシュークリーム、"
+        },
+        {
+          "id": "SCRIPT00:000:0007B6",
+          "source": "――お母さんのシュークリーム、"
+        }
+      ]
+    },
+    {
+      "id": "term_026",
+      "category": "ingredient",
+      "source": "バター",
+      "recommended_zh": "黄油",
+      "translation_status": "terminology_proposal",
+      "notes": "不要与クリーム奶油互换。",
+      "matched_rows": 13,
+      "evidence": [
+        {
+          "id": "SCRIPT19:002:00182E",
+          "source": "卵１００個、バター１キロ。生クリームに"
+        },
+        {
+          "id": "SCRIPT19:039:000BDE",
+          "source": "バター茶、それとチャイ」"
+        }
+      ]
+    },
+    {
+      "id": "term_027",
+      "category": "ingredient",
+      "source": "グラニュー糖",
+      "recommended_zh": "细砂糖",
+      "translation_status": "terminology_proposal",
+      "notes": "按烘焙语境。",
+      "matched_rows": 9,
+      "evidence": [
+        {
+          "id": "SCRIPT09:001:002624",
+          "source": "グラニュー糖が、シュー生地そのものに、"
+        },
+        {
+          "id": "SCRIPT09:001:002C68",
+          "source": "「グラニュー糖の微妙なアクセントが、全"
+        }
+      ]
+    },
+    {
+      "id": "term_029",
+      "category": "ingredient",
+      "source": "薄力粉",
+      "recommended_zh": "低筋面粉",
+      "translation_status": "terminology_proposal",
+      "notes": "不要逐字译作薄力粉。",
+      "matched_rows": 6,
+      "evidence": [
+        {
+          "id": "SCRIPT09:001:001668",
+          "source": "「卵と牛乳、薄力粉という三つの素材が、"
+        },
+        {
+          "id": "SCRIPT19:002:001800",
+          "source": "「でも、何でこんなに……薄力粉５キロに"
+        }
+      ]
+    },
+    {
+      "id": "term_031",
+      "category": "dessert",
+      "source": "ケーキ",
+      "recommended_zh": "蛋糕",
+      "translation_status": "terminology_proposal",
+      "notes": "泛称。",
+      "matched_rows": 594,
+      "evidence": [
+        {
+          "id": "SCRIPT00:001:005DF0",
+          "source": "僕の目の前に、作りたてのショートケーキ。"
+        },
+        {
+          "id": "SCRIPT00:001:006086",
+          "source": "「そ、そんなにダメかな？　このケーキ？」"
+        }
+      ]
+    },
+    {
+      "id": "term_032",
+      "category": "dessert",
+      "source": "ショートケーキ",
+      "recommended_zh": "奶油水果蛋糕",
+      "translation_status": "terminology_proposal",
+      "notes": "日式shortcake语境，不译作酥饼。苺ショート可译草莓奶油蛋糕。",
+      "matched_rows": 20,
+      "evidence": [
+        {
+          "id": "SCRIPT00:001:005DF0",
+          "source": "僕の目の前に、作りたてのショートケーキ。"
+        },
+        {
+          "id": "SCRIPT02:000:003C78",
+          "source": "「これ……？　普通のショートケーキみた"
+        }
+      ]
+    },
+    {
+      "id": "term_033",
+      "category": "dessert",
+      "source": "プリン",
+      "recommended_zh": "布丁",
+      "translation_status": "terminology_proposal",
+      "notes": "统一用字。",
+      "matched_rows": 66,
+      "evidence": [
+        {
+          "id": "SCRIPT11:001:0013B6",
+          "source": "すごいプリンがあるんだよ！　見た目は、"
+        },
+        {
+          "id": "SCRIPT11:001:0013E4",
+          "source": "全然普通のプリンなのに、すっっっっごく"
+        }
+      ]
+    },
+    {
+      "id": "term_034",
+      "category": "dessert",
+      "source": "タルト",
+      "recommended_zh": "挞",
+      "translation_status": "terminology_proposal",
+      "notes": "如さくらんぼのタルト=樱桃挞。",
+      "matched_rows": 43,
+      "evidence": [
+        {
+          "id": "SCRIPT06:001:001C54",
+          "source": "「じゃあボクは、洋梨のタルト！！」"
+        },
+        {
+          "id": "SCRIPT06:001:001D66",
+          "source": "苺のタルトにします」"
+        }
+      ]
+    },
+    {
+      "id": "term_035",
+      "category": "dessert",
+      "source": "クレープ",
+      "recommended_zh": "可丽饼",
+      "translation_status": "terminology_proposal",
+      "notes": "与ミルクレープ千层可丽饼蛋糕区分。",
+      "matched_rows": 21,
+      "evidence": [
+        {
+          "id": "SCRIPT06:001:00403C",
+          "source": "「苺のミルクレープ下さい！」"
+        },
+        {
+          "id": "SCRIPT19:007:006820",
+          "source": "あたしは、苺のミルクレープ」"
+        }
+      ]
+    },
+    {
+      "id": "term_036",
+      "category": "dessert",
+      "source": "ミルクレープ",
+      "recommended_zh": "千层可丽饼蛋糕",
+      "translation_status": "terminology_proposal",
+      "notes": "不是ミルフィーユ千层酥。",
+      "matched_rows": 2,
+      "evidence": [
+        {
+          "id": "SCRIPT06:001:00403C",
+          "source": "「苺のミルクレープ下さい！」"
+        },
+        {
+          "id": "SCRIPT19:007:006820",
+          "source": "あたしは、苺のミルクレープ」"
+        }
+      ]
+    },
+    {
+      "id": "term_037",
+      "category": "dessert",
+      "source": "ミルフィーユ",
+      "recommended_zh": "千层酥",
+      "translation_status": "terminology_proposal",
+      "notes": "不是千层可丽饼蛋糕。",
+      "matched_rows": 6,
+      "evidence": [
+        {
+          "id": "SCRIPT06:001:001FBA",
+          "source": "「苺のミルフィーユ。それとケーキに合う"
+        },
+        {
+          "id": "SCRIPT19:007:004DB8",
+          "source": "フレ、苺のムース、苺のミルフィーユ……"
+        }
+      ]
+    },
+    {
+      "id": "term_038",
+      "category": "dessert",
+      "source": "スフレ",
+      "recommended_zh": "舒芙蕾",
+      "translation_status": "terminology_proposal",
+      "notes": "统一音译。",
+      "matched_rows": 7,
+      "evidence": [
+        {
+          "id": "SCRIPT05:002:00125C",
+          "source": "「ちょっと違うわよ。スフレを焼くのよ。"
+        },
+        {
+          "id": "SCRIPT19:007:005274",
+          "source": "もしかして、スフレ？　それともムース？"
+        }
+      ]
+    },
+    {
+      "id": "term_039",
+      "category": "dessert",
+      "source": "カヌレ",
+      "recommended_zh": "可露丽",
+      "translation_status": "terminology_proposal",
+      "notes": "统一音译。",
+      "matched_rows": 11,
+      "evidence": [
+        {
+          "id": "SCRIPT21:009:00109E",
+          "source": "「私はカヌレですわ」"
+        },
+        {
+          "id": "SCRIPT21:009:0010DE",
+          "source": "「カヌレ？　ミチルさんにしては、また随"
+        }
+      ]
+    },
+    {
+      "id": "term_040",
+      "category": "dessert",
+      "source": "エクレア",
+      "recommended_zh": "闪电泡芙",
+      "translation_status": "terminology_proposal",
+      "notes": "长条泡芙。",
+      "matched_rows": 3,
+      "evidence": [
+        {
+          "id": "SCRIPT23:019:001A7C",
+          "source": "「シュークリームやエクレアといったスタ"
+        },
+        {
+          "id": "SCRIPT23:019:0037EC",
+          "source": "ングしたエクレアです」"
+        }
+      ]
+    },
+    {
+      "id": "term_041",
+      "category": "dessert",
+      "source": "サブレ",
+      "recommended_zh": "沙布列酥饼",
+      "translation_status": "terminology_proposal",
+      "notes": "统一音译并保留点心类别。",
+      "matched_rows": 1,
+      "evidence": [
+        {
+          "id": "SCRIPT22:005:00268C",
+          "source": "ほら、マグナム・サブレ－」"
+        }
+      ]
+    },
+    {
+      "id": "term_042",
+      "category": "dessert",
+      "source": "ムース",
+      "recommended_zh": "慕斯",
+      "translation_status": "terminology_proposal",
+      "notes": "统一音译。",
+      "matched_rows": 13,
+      "evidence": [
+        {
+          "id": "SCRIPT19:007:004DB8",
+          "source": "フレ、苺のムース、苺のミルフィーユ……"
+        },
+        {
+          "id": "SCRIPT19:007:005274",
+          "source": "もしかして、スフレ？　それともムース？"
+        }
+      ]
+    },
+    {
+      "id": "term_043",
+      "category": "dessert_component",
+      "source": "スポンジ",
+      "recommended_zh": "海绵蛋糕体",
+      "translation_status": "terminology_proposal",
+      "notes": "烘焙语境，不是清洁海绵。",
+      "matched_rows": 17,
+      "evidence": [
+        {
+          "id": "SCRIPT05:000:005BA6",
+          "source": "スポンジ、デコレーション……全てに統一"
+        },
+        {
+          "id": "SCRIPT06:001:0036D4",
+          "source": "なってるわ。でも、スポンジが……タダの"
+        }
+      ]
+    },
+    {
+      "id": "term_044",
+      "category": "ingredient",
+      "source": "リキュール",
+      "recommended_zh": "利口酒",
+      "translation_status": "terminology_proposal",
+      "notes": "统一音译。",
+      "matched_rows": 23,
+      "evidence": [
+        {
+          "id": "SCRIPT02:000:00459E",
+          "source": "けど……アルコールを飛ばしたリキュール"
+        },
+        {
+          "id": "SCRIPT02:000:0052E6",
+          "source": "知ってたの？　リキュールのこと？」"
+        }
+      ]
+    },
+    {
+      "id": "term_045",
+      "category": "cooking",
+      "source": "レシピ",
+      "recommended_zh": "配方",
+      "translation_status": "terminology_proposal",
+      "notes": "烘焙配比语境。",
+      "matched_rows": 53,
+      "evidence": [
+        {
+          "id": "SCRIPT08:001:006496",
+          "source": "さんにレシピ聞いちゃえば？」"
+        },
+        {
+          "id": "SCRIPT19:026:00088C",
+          "source": "新しいレシピ考えてて……気がついたら、"
+        }
+      ]
+    },
+    {
+      "id": "term_046",
+      "category": "dessert",
+      "source": "タイヤキ",
+      "recommended_zh": "鲷鱼烧",
+      "translation_status": "terminology_proposal",
+      "notes": "点心，不是真鱼。",
+      "matched_rows": 14,
+      "evidence": [
+        {
+          "id": "SCRIPT21:045:002EC2",
+          "source": "「…って…え？　タイヤキ…？"
+        },
+        {
+          "id": "SCRIPT21:045:002FEE",
+          "source": "「ふぅーん…タイヤキねぇ…いっつもゴー"
+        }
+      ]
+    },
+    {
+      "id": "term_047",
+      "category": "system",
+      "source": "メモリーカード",
+      "recommended_zh": "记忆卡",
+      "translation_status": "terminology_proposal",
+      "notes": "PS2系统术语，不与存储卡来回切换。",
+      "matched_rows": 32,
+      "evidence": [
+        {
+          "id": "ELF_000A6AA0",
+          "source": "メモリーカードスロット%>dの\n"
+        },
+        {
+          "id": "ELF_000A6AC0",
+          "source": "メモリーカード(PS2)は空き容量が足りません\n"
+        }
+      ]
+    },
+    {
+      "id": "term_048",
+      "category": "system",
+      "source": "メモリーカードスロット",
+      "recommended_zh": "记忆卡插槽",
+      "translation_status": "terminology_proposal",
+      "notes": "保留原文本格式占位符。",
+      "matched_rows": 7,
+      "evidence": [
+        {
+          "id": "ELF_000A6AA0",
+          "source": "メモリーカードスロット%>dの\n"
+        },
+        {
+          "id": "ELF_000A6C68",
+          "source": "メモリーカードスロット%>dの\nメモリーカード(PS2)から\n"
+        }
+      ]
+    },
+    {
+      "id": "term_049",
+      "category": "system",
+      "source": "システムデータ",
+      "recommended_zh": "系统数据",
+      "translation_status": "terminology_proposal",
+      "notes": "区别单独的游戏存档。",
+      "matched_rows": 10,
+      "evidence": [
+        {
+          "id": "ELF_000A6BE8",
+          "source": "システムデータをロードしませんでした"
+        },
+        {
+          "id": "ELF_000A6CA0",
+          "source": "システムデータをロードしました          "
+        }
+      ]
+    },
+    {
+      "id": "term_050",
+      "category": "system",
+      "source": "セーブ",
+      "recommended_zh": "保存",
+      "translation_status": "terminology_proposal",
+      "notes": "存档操作；作为名词时可用存档。",
+      "matched_rows": 10,
+      "evidence": [
+        {
+          "id": "ELF_000A6B48",
+          "source": "このままゲームを開始すると\nゲームの状態をセーブできません\n"
+        },
+        {
+          "id": "ELF_000A6B88",
+          "source": "このゲームのデータをセーブするには\n%>dKB以上の空きが必要です"
+        }
+      ]
+    },
+    {
+      "id": "term_051",
+      "category": "system",
+      "source": "ロード",
+      "recommended_zh": "读取",
+      "translation_status": "terminology_proposal",
+      "notes": "读档操作；不是下载。",
+      "matched_rows": 5,
+      "evidence": [
+        {
+          "id": "SCRIPT23:009:000E8C",
+          "source": "「そう言うわけで、まずはロードワークだ"
+        },
+        {
+          "id": "SCRIPT23:011:00053C",
+          "source": "「じゃあ最後に……ロードワーク！　大会"
+        }
+      ]
+    },
+    {
+      "id": "term_052",
+      "category": "system",
+      "source": "初期化",
+      "recommended_zh": "格式化",
+      "translation_status": "terminology_proposal",
+      "notes": "仅记忆卡上下文。其他对象的初始化按语境翻译。",
+      "matched_rows": 9,
+      "evidence": [
+        {
+          "id": "ELF_000A6AF0",
+          "source": "メモリーカード(PS2)が初期化されていません\n"
+        },
+        {
+          "id": "ELF_000A7168",
+          "source": "メモリーカード(PS2)は初期化されていません\n"
+        }
+      ]
+    },
+    {
+      "id": "term_053",
+      "category": "system",
+      "source": "メッセージ履歴",
+      "recommended_zh": "对话记录",
+      "translation_status": "terminology_proposal",
+      "notes": "回看文字记录。",
+      "matched_rows": 1,
+      "evidence": [
+        {
+          "id": "ELF_000A7C50",
+          "source": "メッセージ履歴はありません"
+        }
+      ]
+    }
+  ]
+}

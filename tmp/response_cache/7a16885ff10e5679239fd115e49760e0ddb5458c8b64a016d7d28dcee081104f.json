@@ -1,0 +1,20 @@
+{
+  "format": "sweet-legacy-response-cache-v2",
+  "accepted": {
+    "SCRIPT08:001:0080EA": "么好吃的奶油泡芙都没吃",
+    "SCRIPT08:001:008118": "过！！」"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "requested_ids": [
+        "SCRIPT08:001:0080EA",
+        "SCRIPT08:001:008118"
+      ],
+      "elapsed_seconds": 16.62,
+      "accepted_this_attempt": 2,
+      "errors": {},
+      "response": "```json\n{\"translations\":[{\"id\":\"SCRIPT08:001:0080EA\",\"target\":\"么好吃的奶油泡芙都没吃\"},{\"id\":\"SCRIPT08:001:008118\",\"target\":\"过！！」\"}]}\n```"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+Queued 31550 entries in 798 batches; concurrency 8.
+[request] SCRIPT00:000:004970..SCRIPT00:000:004970: attempt 1/5, pending 1, accepted 0
+[cache] SCRIPT02:000:003E8E..SCRIPT02:000:004722: restored 0/40 validated entries
+[cache] SCRIPT02:000:005540..SCRIPT02:000:006010: restored 0/40 validated entries
+[request] SCRIPT02:000:003E8E..SCRIPT02:000:004722: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT02:000:005540..SCRIPT02:000:006010: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT05:000:003C78..SCRIPT05:000:005822: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT05:000:005850..SCRIPT05:000:005AA4: attempt 1/5, pending 2, accepted 0
+[cache] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: restored 0/39 validated entries
+[cache] SCRIPT05:000:0029D8..SCRIPT05:000:003430: restored 0/40 validated entries
+[cache] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: restored 0/40 validated entries
+[request] SCRIPT02:000:00607C..SCRIPT02:000:006A5E: attempt 1/5, pending 39, accepted 0
+[request] SCRIPT05:000:0029D8..SCRIPT05:000:003430: attempt 1/5, pending 40, accepted 0
+[request] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: attempt 1/5, pending 40, accepted 0
+[response] SCRIPT05:000:005850..SCRIPT05:000:005AA4: accepted 1, remaining 1, 14.73s
+[retry] SCRIPT05:000:005850: SCRIPT05:000:005850: shorten to <= 3 full-width characters (7 bytes); current 8 bytes
+[response] SCRIPT00:000:004970..SCRIPT00:000:004970: accepted 1, remaining 0, 19.34s
+[request] SCRIPT08:001:000B60..SCRIPT08:001:002C34: attempt 1/5, pending 40, accepted 0
+Saved batch 1/798; 1 new translations.
+[request] SCRIPT05:000:005850..SCRIPT05:000:005AA4: attempt 2/5, pending 1, accepted 1
+[response] SCRIPT05:000:005850..SCRIPT05:000:005AA4: accepted 1, remaining 0, 14.12s
+[request] SCRIPT08:001:002C62..SCRIPT08:001:0080BC: attempt 1/5, pending 40, accepted 0
+Saved batch 7/798; 3 new translations.
+[response] SCRIPT08:000:0005D4..SCRIPT08:000:0010DA: accepted 40, remaining 0, 111.19s
+[request] SCRIPT08:001:0080EA..SCRIPT08:001:008118: attempt 1/5, pending 2, accepted 0
+Saved batch 8/798; 43 new translations.
+[response] SCRIPT05:000:0029D8..SCRIPT05:000:003430: accepted 40, remaining 0, 114.44s
+[cache] SCRIPT09:000:0005B2..SCRIPT09:000:001284: restored 0/40 validated entries
+[request] SCRIPT09:000:0005B2..SCRIPT09:000:001284: attempt 1/5, pending 40, accepted 0
+Saved batch 5/798; 83 new translations.
+[response] SCRIPT08:001:0080EA..SCRIPT08:001:008118: accepted 2, remaining 0, 16.62s
+[cache] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: restored 0/40 validated entries
+[request] SCRIPT09:001:00329A..SCRIPT09:001:003DEE: attempt 1/5, pending 40, accepted 0
+Saved batch 11/798; 85 new translations.

@@ -1,0 +1,7 @@
+Queued 80 entries in 2 batches; concurrency 2.
+Saved batch 1/2; 40 new translations.
+Saved batch 2/2; 80 new translations.
+{"translated": 80, "failed_batches": 0, "remaining": 0}
+Queued 2 entries in 1 batches; concurrency 1.
+Saved batch 1/1; 2 new translations.
+{"translated": 2, "failed_batches": 0, "remaining": 0}

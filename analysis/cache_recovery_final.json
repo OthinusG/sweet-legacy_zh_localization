@@ -1,0 +1,28 @@
+{
+  "format": "sweet-legacy-cache-recovery-v1",
+  "catalog": "D:\\pspppp\\09\\translation\\zh\\script_text.jsonl",
+  "catalog_before_sha256": "38642471df4a08c12ad7a83350a1f7c022d480e13c682f0047456c8dcb677e64",
+  "output": "D:\\pspppp\\09\\translation\\zh\\script_text.jsonl",
+  "summary": {
+    "cache_files": 126,
+    "identity_verified_caches": 126,
+    "empty_verified_caches": 22,
+    "rejected_caches": 0,
+    "cached_accepted_candidates": 3801,
+    "rejected_entries": 0,
+    "recovered_entries": 0,
+    "conflicting_empty_ids": 0,
+    "existing_conflicts": 0,
+    "existing_nonempty_preserved": 3801,
+    "duplicate_identical_candidates": 0,
+    "translated_after_recovery": 3891,
+    "remaining": 31465,
+    "dry_run": false
+  },
+  "policy": "latest cache mtime, then filename; existing non-empty targets never changed",
+  "recovered": [],
+  "conflicts": [],
+  "existing_conflicts": [],
+  "rejected_caches": [],
+  "rejected_entries": []
+}
