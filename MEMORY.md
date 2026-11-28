@@ -7,6 +7,9 @@
   under `tmp/`.
 - The initial snapshot contains 3,891 translated dialogue entries out of
   35,356 and 82 translated system entries out of 82.
+- Translation batches follow source order and preserve script and block
+  boundaries, with a maximum of 1,000 entries per batch. Work stays in the
+  master translation tables. Record actual acceptance in the modification index.
 - The commands in the handoff assume the original project layout. The
   Python toolchain and game files are external to this workspace.
 - A future build must use the same font map for script insertion and the final

@@ -19,6 +19,6 @@
 | [docs/](docs/) | 原交接说明 |
 | [tmp/](tmp/) | 交接时的续译响应缓存和日志 |
 
-`project_config.json` 记录当前数据路径，`request_control.json` 记录续译控制状态。正文只编辑 `target`，系统文本只编辑 `translation`。工程安排见[汉化计划](localization_project_plan.md)。
+`project_config.json` 记录当前数据路径，`request_control.json` 记录续译控制状态。正文只编辑 `target`，系统文本只编辑 `translation`。从[汉化分段计划](localization_project_plan.md)按序号和首末 ID 领取批次。完成校对后在[修改索引](localization_modification_index.md)登记。
 
-原交接说明中的命令依赖原工程的 Python 工具和游戏文件，运行时需按当前目录传入数据路径。
+原交接说明保留当时的命令记录。其中 `sl_translate_v3.py` 用于续译，`sl_text_qa.py` 用于文本检查，均依赖原工程工具。
