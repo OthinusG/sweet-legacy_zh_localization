@@ -1,0 +1,6 @@
+# Keep working data private unless a file is explicitly approved for publication.
+/*
+!/.gitignore
+!/AGENTS.md
+!/MEMORY.md
+!/README.md
