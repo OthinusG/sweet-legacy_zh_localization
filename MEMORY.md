@@ -10,6 +10,9 @@
 - Translation batches follow source order and preserve script and block
   boundaries, with a maximum of 1,000 entries per batch. Work stays in the
   master translation tables. Record actual acceptance in the modification index.
+- The Grisaia workflow governs batch delivery. Commit and push the accepted
+  batch, checklist update, and modification record together. Stop at the
+  milestone specified by the user.
 - A future build must use the same font map for script insertion and the final
   font asset. Current insertion uses fixed CP932 slots and preserves jump
   offsets.
