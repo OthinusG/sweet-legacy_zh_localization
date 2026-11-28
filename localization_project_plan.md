@@ -5,7 +5,8 @@
 ## 分段与验收
 
 - 按译稿原顺序分批，每批最多 1,000 条，在 `SCRIPT` 文件及原始块边界切分。范围从 1 起算，含首尾。正文序号对应 JSONL 行号，系统序号对应 `entries` 的位置。
-- 领取批次后，用范围链接和首末 ID 定位。已有译文先校对，空项补译。参考[术语表](analysis/glossary.json)，结合批次前后文核对原意、语气和选项对应关系。
+- 领取批次后，用范围链接和首末 ID 定位。已有译文先校对，空项补译。每批翻译前和审校时都须对照[正式术语表](analysis/glossary.json)。遇到歧义时，查阅[术语核对说明](analysis/glossary_notes.md)与[候选术语证据](analysis/glossary_candidates.json)，结合日文前后文核对原意、语气和选项对应关系。
+- 按条目 ID 核对[待审人工修订](analysis/editorial_overrides.json)，确认符合语境后再采纳。系统文本同时核对[编辑变更](analysis/system_editorial_changes.json)和[审校记录](analysis/system_editorial_qa.json)。在修改索引中记录采纳的修订和未解决的分歧。
 - 正文只编辑 `target`，系统只编辑 `translation`。保留 ID、原文、顺序、原控制指令和页面结构。正文每行最多 18 个可见字符，按原槽位字节预算校验回灌。
 - 批次须译文填满、完成审校并通过结构检查后方可验收。下表为 2026-11-28 的填写快照。实际变更、验收及提交见[修改索引](localization_modification_index.md)。
 

@@ -16,9 +16,9 @@
 | [data/translation/](data/translation/) | 正文和系统文本的中日对照工作稿 |
 | [data/reference/](data/reference/) | 可直接阅读的日文导出 |
 | [analysis/](analysis/) | 术语、人工修订、覆盖率和续译审计 |
-| [docs/](docs/) | 原交接说明 |
-| [tmp/](tmp/) | 交接时的续译响应缓存和日志 |
+| [docs/](docs/) | 历史资料 |
+| [tmp/](tmp/) | 历史续译响应缓存和日志 |
 
 `project_config.json` 记录当前数据路径，`request_control.json` 记录续译控制状态。正文只编辑 `target`，系统文本只编辑 `translation`。从[汉化分段计划](localization_project_plan.md)按序号和首末 ID 领取批次。完成校对后在[修改索引](localization_modification_index.md)登记。
 
-原交接说明保留当时的命令记录。其中 `sl_translate_v3.py` 用于续译，`sl_text_qa.py` 用于文本检查，均依赖原工程工具。
+每批翻译和校对都须对照 [analysis/](analysis/) 中的术语和相关审校记录。执行流程以[汉化分段计划](localization_project_plan.md)为准。原交接说明已作废。
