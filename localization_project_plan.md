@@ -44,7 +44,7 @@
 - [x] **M3-03** [6081–7020](data/translation/script_text.jsonl#L6081-L7020) · `SCRIPT19:010:0006A4` → `SCRIPT19:017:00323E` · 已填 940/940 · 已验收
 - [x] **M3-04** [7021–7945](data/translation/script_text.jsonl#L7021-L7945) · `SCRIPT19:018:000690` → `SCRIPT19:032:0012F2` · 已填 925/925 · 已验收
 - [x] **M3-05** [7946–8943](data/translation/script_text.jsonl#L7946-L8943) · `SCRIPT19:033:0005FE` → `SCRIPT19:042:001344` · 已填 998/998 · 已验收
-- [ ] **M3-06** [8944–9936](data/translation/script_text.jsonl#L8944-L9936) · `SCRIPT19:043:00068C` → `SCRIPT19:044:009926` · 已填 0/993 · 待译
+- [x] **M3-06** [8944–9936](data/translation/script_text.jsonl#L8944-L9936) · `SCRIPT19:043:00068C` → `SCRIPT19:044:009926` · 已填 993/993 · 已验收
 - [ ] **M3-07** [9937–10011](data/translation/script_text.jsonl#L9937-L10011) · `SCRIPT19:045:000504` → `SCRIPT19:045:00167E` · 已填 0/75 · 待译
 - [ ] **M3-08** [10012–10892](data/translation/script_text.jsonl#L10012-L10892) · `SCRIPT20:000:00075C` → `SCRIPT20:007:004710` · 已填 0/881 · 待译
 - [ ] **M3-09** [10893–11884](data/translation/script_text.jsonl#L10893-L11884) · `SCRIPT20:008:000702` → `SCRIPT20:010:00A086` · 已填 0/992 · 待译
