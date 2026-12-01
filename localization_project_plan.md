@@ -13,7 +13,7 @@
 
 ## M1 — 系统界面
 
-- [ ] **M1-01** [1–82](data/translation/system_text.json) · `ELF_000A6AA0` → `ELF_000A82D8` · 已填 82/82 · 待审校
+- [x] **M1-01** [1–82](data/translation/system_text.json) · `ELF_000A6AA0` → `ELF_000A82D8` · 已填 82/82 · 已验收
 
 ## M2 — 前段脚本 SCRIPT00–SCRIPT18
 
