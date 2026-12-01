@@ -39,7 +39,7 @@
 
 ## M3 — 后段脚本 SCRIPT19–SCRIPT25
 
-- [ ] **M3-01** [4555–5378](data/translation/script_text.jsonl#L4555-L5378) · `SCRIPT19:000:00067C` → `SCRIPT19:006:003152` · 已填 0/824 · 待译
+- [x] **M3-01** [4555–5378](data/translation/script_text.jsonl#L4555-L5378) · `SCRIPT19:000:00067C` → `SCRIPT19:006:003152` · 已填 824/824 · 已验收
 - [ ] **M3-02** [5379–6080](data/translation/script_text.jsonl#L5379-L6080) · `SCRIPT19:007:0006B6` → `SCRIPT19:009:004E5A` · 已填 0/702 · 待译
 - [ ] **M3-03** [6081–7020](data/translation/script_text.jsonl#L6081-L7020) · `SCRIPT19:010:0006A4` → `SCRIPT19:017:00323E` · 已填 0/940 · 待译
 - [ ] **M3-04** [7021–7945](data/translation/script_text.jsonl#L7021-L7945) · `SCRIPT19:018:000690` → `SCRIPT19:032:0012F2` · 已填 0/925 · 待译
