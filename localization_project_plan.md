@@ -74,7 +74,7 @@
 - [x] **M3-33** [30276–31150](data/translation/script_text.jsonl#L30276-L31150) · `SCRIPT25:006:000648` → `SCRIPT25:007:007E90` · 已填 875/875 · 已完成
 - [x] **M3-34** [31151–32145](data/translation/script_text.jsonl#L31151-L32145) · `SCRIPT25:008:0005D8` → `SCRIPT25:011:004B48` · 已填 995/995 · 已完成
 - [x] **M3-35** [32146–33140](data/translation/script_text.jsonl#L32146-L33140) · `SCRIPT25:012:0005C4` → `SCRIPT25:018:001A5A` · 已填 995/995 · 已完成
-- [ ] **M3-36** [33141–33949](data/translation/script_text.jsonl#L33141-L33949) · `SCRIPT25:019:000512` → `SCRIPT25:026:001156` · 已填 0/809 · 待译
+- [x] **M3-36** [33141–33949](data/translation/script_text.jsonl#L33141-L33949) · `SCRIPT25:019:000512` → `SCRIPT25:026:001156` · 已填 809/809 · 已完成
 - [ ] **M3-37** [33950–34540](data/translation/script_text.jsonl#L33950-L34540) · `SCRIPT25:027:0006C8` → `SCRIPT25:027:00B086` · 已填 0/591 · 待译
 - [ ] **M3-38** [34541–35356](data/translation/script_text.jsonl#L34541-L35356) · `SCRIPT25:028:0006B8` → `SCRIPT25:029:0020F6` · 已填 0/816 · 待译
 
