@@ -65,7 +65,7 @@
 - [x] **M3-24** [23372–24026](data/translation/script_text.jsonl#L23372-L24026) · `SCRIPT22:008:00062E` → `SCRIPT22:010:00179E` · 已填 655/655 · 已完成
 - [x] **M3-25** [24027–25004](data/translation/script_text.jsonl#L24027-L25004) · `SCRIPT23:000:0005A0` → `SCRIPT23:010:0015C4` · 已填 978/978 · 已完成
 - [x] **M3-26** [25005–25645](data/translation/script_text.jsonl#L25005-L25645) · `SCRIPT23:011:000490` → `SCRIPT23:018:00191A` · 已填 641/641 · 已完成
-- [ ] **M3-27** [25646–26599](data/translation/script_text.jsonl#L25646-L26599) · `SCRIPT23:019:0006DE` → `SCRIPT23:021:002CAC` · 已填 0/954 · 待译
+- [x] **M3-27** [25646–26599](data/translation/script_text.jsonl#L25646-L26599) · `SCRIPT23:019:0006DE` → `SCRIPT23:021:002CAC` · 已填 954/954 · 已完成
 - [ ] **M3-28** [26600–27247](data/translation/script_text.jsonl#L26600-L27247) · `SCRIPT23:022:000708` → `SCRIPT23:023:00153A` · 已填 0/648 · 待译
 - [ ] **M3-29** [27248–28197](data/translation/script_text.jsonl#L27248-L28197) · `SCRIPT24:000:0005E4` → `SCRIPT24:011:001F72` · 已填 0/950 · 待译
 - [ ] **M3-30** [28198–29107](data/translation/script_text.jsonl#L28198-L29107) · `SCRIPT24:012:00053E` → `SCRIPT24:024:000818` · 已填 0/910 · 待译
