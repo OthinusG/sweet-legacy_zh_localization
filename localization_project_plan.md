@@ -26,7 +26,7 @@
 - [x] **M2-07** [2175–2558](data/translation/script_text.jsonl#L2175-L2558) · `SCRIPT06:000:000576` → `SCRIPT06:001:00441A` · 已填 384/384 · 已验收
 - [x] **M2-08** [2559–2620](data/translation/script_text.jsonl#L2559-L2620) · `SCRIPT07:000:0004CE` → `SCRIPT07:001:0012E8` · 已填 62/62 · 已验收
 - [x] **M2-09** [2621–3134](data/translation/script_text.jsonl#L2621-L3134) · `SCRIPT08:000:0005D4` → `SCRIPT08:002:0007D8` · 已填 514/514 · 已验收
-- [ ] **M2-10** [3135–3737](data/translation/script_text.jsonl#L3135-L3737) · `SCRIPT09:000:0005B2` → `SCRIPT09:002:00278A` · 已填 482/603 · 补译与审校
+- [x] **M2-10** [3135–3737](data/translation/script_text.jsonl#L3135-L3737) · `SCRIPT09:000:0005B2` → `SCRIPT09:002:00278A` · 已填 603/603 · 已验收
 - [ ] **M2-11** [3738–3912](data/translation/script_text.jsonl#L3738-L3912) · `SCRIPT10:000:0005E8` → `SCRIPT10:001:001D44` · 已填 135/175 · 补译与审校
 - [ ] **M2-12** [3913–4066](data/translation/script_text.jsonl#L3913-L4066) · `SCRIPT11:000:0004E4` → `SCRIPT11:002:000850` · 已填 154/154 · 待审校
 - [ ] **M2-13** [4067–4125](data/translation/script_text.jsonl#L4067-L4125) · `SCRIPT12:000:000598` → `SCRIPT12:002:0008A6` · 已填 40/59 · 补译与审校
