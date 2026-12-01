@@ -35,7 +35,7 @@
 - [x] **M2-16** [4201–4294](data/translation/script_text.jsonl#L4201-L4294) · `SCRIPT15:000:0004F2` → `SCRIPT15:003:000CD8` · 已填 94/94 · 已验收
 - [x] **M2-17** [4295–4409](data/translation/script_text.jsonl#L4295-L4409) · `SCRIPT16:000:00052E` → `SCRIPT16:011:0005A8` · 已填 115/115 · 已验收
 - [x] **M2-18** [4410–4521](data/translation/script_text.jsonl#L4410-L4521) · `SCRIPT17:000:000524` → `SCRIPT17:005:0005B0` · 已填 112/112 · 已验收
-- [ ] **M2-19** [4522–4554](data/translation/script_text.jsonl#L4522-L4554) · `SCRIPT18:000:0004E2` → `SCRIPT18:001:000E16` · 已填 0/33 · 待译
+- [x] **M2-19** [4522–4554](data/translation/script_text.jsonl#L4522-L4554) · `SCRIPT18:000:0004E2` → `SCRIPT18:001:000E16` · 已填 33/33 · 已验收
 
 ## M3 — 后段脚本 SCRIPT19–SCRIPT25
 
