@@ -31,8 +31,8 @@
 - [x] **M2-12** [3913–4066](data/translation/script_text.jsonl#L3913-L4066) · `SCRIPT11:000:0004E4` → `SCRIPT11:002:000850` · 已填 154/154 · 已验收
 - [x] **M2-13** [4067–4125](data/translation/script_text.jsonl#L4067-L4125) · `SCRIPT12:000:000598` → `SCRIPT12:002:0008A6` · 已填 59/59 · 已验收
 - [x] **M2-14** [4126–4177](data/translation/script_text.jsonl#L4126-L4177) · `SCRIPT13:000:00054C` → `SCRIPT13:002:0007C4` · 已填 52/52 · 已验收
-- [ ] **M2-15** [4178–4200](data/translation/script_text.jsonl#L4178-L4200) · `SCRIPT14:000:000524` → `SCRIPT14:002:00088C` · 已填 0/23 · 待译
-- [ ] **M2-16** [4201–4294](data/translation/script_text.jsonl#L4201-L4294) · `SCRIPT15:000:0004F2` → `SCRIPT15:003:000CD8` · 已填 94/94 · 待审校
+- [x] **M2-15** [4178–4200](data/translation/script_text.jsonl#L4178-L4200) · `SCRIPT14:000:000524` → `SCRIPT14:002:00088C` · 已填 23/23 · 已验收
+- [x] **M2-16** [4201–4294](data/translation/script_text.jsonl#L4201-L4294) · `SCRIPT15:000:0004F2` → `SCRIPT15:003:000CD8` · 已填 94/94 · 已验收
 - [ ] **M2-17** [4295–4409](data/translation/script_text.jsonl#L4295-L4409) · `SCRIPT16:000:00052E` → `SCRIPT16:011:0005A8` · 已填 0/115 · 待译
 - [ ] **M2-18** [4410–4521](data/translation/script_text.jsonl#L4410-L4521) · `SCRIPT17:000:000524` → `SCRIPT17:005:0005B0` · 已填 39/112 · 补译与审校
 - [ ] **M2-19** [4522–4554](data/translation/script_text.jsonl#L4522-L4554) · `SCRIPT18:000:0004E2` → `SCRIPT18:001:000E16` · 已填 0/33 · 待译
