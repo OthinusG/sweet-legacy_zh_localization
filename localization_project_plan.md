@@ -76,7 +76,7 @@
 - [x] **M3-35** [32146–33140](data/translation/script_text.jsonl#L32146-L33140) · `SCRIPT25:012:0005C4` → `SCRIPT25:018:001A5A` · 已填 995/995 · 已完成
 - [x] **M3-36** [33141–33949](data/translation/script_text.jsonl#L33141-L33949) · `SCRIPT25:019:000512` → `SCRIPT25:026:001156` · 已填 809/809 · 已完成
 - [x] **M3-37** [33950–34540](data/translation/script_text.jsonl#L33950-L34540) · `SCRIPT25:027:0006C8` → `SCRIPT25:027:00B086` · 已填 591/591 · 已完成
-- [ ] **M3-38** [34541–35356](data/translation/script_text.jsonl#L34541-L35356) · `SCRIPT25:028:0006B8` → `SCRIPT25:029:0020F6` · 已填 0/816 · 待译
+- [x] **M3-38** [34541–35356](data/translation/script_text.jsonl#L34541-L35356) · `SCRIPT25:028:0006B8` → `SCRIPT25:029:0020F6` · 已填 816/816 · 已完成
 
 ## M4 — 全量文本验收
 
