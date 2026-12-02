@@ -16,3 +16,11 @@
 - A future build must use the same font map for script insertion and the final
   font asset. Current insertion uses fixed CP932 slots and preserves jump
   offsets.
+
+## 2026-12-02
+
+- Completed full Simplified Chinese translation and M4 corpus verification
+  (`M1-01` through `M3-38`, all 35,356 rows of `data/translation/script_text.jsonl`
+  and 82 entries of `data/translation/system_text.json`). All script rows align
+  1:1 with `data/source/script_text.jsonl`, are non-empty, `<= 18` characters,
+  and free of control characters or leftover kana.
